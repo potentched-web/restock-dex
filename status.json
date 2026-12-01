@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:29:54+00:00",
+ "updated": "2026-12-01T23:34:53+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -89,7 +89,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.0691
+   "uptime": 0.0677
   },
   {
    "name": "Double Sleeved",
@@ -98,7 +98,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9765
+   "uptime": 0.977
   },
   {
    "name": "Magic Madhouse",
@@ -356,7 +356,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.9775
+   "uptime": 0.9779
   },
   {
    "name": "Firestorm Games",
@@ -627,7 +627,7 @@
      "cart": "https://zatu.com/cart/56047391179130:1"
     }
    ],
-   "uptime": 0.9731
+   "uptime": 0.9736
   },
   {
    "name": "Hokey Poke Games",
@@ -863,7 +863,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9728
+   "uptime": 0.9733
   },
   {
    "name": "The Dice Dungeon",
@@ -1668,7 +1668,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9719
+   "uptime": 0.9725
   },
   {
    "name": "TCG Paradise",
@@ -3480,7 +3480,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9741
+   "uptime": 0.9746
   },
   {
    "name": "Poke Collect",
@@ -3775,7 +3775,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9727
+   "uptime": 0.9732
   },
   {
    "name": "The Card Vault",
@@ -4154,7 +4154,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.974
+   "uptime": 0.9745
   },
   {
    "name": "Iconic TCG",
@@ -5388,7 +5388,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.977
+   "uptime": 0.9775
   },
   {
    "name": "Evolvault",
@@ -6884,7 +6884,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9719
+   "uptime": 0.9725
   },
   {
    "name": "Hoodlums UK",
@@ -7299,7 +7299,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9746
+   "uptime": 0.9751
   },
   {
    "name": "The TCG Shop",
@@ -7570,7 +7570,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/56533268005248:1"
     }
    ],
-   "uptime": 0.5303
+   "uptime": 0.5397
   },
   {
    "name": "120HP",
@@ -8282,7 +8282,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9746
+   "uptime": 0.9751
   },
   {
    "name": "JET Cards",
@@ -9761,7 +9761,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9728
+   "uptime": 0.9733
   },
   {
    "name": "Mystic Games",
@@ -11623,7 +11623,7 @@
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-02T20:16:10+00:00",
    "expected": null,
-   "date_checked": "2026-11-24T06:20:39+00:00"
+   "date_checked": "2026-12-01T23:34:53+00:00"
   },
   {
    "shop": "Chaos Cards",
@@ -11634,7 +11634,7 @@
    "seeded": true,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-02T20:16:10+00:00",
-   "date_checked": "2026-11-24T06:20:39+00:00"
+   "date_checked": "2026-12-01T23:34:53+00:00"
   },
   {
    "shop": "Chaos Cards",
@@ -11645,7 +11645,7 @@
    "seeded": true,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-02T20:16:10+00:00",
-   "date_checked": "2026-11-24T06:20:39+00:00"
+   "date_checked": "2026-12-01T23:34:53+00:00"
   },
   {
    "shop": "Chaos Cards",
@@ -11656,7 +11656,7 @@
    "seeded": true,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-02T20:16:10+00:00",
-   "date_checked": "2026-11-24T06:20:39+00:00"
+   "date_checked": "2026-12-01T23:34:53+00:00"
   },
   {
    "shop": "Chaos Cards",
@@ -11667,7 +11667,7 @@
    "seeded": true,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-02T20:16:10+00:00",
-   "date_checked": "2026-11-24T06:20:39+00:00"
+   "date_checked": "2026-12-01T23:34:53+00:00"
   },
   {
    "shop": "Chaos Cards",
@@ -11678,7 +11678,7 @@
    "seeded": true,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-02T20:16:10+00:00",
-   "date_checked": "2026-11-24T06:20:39+00:00"
+   "date_checked": "2026-12-01T23:34:53+00:00"
   },
   {
    "shop": "Chaos Cards",
@@ -11689,7 +11689,7 @@
    "seeded": true,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-02T20:16:10+00:00",
-   "date_checked": "2026-11-24T06:20:39+00:00"
+   "date_checked": "2026-12-01T23:34:53+00:00"
   },
   {
    "shop": "Chaos Cards",
@@ -11700,7 +11700,7 @@
    "seeded": true,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-02T20:16:10+00:00",
-   "date_checked": "2026-11-24T06:25:37+00:00"
+   "date_checked": "2026-12-01T23:34:53+00:00"
   },
   {
    "shop": "Chaos Cards",
@@ -11711,7 +11711,7 @@
    "seeded": true,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-02T20:16:10+00:00",
-   "date_checked": "2026-11-24T06:25:37+00:00"
+   "date_checked": "2026-12-01T23:34:53+00:00"
   },
   {
    "shop": "Chaos Cards",
@@ -11722,7 +11722,7 @@
    "seeded": true,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-02T20:16:10+00:00",
-   "date_checked": "2026-11-24T06:25:37+00:00"
+   "date_checked": "2026-12-01T23:34:53+00:00"
   },
   {
    "shop": "Chaos Cards",
@@ -11733,7 +11733,7 @@
    "seeded": true,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-02T20:16:10+00:00",
-   "date_checked": "2026-11-24T06:25:37+00:00"
+   "date_checked": "2026-12-01T23:34:53+00:00"
   }
  ],
  "amazon_auto": []
