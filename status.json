@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:50:38+00:00",
+ "updated": "2026-12-03T19:55:37+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -89,7 +89,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.0452
+   "uptime": 0.0443
   },
   {
    "name": "Double Sleeved",
@@ -98,7 +98,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9845
+   "uptime": 0.9848
   },
   {
    "name": "Magic Madhouse",
@@ -383,7 +383,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.9851
+   "uptime": 0.9854
   },
   {
    "name": "Firestorm Games",
@@ -825,7 +825,7 @@
      "cart": "https://zatu.com/cart/56945082827130:1"
     }
    ],
-   "uptime": 0.9824
+   "uptime": 0.9828
   },
   {
    "name": "Hokey Poke Games",
@@ -1061,7 +1061,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9822
+   "uptime": 0.9826
   },
   {
    "name": "The Dice Dungeon",
@@ -1423,7 +1423,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution - Pitch Black Booster Box",
-     "price": 952.48,
+     "price": 224.77,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-pitch-black-booster-box",
      "over_rrp": true,
@@ -1866,7 +1866,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9816
+   "uptime": 0.982
   },
   {
    "name": "TCG Paradise",
@@ -3678,7 +3678,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9831
+   "uptime": 0.9834
   },
   {
    "name": "Poke Collect",
@@ -3973,7 +3973,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9821
+   "uptime": 0.9825
   },
   {
    "name": "The Card Vault",
@@ -4343,7 +4343,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.983
+   "uptime": 0.9833
   },
   {
    "name": "Iconic TCG",
@@ -5568,7 +5568,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9848
+   "uptime": 0.9851
   },
   {
    "name": "Evolvault",
@@ -7064,7 +7064,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9816
+   "uptime": 0.982
   },
   {
    "name": "Hoodlums UK",
@@ -7479,7 +7479,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9834
+   "uptime": 0.9837
   },
   {
    "name": "The TCG Shop",
@@ -7750,7 +7750,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/56533268005248:1"
     }
    ],
-   "uptime": 0.6927
+   "uptime": 0.6988
   },
   {
    "name": "120HP",
@@ -8462,7 +8462,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9834
+   "uptime": 0.9837
   },
   {
    "name": "JET Cards",
@@ -9932,7 +9932,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9822
+   "uptime": 0.9826
   },
   {
    "name": "Mystic Games",
