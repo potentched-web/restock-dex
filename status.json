@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T10:12:41+00:00",
+ "updated": "2026-12-05T18:18:46+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
    "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon",
    "skip": null,
-   "error": "HTTP Error 403: Forbidden",
+   "error": null,
    "mode": "page",
    "items": [
     {
@@ -93,7 +93,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.1396
+   "uptime": 0.1568
   },
   {
    "name": "Double Sleeved",
@@ -102,7 +102,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.8869
+   "uptime": 0.8892
   },
   {
    "name": "Magic Madhouse",
@@ -387,7 +387,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.8871
+   "uptime": 0.8894
   },
   {
    "name": "Firestorm Games",
@@ -802,7 +802,7 @@
      "cart": "https://zatu.com/cart/56945082827130:1"
     }
    ],
-   "uptime": 0.871
+   "uptime": 0.8736
   },
   {
    "name": "Hokey Poke Games",
@@ -884,7 +884,7 @@
      "cart": "https://hokeypokegames.co.uk/cart/54634059956571:1"
     }
    ],
-   "uptime": 0.8912
+   "uptime": 0.8934
   },
   {
    "name": "Collectors Edge",
@@ -1056,7 +1056,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.8709
+   "uptime": 0.8735
   },
   {
    "name": "The Dice Dungeon",
@@ -1615,7 +1615,7 @@
      "cart": "https://thedicedungeon.co.uk/cart/56594268324219:1"
     }
    ],
-   "uptime": 0.8916
+   "uptime": 0.8938
   },
   {
    "name": "Packrat",
@@ -1888,7 +1888,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.886
+   "uptime": 0.8883
   },
   {
    "name": "TCG Paradise",
@@ -2492,7 +2492,7 @@
      "cart": "https://tcgparadise.co.uk/cart/59885897646425:1"
     }
    ],
-   "uptime": 0.8763
+   "uptime": 0.8788
   },
   {
    "name": "TCGora",
@@ -3709,7 +3709,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.8713
+   "uptime": 0.8739
   },
   {
    "name": "Poke Collect",
@@ -3836,7 +3836,7 @@
      "cart": "https://poke-collect.com/cart/57800927838391:1"
     }
    ],
-   "uptime": 0.9071
+   "uptime": 0.909
   },
   {
    "name": "Card Cavern",
@@ -3844,12 +3844,7 @@
    "skip": null,
    "error": null,
    "mode": "page",
-   "items": [
-    {
-     "title": "Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
-     "url": "https://cardcavern.co.uk/"
-    }
-   ],
+   "items": [],
    "uptime": 0.9976
   },
   {
@@ -4004,7 +3999,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.8709
+   "uptime": 0.8735
   },
   {
    "name": "The Card Vault",
@@ -4356,7 +4351,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.8713
+   "uptime": 0.8739
   },
   {
    "name": "Iconic TCG",
@@ -4508,15 +4503,6 @@
      "over_rrp": false,
      "rrp": null,
      "cart": "https://iconic-tcg.com/cart/60148328530252:1"
-    },
-    {
-     "title": "Pok\u00e9mon TCG: Black Bolt & White Flare - Unova Mini Tin - Mienshao & Klinklang",
-     "price": 11.99,
-     "available": false,
-     "url": "https://iconic-tcg.com/products/pokemon-tcg-black-bolt-white-flare-unova-mini-tin-mienshao-klinklang",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://iconic-tcg.com/cart/58325789081932:1"
     },
     {
      "title": "Pok\u00e9mon TCG: Black Bolt - Booster Bundle Display (10 Bundles)",
@@ -5572,7 +5558,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9032
+   "uptime": 0.9051
   },
   {
    "name": "Evolvault",
@@ -5870,7 +5856,7 @@
      "cart": "https://evolvault.com/cart/52921980420426:1"
     }
    ],
-   "uptime": 0.8763
+   "uptime": 0.8788
   },
   {
    "name": "Hobby Addicts",
@@ -7068,7 +7054,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.8868
+   "uptime": 0.8891
   },
   {
    "name": "Hoodlums UK",
@@ -7483,7 +7469,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9039
+   "uptime": 0.9058
   },
   {
    "name": "The TCG Shop",
@@ -7593,7 +7579,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: 30th Celebration Elite Trainer Box",
-     "price": 129.99,
+     "price": 119.99,
      "available": true,
      "url": "https://www.thetcgshop.co.uk/products/pokemon-tcg-30th-celebration-elite-trainer-box",
      "over_rrp": true,
@@ -7754,7 +7740,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/56533268005248:1"
     }
    ],
-   "uptime": 0.7728
+   "uptime": 0.7773
   },
   {
    "name": "120HP",
@@ -8466,7 +8452,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.8714
+   "uptime": 0.874
   },
   {
    "name": "JET Cards",
@@ -8575,7 +8561,7 @@
      "cart": "https://jetcards.uk/cart/59211856085373:1"
     }
    ],
-   "uptime": 0.8926
+   "uptime": 0.8947
   },
   {
    "name": "Berry Brand Supply TCG",
@@ -8648,7 +8634,7 @@
      "cart": "https://www.bbstcg.co.uk/cart/57169842471290:1"
     }
    ],
-   "uptime": 0.8916
+   "uptime": 0.8938
   },
   {
    "name": "Monster Card Corner",
@@ -8696,7 +8682,7 @@
     {
      "title": "Pokemon TCG - 30th Celebration - Booster Bundle",
      "price": 94.0,
-     "available": true,
+     "available": false,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-30th-celebration-booster-bundle-6-packs",
      "over_rrp": true,
      "rrp": 24.99,
@@ -9209,7 +9195,7 @@
     {
      "title": "Pokemon TCG - Mega Evolution - Pitch Black - Booster Bundle",
      "price": 57.0,
-     "available": true,
+     "available": false,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-pitch-black-booster-bundle-6-packs",
      "over_rrp": true,
      "rrp": 24.99,
@@ -9326,7 +9312,7 @@
     {
      "title": "Pok\u00e9mon TCG - Charizard ex Special Collection",
      "price": 75.0,
-     "available": true,
+     "available": false,
      "url": "https://monstercardcorner.co.uk/products/charizard-ex-special-collection",
      "over_rrp": false,
      "rrp": null,
@@ -9936,7 +9922,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9014
+   "uptime": 0.9034
   },
   {
    "name": "Mystic Games",
@@ -9989,7 +9975,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.8916
+   "uptime": 0.8938
   },
   {
    "name": "Asmodee UK",
