@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T19:36:01+00:00",
+ "updated": "2026-12-05T01:26:17+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
    "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon",
    "skip": null,
-   "error": "HTTP Error 403: Forbidden",
+   "error": null,
    "mode": "page",
    "items": [
     {
@@ -21,11 +21,19 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     },
     {
-     "title": "Pokemon Deck Crafter's Collection",
+     "title": "Pokemon Mega Evolution Ascended Heroes - Mini Tin Clefairy",
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     },
     {
-     "title": "Pokemon Mega Evolution Ascended Heroes - Elite Trainer Box",
+     "title": "Pokemon Mega Evolution Ascended Heroes - Mini Tin Pikachu",
+     "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
+    },
+    {
+     "title": "Pokemon Mega Evolution Ascended Heroes - Mini Tin Togepi",
+     "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
+    },
+    {
+     "title": "Pokemon Mega Evolution Ascended Heroes - Mini Tin Zorua",
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     },
     {
@@ -57,15 +65,11 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     },
     {
-     "title": "Pokemon Mega Evolution Pitch Black Premium Checklane Blister Luxray",
+     "title": "Pokemon Mega Forces Random Tin",
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     },
     {
      "title": "Pokemon Mega Rayquaza EX Premium Tournament Collection",
-     "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
-    },
-    {
-     "title": "Pokemon Scarlet & Violet Destined Rivals Booster Box (36 Packs)",
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     },
     {
@@ -89,16 +93,16 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.0256
+   "uptime": 0.0451
   },
   {
    "name": "Double Sleeved",
    "url": "https://www.doublesleeved.co.uk/collections/pre-orders",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9912
+   "uptime": 0.9714
   },
   {
    "name": "Magic Madhouse",
@@ -118,7 +122,7 @@
    "name": "Total Cards",
    "url": "https://www.totalcards.net/collections/pokemon",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -383,7 +387,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.9916
+   "uptime": 0.9718
   },
   {
    "name": "Firestorm Games",
@@ -407,7 +411,7 @@
    "name": "Zatu Games",
    "url": "https://zatu.com/collections/trading-card-games-pokemon-tcg",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -798,13 +802,13 @@
      "cart": "https://zatu.com/cart/56945082827130:1"
     }
    ],
-   "uptime": 0.9898
+   "uptime": 0.97
   },
   {
    "name": "Hokey Poke Games",
    "url": "https://hokeypokegames.co.uk/collections/all-pokemon",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -880,13 +884,13 @@
      "cart": "https://hokeypokegames.co.uk/cart/54634059956571:1"
     }
    ],
-   "uptime": 0.9976
+   "uptime": 0.9776
   },
   {
    "name": "Collectors Edge",
    "url": "https://collectorsedge.co.uk/collections/pokemon",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -1061,13 +1065,13 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9897
+   "uptime": 0.9699
   },
   {
    "name": "The Dice Dungeon",
    "url": "https://thedicedungeon.co.uk/collections/all",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -1620,7 +1624,7 @@
      "cart": "https://thedicedungeon.co.uk/cart/56594268324219:1"
     }
    ],
-   "uptime": 0.9976
+   "uptime": 0.9776
   },
   {
    "name": "Packrat",
@@ -1880,7 +1884,7 @@
    "name": "Titan Cards",
    "url": "https://titancards.co.uk/collections/pokemon",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -1893,13 +1897,13 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9894
+   "uptime": 0.9696
   },
   {
    "name": "TCG Paradise",
    "url": "https://tcgparadise.co.uk/",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -2497,13 +2501,13 @@
      "cart": "https://tcgparadise.co.uk/cart/59885897646425:1"
     }
    ],
-   "uptime": 0.9976
+   "uptime": 0.9776
   },
   {
    "name": "TCGora",
    "url": "https://tcgora.com/",
    "skip": null,
-   "error": "HTTP Error 423: Locked",
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -2891,7 +2895,7 @@
    "name": "Pixel Hub",
    "url": "https://pixel-hub.co.uk/collections/pokemon",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -3714,13 +3718,13 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9902
+   "uptime": 0.9704
   },
   {
    "name": "Poke Collect",
    "url": "https://poke-collect.com/",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -3841,7 +3845,7 @@
      "cart": "https://poke-collect.com/cart/57800927838391:1"
     }
    ],
-   "uptime": 0.9976
+   "uptime": 0.9776
   },
   {
    "name": "Card Cavern",
@@ -3849,19 +3853,14 @@
    "skip": null,
    "error": null,
    "mode": "page",
-   "items": [
-    {
-     "title": "Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
-     "url": "https://cardcavern.co.uk/"
-    }
-   ],
+   "items": [],
    "uptime": 0.9976
   },
   {
    "name": "Dice Cup Cafe",
    "url": "https://dicecupcafe.co.uk/collections/pokemon",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -4009,13 +4008,13 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9897
+   "uptime": 0.9699
   },
   {
    "name": "The Card Vault",
    "url": "https://thecardvault.co.uk/collections/pokemon-new-releases",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -4370,13 +4369,13 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.9902
+   "uptime": 0.9704
   },
   {
    "name": "Iconic TCG",
    "url": "https://iconic-tcg.com/collections/pokemon",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -5586,13 +5585,13 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9914
+   "uptime": 0.9716
   },
   {
    "name": "Evolvault",
    "url": "https://evolvault.com/",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -5884,13 +5883,13 @@
      "cart": "https://evolvault.com/cart/52921980420426:1"
     }
    ],
-   "uptime": 0.9976
+   "uptime": 0.9776
   },
   {
    "name": "Hobby Addicts",
    "url": "https://www.hobby-addicts.com/collections/pokemon-tcg",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -6750,21 +6749,21 @@
     },
     {
      "title": "Pokemon: Scarlet & Violet Build & Battle Box",
-     "price": 26.99,
-     "available": false,
-     "url": "https://www.hobby-addicts.com/products/pokemon-scarlet-violet-build-battle-box",
-     "over_rrp": true,
-     "rrp": 19.99,
-     "cart": "https://www.hobby-addicts.com/cart/51666068275507:1"
-    },
-    {
-     "title": "Pokemon: Scarlet & Violet Build & Battle Box",
      "price": 24.99,
      "available": false,
      "url": "https://www.hobby-addicts.com/products/pokemon-scarlet-violet-build-battle-box-1",
      "over_rrp": true,
      "rrp": 19.99,
      "cart": "https://www.hobby-addicts.com/cart/44835975561523:1"
+    },
+    {
+     "title": "Pokemon: Scarlet & Violet Build & Battle Box",
+     "price": 26.99,
+     "available": false,
+     "url": "https://www.hobby-addicts.com/products/pokemon-scarlet-violet-build-battle-box",
+     "over_rrp": true,
+     "rrp": 19.99,
+     "cart": "https://www.hobby-addicts.com/cart/51666068275507:1"
     },
     {
      "title": "Pokemon: Scarlet & Violet Build & Battle Stadium",
@@ -7082,13 +7081,13 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9894
+   "uptime": 0.9696
   },
   {
    "name": "Hoodlums UK",
    "url": "https://hoodlumsuk.com/collections/pokemon",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -7497,13 +7496,13 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9904
+   "uptime": 0.9706
   },
   {
    "name": "The TCG Shop",
    "url": "https://www.thetcgshop.co.uk/collections/pokemon",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -7768,13 +7767,13 @@
      "cart": "https://www.thetcgshop.co.uk/cart/56533268005248:1"
     }
    ],
-   "uptime": 0.8253
+   "uptime": 0.8088
   },
   {
    "name": "120HP",
    "url": "https://www.120hp.co.uk/collections/sealed-pokemon-trading-card-game-products",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -8480,13 +8479,13 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9904
+   "uptime": 0.9706
   },
   {
    "name": "JET Cards",
    "url": "https://jetcards.uk/",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -8589,13 +8588,13 @@
      "cart": "https://jetcards.uk/cart/59211856085373:1"
     }
    ],
-   "uptime": 0.9976
+   "uptime": 0.9776
   },
   {
    "name": "Berry Brand Supply TCG",
    "url": "https://www.bbstcg.co.uk/",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -8662,13 +8661,13 @@
      "cart": "https://www.bbstcg.co.uk/cart/57169842471290:1"
     }
    ],
-   "uptime": 0.9976
+   "uptime": 0.9776
   },
   {
    "name": "Monster Card Corner",
    "url": "https://monstercardcorner.co.uk/collections/pokemon",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -9950,7 +9949,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9897
+   "uptime": 0.9699
   },
   {
    "name": "Mystic Games",
@@ -10000,10 +9999,10 @@
    "name": "Japan2UK",
    "url": "https://www.japan2uk.com/",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9976
+   "uptime": 0.9776
   },
   {
    "name": "Asmodee UK",
@@ -10259,6 +10258,36 @@
   }
  ],
  "alerts": [
+  {
+   "time": "2026-12-05T01:26:17+00:00",
+   "site": "Chaos Cards",
+   "text": "New on page: Pokemon Mega Evolution Ascended Heroes - Mini Tin Clefairy",
+   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
+  },
+  {
+   "time": "2026-12-05T01:26:17+00:00",
+   "site": "Chaos Cards",
+   "text": "New on page: Pokemon Mega Evolution Ascended Heroes - Mini Tin Pikachu",
+   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
+  },
+  {
+   "time": "2026-12-05T01:26:17+00:00",
+   "site": "Chaos Cards",
+   "text": "New on page: Pokemon Mega Evolution Ascended Heroes - Mini Tin Togepi",
+   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
+  },
+  {
+   "time": "2026-12-05T01:26:17+00:00",
+   "site": "Chaos Cards",
+   "text": "New on page: Pokemon Mega Evolution Ascended Heroes - Mini Tin Zorua",
+   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
+  },
+  {
+   "time": "2026-12-05T01:26:17+00:00",
+   "site": "Chaos Cards",
+   "text": "New on page: Pokemon Mega Forces Random Tin",
+   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
+  },
   {
    "time": "2026-12-04T18:51:03+00:00",
    "site": "Iconic TCG",
@@ -10828,36 +10857,6 @@
    "site": "Monster Card Corner",
    "text": "BACK IN STOCK: Pokemon TCG - Mega Charizard Y ex Tin \u00a354.00",
    "url": "https://monstercardcorner.co.uk/cart/56887543693656:1"
-  },
-  {
-   "time": "2026-11-25T20:10:01+00:00",
-   "site": "Monster Card Corner",
-   "text": "BACK IN STOCK: Pok\u00e9mon TCG - Charizard ex Special Collection \u00a375.00",
-   "url": "https://monstercardcorner.co.uk/cart/54833227497816:1"
-  },
-  {
-   "time": "2026-11-25T11:03:51+00:00",
-   "site": "Monster Card Corner",
-   "text": "BACK IN STOCK: Pokemon TCG - Lumiose City Mini Tin - Gallade and Goomy \u00a320.00",
-   "url": "https://monstercardcorner.co.uk/cart/57445451268440:1"
-  },
-  {
-   "time": "2026-11-25T11:03:51+00:00",
-   "site": "Monster Card Corner",
-   "text": "BACK IN STOCK: Pokemon TCG - Lumiose City Mini Tin - Meganium and Meowstic \u00a320.00",
-   "url": "https://monstercardcorner.co.uk/cart/57445449597272:1"
-  },
-  {
-   "time": "2026-11-25T11:03:51+00:00",
-   "site": "Monster Card Corner",
-   "text": "BACK IN STOCK: Pokemon TCG - Lumiose City Mini Tin - Salamence and Litleo \u00a320.00",
-   "url": "https://monstercardcorner.co.uk/cart/57445449171288:1"
-  },
-  {
-   "time": "2026-11-25T11:03:51+00:00",
-   "site": "Monster Card Corner",
-   "text": "BACK IN STOCK: Pokemon TCG - Lumiose City Mini Tin - Feraligatr and Budew \u00a320.00",
-   "url": "https://monstercardcorner.co.uk/cart/57445450645848:1"
   }
  ],
  "wishlist": [
@@ -11193,7 +11192,7 @@
    "seeded": false,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-20T20:52:03+00:00",
-   "date_checked": "2026-11-27T21:02:11+00:00"
+   "date_checked": "2026-12-05T01:26:17+00:00"
   },
   {
    "shop": "Chaos Cards",
@@ -11204,7 +11203,7 @@
    "seeded": false,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-20T20:52:03+00:00",
-   "date_checked": "2026-11-27T21:02:11+00:00"
+   "date_checked": "2026-12-05T01:26:17+00:00"
   },
   {
    "shop": "Chaos Cards",
@@ -11215,7 +11214,7 @@
    "seeded": false,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-20T20:52:03+00:00",
-   "date_checked": "2026-11-27T21:02:11+00:00"
+   "date_checked": "2026-12-05T01:26:17+00:00"
   },
   {
    "shop": "Poke Collect",
@@ -11226,7 +11225,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-11-20T20:52:03+00:00",
    "expected": "2027-12-02",
-   "date_checked": "2026-11-27T21:02:11+00:00"
+   "date_checked": "2026-12-05T01:26:17+00:00"
   },
   {
    "shop": "Poke Collect",
@@ -11237,7 +11236,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-11-20T20:52:03+00:00",
    "expected": null,
-   "date_checked": "2026-11-27T21:02:11+00:00"
+   "date_checked": "2026-12-05T01:26:17+00:00"
   },
   {
    "shop": "Total Cards",
@@ -11402,7 +11401,7 @@
    "seeded": false,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-13T14:32:41+00:00",
-   "date_checked": "2026-11-27T21:02:11+00:00"
+   "date_checked": "2026-12-05T01:26:17+00:00"
   },
   {
    "shop": "Total Cards",
@@ -11424,7 +11423,7 @@
    "seeded": false,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-06T13:11:19+00:00",
-   "date_checked": "2026-11-27T21:02:11+00:00"
+   "date_checked": "2026-12-05T01:26:17+00:00"
   },
   {
    "shop": "Chaos Cards",
@@ -11435,7 +11434,7 @@
    "seeded": false,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-06T13:11:19+00:00",
-   "date_checked": "2026-11-27T21:02:11+00:00"
+   "date_checked": "2026-12-05T01:26:17+00:00"
   },
   {
    "shop": "Iconic TCG",
@@ -11446,7 +11445,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-11-06T10:01:20+00:00",
    "expected": "2026-09-16",
-   "date_checked": "2026-11-27T21:02:11+00:00"
+   "date_checked": "2026-12-05T01:26:17+00:00"
   }
  ],
  "amazon_auto": []
