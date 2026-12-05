@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:32:40+00:00",
+ "updated": "2026-12-05T01:38:44+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -93,16 +93,16 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.0642
+   "uptime": 0.0829
   },
   {
    "name": "Double Sleeved",
    "url": "https://www.doublesleeved.co.uk/collections/pre-orders",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.952
+   "uptime": 0.953
   },
   {
    "name": "Magic Madhouse",
@@ -122,7 +122,7 @@
    "name": "Total Cards",
    "url": "https://www.totalcards.net/collections/pokemon",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -387,7 +387,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.9524
+   "uptime": 0.9534
   },
   {
    "name": "Firestorm Games",
@@ -802,13 +802,13 @@
      "cart": "https://zatu.com/cart/56945082827130:1"
     }
    ],
-   "uptime": 0.9506
+   "uptime": 0.9316
   },
   {
    "name": "Hokey Poke Games",
    "url": "https://hokeypokegames.co.uk/collections/all-pokemon",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -884,7 +884,7 @@
      "cart": "https://hokeypokegames.co.uk/cart/54634059956571:1"
     }
    ],
-   "uptime": 0.958
+   "uptime": 0.9588
   },
   {
    "name": "Collectors Edge",
@@ -1065,7 +1065,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9505
+   "uptime": 0.9315
   },
   {
    "name": "The Dice Dungeon",
@@ -1624,7 +1624,7 @@
      "cart": "https://thedicedungeon.co.uk/cart/56594268324219:1"
     }
    ],
-   "uptime": 0.958
+   "uptime": 0.9388
   },
   {
    "name": "Packrat",
@@ -1897,7 +1897,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9502
+   "uptime": 0.9312
   },
   {
    "name": "TCG Paradise",
@@ -2501,7 +2501,7 @@
      "cart": "https://tcgparadise.co.uk/cart/59885897646425:1"
     }
    ],
-   "uptime": 0.958
+   "uptime": 0.9388
   },
   {
    "name": "TCGora",
@@ -3718,13 +3718,13 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.951
+   "uptime": 0.932
   },
   {
    "name": "Poke Collect",
    "url": "https://poke-collect.com/",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -3774,7 +3774,7 @@
     },
     {
      "title": "Mega Evolution: Flowing Fists Booster Box (Pre-Order)",
-     "price": 199.95,
+     "price": 179.95,
      "available": true,
      "url": "https://poke-collect.com/products/mega-evolution-flowing-fists-booster-box",
      "over_rrp": true,
@@ -3783,7 +3783,7 @@
     },
     {
      "title": "Mega Evolution: Flowing Fists Booster Bundle (Pre-Order)",
-     "price": 42.95,
+     "price": 39.95,
      "available": true,
      "url": "https://poke-collect.com/products/mega-evolution-flowing-fists-booster-bundle",
      "over_rrp": true,
@@ -3792,7 +3792,7 @@
     },
     {
      "title": "Mega Evolution: Flowing Fists Elite Trainer Box (Pre-Order)",
-     "price": 89.95,
+     "price": 79.95,
      "available": true,
      "url": "https://poke-collect.com/products/mega-evolution-flowing-fists-elite-trainer-box",
      "over_rrp": true,
@@ -3845,7 +3845,7 @@
      "cart": "https://poke-collect.com/cart/57800927838391:1"
     }
    ],
-   "uptime": 0.958
+   "uptime": 0.9588
   },
   {
    "name": "Card Cavern",
@@ -4008,7 +4008,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9505
+   "uptime": 0.9315
   },
   {
    "name": "The Card Vault",
@@ -4369,7 +4369,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.951
+   "uptime": 0.932
   },
   {
    "name": "Iconic TCG",
@@ -5585,7 +5585,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9522
+   "uptime": 0.9332
   },
   {
    "name": "Evolvault",
@@ -5883,7 +5883,7 @@
      "cart": "https://evolvault.com/cart/52921980420426:1"
     }
    ],
-   "uptime": 0.958
+   "uptime": 0.9388
   },
   {
    "name": "Hobby Addicts",
@@ -7081,7 +7081,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9502
+   "uptime": 0.9312
   },
   {
    "name": "Hoodlums UK",
@@ -7496,7 +7496,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9512
+   "uptime": 0.9322
   },
   {
    "name": "The TCG Shop",
@@ -7767,7 +7767,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/56533268005248:1"
     }
    ],
-   "uptime": 0.7926
+   "uptime": 0.7767
   },
   {
    "name": "120HP",
@@ -8479,7 +8479,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9512
+   "uptime": 0.9322
   },
   {
    "name": "JET Cards",
@@ -8588,7 +8588,7 @@
      "cart": "https://jetcards.uk/cart/59211856085373:1"
     }
    ],
-   "uptime": 0.958
+   "uptime": 0.9388
   },
   {
    "name": "Berry Brand Supply TCG",
@@ -8661,13 +8661,13 @@
      "cart": "https://www.bbstcg.co.uk/cart/57169842471290:1"
     }
    ],
-   "uptime": 0.958
+   "uptime": 0.9388
   },
   {
    "name": "Monster Card Corner",
    "url": "https://monstercardcorner.co.uk/collections/pokemon",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -9149,7 +9149,7 @@
     },
     {
      "title": "Pokemon TCG - Mega Evolution - Delta Reign - Booster Box (Pre-Order)",
-     "price": 231.0,
+     "price": 230.0,
      "available": false,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-delta-reign-booster-box",
      "over_rrp": true,
@@ -9374,7 +9374,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG - Mega Charizard X EX Ultra Premium Collection",
-     "price": 231.0,
+     "price": 230.0,
      "available": false,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-mega-charizard-x-ex-ultra-premium-collection",
      "over_rrp": true,
@@ -9949,7 +9949,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9505
+   "uptime": 0.9515
   },
   {
    "name": "Mystic Games",
@@ -10002,7 +10002,7 @@
    "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [],
-   "uptime": 0.958
+   "uptime": 0.9388
   },
   {
    "name": "Asmodee UK",
