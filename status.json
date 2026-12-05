@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:38:44+00:00",
+ "updated": "2026-12-05T01:44:17+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -93,16 +93,16 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.0829
+   "uptime": 0.1012
   },
   {
    "name": "Double Sleeved",
    "url": "https://www.doublesleeved.co.uk/collections/pre-orders",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [],
-   "uptime": 0.953
+   "uptime": 0.9339
   },
   {
    "name": "Magic Madhouse",
@@ -122,7 +122,7 @@
    "name": "Total Cards",
    "url": "https://www.totalcards.net/collections/pokemon",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -387,7 +387,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.9534
+   "uptime": 0.9343
   },
   {
    "name": "Firestorm Games",
@@ -802,13 +802,13 @@
      "cart": "https://zatu.com/cart/56945082827130:1"
     }
    ],
-   "uptime": 0.9316
+   "uptime": 0.913
   },
   {
    "name": "Hokey Poke Games",
    "url": "https://hokeypokegames.co.uk/collections/all-pokemon",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -884,7 +884,7 @@
      "cart": "https://hokeypokegames.co.uk/cart/54634059956571:1"
     }
    ],
-   "uptime": 0.9588
+   "uptime": 0.9396
   },
   {
    "name": "Collectors Edge",
@@ -1065,7 +1065,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9315
+   "uptime": 0.9129
   },
   {
    "name": "The Dice Dungeon",
@@ -1624,7 +1624,7 @@
      "cart": "https://thedicedungeon.co.uk/cart/56594268324219:1"
     }
    ],
-   "uptime": 0.9388
+   "uptime": 0.92
   },
   {
    "name": "Packrat",
@@ -1897,7 +1897,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9312
+   "uptime": 0.9126
   },
   {
    "name": "TCG Paradise",
@@ -2501,13 +2501,13 @@
      "cart": "https://tcgparadise.co.uk/cart/59885897646425:1"
     }
    ],
-   "uptime": 0.9388
+   "uptime": 0.92
   },
   {
    "name": "TCGora",
    "url": "https://tcgora.com/",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 423: Locked",
    "mode": "shopify",
    "items": [
     {
@@ -3718,13 +3718,13 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.932
+   "uptime": 0.9134
   },
   {
    "name": "Poke Collect",
    "url": "https://poke-collect.com/",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -3845,7 +3845,7 @@
      "cart": "https://poke-collect.com/cart/57800927838391:1"
     }
    ],
-   "uptime": 0.9588
+   "uptime": 0.9396
   },
   {
    "name": "Card Cavern",
@@ -4008,7 +4008,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9315
+   "uptime": 0.9129
   },
   {
    "name": "The Card Vault",
@@ -4369,13 +4369,13 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.932
+   "uptime": 0.9134
   },
   {
    "name": "Iconic TCG",
    "url": "https://iconic-tcg.com/collections/pokemon",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -5585,7 +5585,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9332
+   "uptime": 0.9345
   },
   {
    "name": "Evolvault",
@@ -5883,7 +5883,7 @@
      "cart": "https://evolvault.com/cart/52921980420426:1"
     }
    ],
-   "uptime": 0.9388
+   "uptime": 0.92
   },
   {
    "name": "Hobby Addicts",
@@ -7081,7 +7081,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9312
+   "uptime": 0.9126
   },
   {
    "name": "Hoodlums UK",
@@ -7496,7 +7496,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9322
+   "uptime": 0.9136
   },
   {
    "name": "The TCG Shop",
@@ -7767,7 +7767,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/56533268005248:1"
     }
    ],
-   "uptime": 0.7767
+   "uptime": 0.7612
   },
   {
    "name": "120HP",
@@ -8479,7 +8479,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9322
+   "uptime": 0.9136
   },
   {
    "name": "JET Cards",
@@ -8588,7 +8588,7 @@
      "cart": "https://jetcards.uk/cart/59211856085373:1"
     }
    ],
-   "uptime": 0.9388
+   "uptime": 0.92
   },
   {
    "name": "Berry Brand Supply TCG",
@@ -8661,13 +8661,13 @@
      "cart": "https://www.bbstcg.co.uk/cart/57169842471290:1"
     }
    ],
-   "uptime": 0.9388
+   "uptime": 0.92
   },
   {
    "name": "Monster Card Corner",
    "url": "https://monstercardcorner.co.uk/collections/pokemon",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -9949,7 +9949,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9515
+   "uptime": 0.9325
   },
   {
    "name": "Mystic Games",
@@ -10002,7 +10002,7 @@
    "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9388
+   "uptime": 0.92
   },
   {
    "name": "Asmodee UK",
