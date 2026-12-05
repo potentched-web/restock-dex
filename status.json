@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T02:07:20+00:00",
+ "updated": "2026-12-05T09:27:42+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
    "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "mode": "page",
    "items": [
     {
@@ -93,16 +93,16 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.171
+   "uptime": 0.1676
   },
   {
    "name": "Double Sleeved",
    "url": "https://www.doublesleeved.co.uk/collections/pre-orders",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.8614
+   "uptime": 0.8642
   },
   {
    "name": "Magic Madhouse",
@@ -122,7 +122,7 @@
    "name": "Total Cards",
    "url": "https://www.totalcards.net/collections/pokemon",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -387,7 +387,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.8618
+   "uptime": 0.8646
   },
   {
    "name": "Firestorm Games",
@@ -411,7 +411,7 @@
    "name": "Zatu Games",
    "url": "https://zatu.com/collections/trading-card-games-pokemon-tcg",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -802,13 +802,13 @@
      "cart": "https://zatu.com/cart/56945082827130:1"
     }
    ],
-   "uptime": 0.8421
+   "uptime": 0.8453
   },
   {
    "name": "Hokey Poke Games",
    "url": "https://hokeypokegames.co.uk/collections/all-pokemon",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -884,13 +884,13 @@
      "cart": "https://hokeypokegames.co.uk/cart/54634059956571:1"
     }
    ],
-   "uptime": 0.8667
+   "uptime": 0.8694
   },
   {
    "name": "Collectors Edge",
    "url": "https://collectorsedge.co.uk/collections/pokemon",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -946,15 +946,6 @@
      "over_rrp": false,
      "rrp": null,
      "cart": "https://collectorsedge.co.uk/cart/52432792518995:1"
-    },
-    {
-     "title": "Pokemon TCG: Delta Reign - Booster Box (36 Packs)",
-     "price": 154.99,
-     "available": false,
-     "url": "https://collectorsedge.co.uk/products/pokemon-tcg-delta-reign-booster-box-36-packs",
-     "over_rrp": false,
-     "rrp": 155.0,
-     "cart": "https://collectorsedge.co.uk/cart/55269685428563:1"
     },
     {
      "title": "Pokemon TCG: First Partner Illustration Collection - Series 2",
@@ -1065,13 +1056,13 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.842
+   "uptime": 0.8452
   },
   {
    "name": "The Dice Dungeon",
    "url": "https://thedicedungeon.co.uk/collections/all",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -1624,7 +1615,7 @@
      "cart": "https://thedicedungeon.co.uk/cart/56594268324219:1"
     }
    ],
-   "uptime": 0.8674
+   "uptime": 0.8701
   },
   {
    "name": "Packrat",
@@ -1884,7 +1875,7 @@
    "name": "Titan Cards",
    "url": "https://titancards.co.uk/collections/pokemon",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -1897,13 +1888,13 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.8605
+   "uptime": 0.8633
   },
   {
    "name": "TCG Paradise",
    "url": "https://tcgparadise.co.uk/",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -1981,7 +1972,7 @@
     {
      "title": "Pokemon TCG: 30th Celebration Ultra Premium Collection (UPC) Night",
      "price": 359.99,
-     "available": false,
+     "available": true,
      "url": "https://tcgparadise.co.uk/products/pokemon-tcg-30th-celebration-ultra-premium-collection-upc-night",
      "over_rrp": true,
      "rrp": 169.99,
@@ -2501,13 +2492,13 @@
      "cart": "https://tcgparadise.co.uk/cart/59885897646425:1"
     }
    ],
-   "uptime": 0.8486
+   "uptime": 0.8516
   },
   {
    "name": "TCGora",
    "url": "https://tcgora.com/",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 423: Locked",
    "mode": "shopify",
    "items": [
     {
@@ -2895,12 +2886,12 @@
    "name": "Pixel Hub",
    "url": "https://pixel-hub.co.uk/collections/pokemon",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
      "title": "(RIPPED SEAL) Pok\u00e9mon TCG: Mega Evolution - Elite Trainer Box - Lucario",
-     "price": 97.0,
+     "price": 96.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/ripped-seal-pokemon-tcg-mega-evolution-elite-trainer-box-lucario-copy",
      "over_rrp": true,
@@ -2927,7 +2918,7 @@
     },
     {
      "title": "POKEMON CENTRE Mega Evolution Ascended Heroes - Elite Trainer Box",
-     "price": 641.0,
+     "price": 640.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-centre-mega-evolution-ascended-heroes-elite-trainer-box",
      "over_rrp": true,
@@ -2945,7 +2936,7 @@
     },
     {
      "title": "Pokemon - Destined Rivals - Booster Box Case (6 Booster Boxes)",
-     "price": 3811.0,
+     "price": 3810.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-destined-rivals-booster-box-case-6-booster-boxes",
      "over_rrp": true,
@@ -2981,7 +2972,7 @@
     },
     {
      "title": "Pokemon - Scarlet & Violet - Destined Rivals - Half Booster Box (18 Boosters)",
-     "price": 260.0,
+     "price": 259.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-scarlet-violet-destined-rivals-half-booster-box-18-boosters",
      "over_rrp": true,
@@ -3098,7 +3089,7 @@
     },
     {
      "title": "Pokemon TCG: Scarlet & Violet 4.5 Paldean Fates Tin - Great Tusk/Iron Treads/Charizard (All 3 Artworks)",
-     "price": 260.0,
+     "price": 259.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-scarlet-violet-paldean-fates-tin-great-tusk-iron-treads-charizard",
      "over_rrp": false,
@@ -3107,7 +3098,7 @@
     },
     {
      "title": "Pokemon TCG: Scarlet & Violet 4.5 Paldean Fates Tin - Great Tusk/Iron Treads/Charizard (Sealed case (x2 of each))",
-     "price": 641.0,
+     "price": 640.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-scarlet-violet-paldean-fates-tin-great-tusk-iron-treads-charizard",
      "over_rrp": false,
@@ -3134,7 +3125,7 @@
     },
     {
      "title": "Pok\u00e9mon - Prismatic Evolutions Booster Bundle Master Case (60 bundles)",
-     "price": 9146.0,
+     "price": 9142.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-prismatic-evolutions-booster-bundle-master-case-60-bundles",
      "over_rrp": true,
@@ -3179,7 +3170,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG - Journey Together SV09 Booster Box (36 Packs) - SEALED CASE OF 6",
-     "price": 1677.0,
+     "price": 1676.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-journey-together-sv09-booster-box-36-packs-sealed-case-of-6",
      "over_rrp": true,
@@ -3206,7 +3197,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Booster Bundle - 30th Celebration",
-     "price": 138.0,
+     "price": 137.0,
      "available": true,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-booster-bundle-30th-celebration",
      "over_rrp": true,
@@ -3233,7 +3224,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Mega Charizard Ultra-Premium Collection",
-     "price": 382.0,
+     "price": 381.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-mega-charizard-ultra-premium-collection",
      "over_rrp": true,
@@ -3242,7 +3233,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Mega Evolution - Booster Display",
-     "price": 382.0,
+     "price": 381.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-mega-evolution-booster-display",
      "over_rrp": true,
@@ -3314,7 +3305,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Mega Evolution Perfect Order - Booster Display CDU (36)",
-     "price": 321.0,
+     "price": 320.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-mega-evolution-perfect-order-booster-display-cdu-36",
      "over_rrp": true,
@@ -3350,7 +3341,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Mega Evolution Pitch Black - Booster Box Display CDU",
-     "price": 321.0,
+     "price": 320.0,
      "available": true,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-mega-evolution-pitch-black-booster-display-cdu",
      "over_rrp": true,
@@ -3494,7 +3485,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Scarlet & Violet 3.5: 151 \u2013 Full Booster Bundle Display",
-     "price": 3049.0,
+     "price": 3048.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-scarlet-violet-3-5-151-full-booster-bundle-display",
      "over_rrp": true,
@@ -3530,7 +3521,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Scarlet & Violet 8.5 - Prismatic Evolutions - Super-Premium Collection",
-     "price": 382.0,
+     "price": 381.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-scarlet-violet-8-5-prismatic-evolutions-super-premium-collection",
      "over_rrp": false,
@@ -3718,18 +3709,18 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.8425
+   "uptime": 0.8457
   },
   {
    "name": "Poke Collect",
    "url": "https://poke-collect.com/",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
      "title": "Celebrations Ultra-Premium Collection",
-     "price": 1077.95,
+     "price": 1058.95,
      "available": false,
      "url": "https://poke-collect.com/products/celebrations-ultra-premium-collection",
      "over_rrp": true,
@@ -3738,7 +3729,7 @@
     },
     {
      "title": "Mega Evolution: 30th Celebration Pokemon Center Elite Trainer Box",
-     "price": 274.95,
+     "price": 271.95,
      "available": false,
      "url": "https://poke-collect.com/products/mega-evolution-30th-celebration-pokemon-center-elite-trainer-box",
      "over_rrp": true,
@@ -3756,7 +3747,7 @@
     },
     {
      "title": "Mega Evolution: Ascended Heroes Premium Poster Collection (Mega Gardevoir)",
-     "price": 121.95,
+     "price": 122.95,
      "available": false,
      "url": "https://poke-collect.com/products/mega-evolution-ascended-heroes-premium-poster-collection-mega-gardevoir-1",
      "over_rrp": false,
@@ -3845,7 +3836,7 @@
      "cart": "https://poke-collect.com/cart/57800927838391:1"
     }
    ],
-   "uptime": 0.8863
+   "uptime": 0.8886
   },
   {
    "name": "Card Cavern",
@@ -3853,14 +3844,19 @@
    "skip": null,
    "error": null,
    "mode": "page",
-   "items": [],
+   "items": [
+    {
+     "title": "Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
+     "url": "https://cardcavern.co.uk/"
+    }
+   ],
    "uptime": 0.9976
   },
   {
    "name": "Dice Cup Cafe",
    "url": "https://dicecupcafe.co.uk/collections/pokemon",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -4008,13 +4004,13 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.842
+   "uptime": 0.8452
   },
   {
    "name": "The Card Vault",
    "url": "https://thecardvault.co.uk/collections/pokemon-new-releases",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -4243,15 +4239,6 @@
      "cart": "https://thecardvault.co.uk/cart/46932751679726:1"
     },
     {
-     "title": "Pokemon TCG - Mega Evolution - Phantasmal Flames - Build & Battle Box",
-     "price": 19.95,
-     "available": false,
-     "url": "https://thecardvault.co.uk/products/pokemon-tcg-mega-evolution-phantasmal-flames-build-battle-box",
-     "over_rrp": false,
-     "rrp": 19.99,
-     "cart": "https://thecardvault.co.uk/cart/50246525681902:1"
-    },
-    {
      "title": "Pokemon TCG - Mega Forces Tin (Assorted)",
      "price": 21.95,
      "available": false,
@@ -4369,13 +4356,13 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.8425
+   "uptime": 0.8457
   },
   {
    "name": "Iconic TCG",
    "url": "https://iconic-tcg.com/collections/pokemon",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -5585,13 +5572,13 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.8815
+   "uptime": 0.8839
   },
   {
    "name": "Evolvault",
    "url": "https://evolvault.com/",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -5650,7 +5637,7 @@
     },
     {
      "title": "Pok\u00e9mon Black Bolt Booster Bundle \u2014 6 Packs",
-     "price": 54.0,
+     "price": 53.0,
      "available": false,
      "url": "https://evolvault.com/products/black-bolt-booster-bundle",
      "over_rrp": true,
@@ -5659,7 +5646,7 @@
     },
     {
      "title": "Pok\u00e9mon Black Bolt Elite Trainer Box \u2014 Pok\u00e9mon Center Exclusive",
-     "price": 160.0,
+     "price": 159.0,
      "available": false,
      "url": "https://evolvault.com/products/black-bolt-pokemon-center-etb",
      "over_rrp": true,
@@ -5695,7 +5682,7 @@
     },
     {
      "title": "Pok\u00e9mon Delta Reign Booster Bundle \u2014 6 Packs",
-     "price": 54.0,
+     "price": 53.0,
      "available": true,
      "url": "https://evolvault.com/products/pokemon-delta-reign-booster-bundle",
      "over_rrp": true,
@@ -5704,7 +5691,7 @@
     },
     {
      "title": "Pok\u00e9mon Delta Reign Elite Trainer Box \u2014 Pok\u00e9mon Center Exclusive",
-     "price": 160.0,
+     "price": 159.0,
      "available": true,
      "url": "https://evolvault.com/products/pokemon-delta-reign-pokemon-center-etb",
      "over_rrp": true,
@@ -5722,7 +5709,7 @@
     },
     {
      "title": "Pok\u00e9mon Destined Rivals Booster Bundle \u2014 6 Packs",
-     "price": 54.0,
+     "price": 53.0,
      "available": false,
      "url": "https://evolvault.com/products/destined-rivals-booster-bundle",
      "over_rrp": true,
@@ -5740,7 +5727,7 @@
     },
     {
      "title": "Pok\u00e9mon Mega Charizard X ex Ultra-Premium Collection",
-     "price": 266.0,
+     "price": 265.0,
      "available": false,
      "url": "https://evolvault.com/products/pokemon-mega-charizard-x-ex-ultra-premium-collection",
      "over_rrp": true,
@@ -5758,7 +5745,7 @@
     },
     {
      "title": "Pok\u00e9mon Mega Evolution Elite Trainer Box \u2014 Pok\u00e9mon Center Exclusive (Mega Gardevoir) (Default)",
-     "price": 160.0,
+     "price": 159.0,
      "available": false,
      "url": "https://evolvault.com/products/mega-evolutions-pokemon-center-etb",
      "over_rrp": true,
@@ -5767,7 +5754,7 @@
     },
     {
      "title": "Pok\u00e9mon Mega Evolution Elite Trainer Box \u2014 Pok\u00e9mon Center Exclusive (Mega Lucario) (Default)",
-     "price": 160.0,
+     "price": 159.0,
      "available": false,
      "url": "https://evolvault.com/products/mega-evolution-pokemon-center-etb-mega-lucario-pre-order",
      "over_rrp": true,
@@ -5812,7 +5799,7 @@
     },
     {
      "title": "Pok\u00e9mon Phantasmal Flames Booster Bundle \u2014 6 Packs",
-     "price": 54.0,
+     "price": 53.0,
      "available": false,
      "url": "https://evolvault.com/products/phantasmal-flames-booster-bundle",
      "over_rrp": true,
@@ -5839,7 +5826,7 @@
     },
     {
      "title": "Pok\u00e9mon Pitch Black Booster Bundle \u2014 6 Packs",
-     "price": 54.0,
+     "price": 53.0,
      "available": true,
      "url": "https://evolvault.com/products/pitch-black-booster-bundle",
      "over_rrp": true,
@@ -5857,7 +5844,7 @@
     },
     {
      "title": "Pok\u00e9mon Surging Sparks Elite Trainer Box \u2014 Pok\u00e9mon Center Exclusive",
-     "price": 213.0,
+     "price": 212.0,
      "available": false,
      "url": "https://evolvault.com/products/pokemon-surging-sparks-etb",
      "over_rrp": true,
@@ -5866,7 +5853,7 @@
     },
     {
      "title": "Pok\u00e9mon White Flare Booster Bundle \u2014 6 Packs",
-     "price": 54.0,
+     "price": 53.0,
      "available": false,
      "url": "https://evolvault.com/products/white-flare-booster-bundle",
      "over_rrp": true,
@@ -5875,7 +5862,7 @@
     },
     {
      "title": "Pok\u00e9mon White Flare Elite Trainer Box \u2014 Pok\u00e9mon Center Exclusive",
-     "price": 160.0,
+     "price": 159.0,
      "available": false,
      "url": "https://evolvault.com/products/white-flare-pokemon-center-etb",
      "over_rrp": true,
@@ -5883,13 +5870,13 @@
      "cart": "https://evolvault.com/cart/52921980420426:1"
     }
    ],
-   "uptime": 0.8486
+   "uptime": 0.8516
   },
   {
    "name": "Hobby Addicts",
    "url": "https://www.hobby-addicts.com/collections/pokemon-tcg",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -6749,21 +6736,21 @@
     },
     {
      "title": "Pokemon: Scarlet & Violet Build & Battle Box",
-     "price": 24.99,
-     "available": false,
-     "url": "https://www.hobby-addicts.com/products/pokemon-scarlet-violet-build-battle-box-1",
-     "over_rrp": true,
-     "rrp": 19.99,
-     "cart": "https://www.hobby-addicts.com/cart/44835975561523:1"
-    },
-    {
-     "title": "Pokemon: Scarlet & Violet Build & Battle Box",
      "price": 26.99,
      "available": false,
      "url": "https://www.hobby-addicts.com/products/pokemon-scarlet-violet-build-battle-box",
      "over_rrp": true,
      "rrp": 19.99,
      "cart": "https://www.hobby-addicts.com/cart/51666068275507:1"
+    },
+    {
+     "title": "Pokemon: Scarlet & Violet Build & Battle Box",
+     "price": 24.99,
+     "available": false,
+     "url": "https://www.hobby-addicts.com/products/pokemon-scarlet-violet-build-battle-box-1",
+     "over_rrp": true,
+     "rrp": 19.99,
+     "cart": "https://www.hobby-addicts.com/cart/44835975561523:1"
     },
     {
      "title": "Pokemon: Scarlet & Violet Build & Battle Stadium",
@@ -7081,7 +7068,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.8613
+   "uptime": 0.8641
   },
   {
    "name": "Hoodlums UK",
@@ -7496,7 +7483,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.8823
+   "uptime": 0.8847
   },
   {
    "name": "The TCG Shop",
@@ -7767,13 +7754,13 @@
      "cart": "https://www.thetcgshop.co.uk/cart/56533268005248:1"
     }
    ],
-   "uptime": 0.7222
+   "uptime": 0.7278
   },
   {
    "name": "120HP",
    "url": "https://www.120hp.co.uk/collections/sealed-pokemon-trading-card-game-products",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -8084,7 +8071,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: First Partner Illustration Collection \u2013 Series 1",
-     "price": 45.45,
+     "price": 44.95,
      "available": false,
      "url": "https://www.120hp.co.uk/products/pokemon-tcg-first-partner-illustration-collection-series-1",
      "over_rrp": false,
@@ -8093,8 +8080,8 @@
     },
     {
      "title": "Pok\u00e9mon TCG: First Partner Illustration Collection \u2013 Series 2",
-     "price": 0.0,
-     "available": false,
+     "price": 24.95,
+     "available": true,
      "url": "https://www.120hp.co.uk/products/pokemon-tcg-first-partner-illustration-collection-series-2",
      "over_rrp": false,
      "rrp": null,
@@ -8102,7 +8089,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: First Partner Illustration Collection \u2013 Series 3",
-     "price": 33.33,
+     "price": 24.95,
      "available": true,
      "url": "https://www.120hp.co.uk/products/pokemon-tcg-first-partner-illustration-collection-series-3",
      "over_rrp": false,
@@ -8479,7 +8466,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.8427
+   "uptime": 0.8458
   },
   {
    "name": "JET Cards",
@@ -8588,13 +8575,13 @@
      "cart": "https://jetcards.uk/cart/59211856085373:1"
     }
    ],
-   "uptime": 0.8686
+   "uptime": 0.8712
   },
   {
    "name": "Berry Brand Supply TCG",
    "url": "https://www.bbstcg.co.uk/",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -8661,13 +8648,13 @@
      "cart": "https://www.bbstcg.co.uk/cart/57169842471290:1"
     }
    ],
-   "uptime": 0.8674
+   "uptime": 0.8701
   },
   {
    "name": "Monster Card Corner",
    "url": "https://monstercardcorner.co.uk/collections/pokemon",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -9949,7 +9936,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.8793
+   "uptime": 0.8817
   },
   {
    "name": "Mystic Games",
@@ -9999,10 +9986,10 @@
    "name": "Japan2UK",
    "url": "https://www.japan2uk.com/",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.8674
+   "uptime": 0.8701
   },
   {
    "name": "Asmodee UK",
@@ -10258,6 +10245,24 @@
   }
  ],
  "alerts": [
+  {
+   "time": "2026-12-05T09:27:42+00:00",
+   "site": "TCG Paradise",
+   "text": "BACK IN STOCK: Pokemon TCG: 30th Celebration Ultra Premium Collection (UPC) Night \u00a3359.99 (over RRP)",
+   "url": "https://tcgparadise.co.uk/cart/60878568751449:1"
+  },
+  {
+   "time": "2026-12-05T09:27:42+00:00",
+   "site": "Card Cavern",
+   "text": "New on page: Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
+   "url": "https://cardcavern.co.uk/"
+  },
+  {
+   "time": "2026-12-05T09:27:42+00:00",
+   "site": "120HP",
+   "text": "BACK IN STOCK: Pok\u00e9mon TCG: First Partner Illustration Collection \u2013 Series 2 \u00a324.95",
+   "url": "https://www.120hp.co.uk/cart/57381331730807:1"
+  },
   {
    "time": "2026-12-05T01:26:17+00:00",
    "site": "Chaos Cards",
@@ -10839,24 +10844,6 @@
    "site": "Monster Card Corner",
    "text": "NEW: Pokemon TCG - Phantasmal Flames & Mega Evolution - Enhanced 2 Pack Blister - Vileplume \u00a326.00",
    "url": "https://monstercardcorner.co.uk/cart/59230331306328:1"
-  },
-  {
-   "time": "2026-11-25T20:24:59+00:00",
-   "site": "120HP",
-   "text": "BACK IN STOCK: Pok\u00e9mon TCG: 30th Celebration Ditto Premium Collection \u00a369.95 (over RRP)",
-   "url": "https://www.120hp.co.uk/cart/57771020091767:1"
-  },
-  {
-   "time": "2026-11-25T20:10:01+00:00",
-   "site": "Monster Card Corner",
-   "text": "BACK IN STOCK: Pokemon TCG - Mega Charizard X ex Tin \u00a354.00",
-   "url": "https://monstercardcorner.co.uk/cart/56887543890264:1"
-  },
-  {
-   "time": "2026-11-25T20:10:01+00:00",
-   "site": "Monster Card Corner",
-   "text": "BACK IN STOCK: Pokemon TCG - Mega Charizard Y ex Tin \u00a354.00",
-   "url": "https://monstercardcorner.co.uk/cart/56887543693656:1"
   }
  ],
  "wishlist": [
