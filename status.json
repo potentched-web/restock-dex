@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:54:24+00:00",
+ "updated": "2026-12-06T22:59:22+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -105,16 +105,16 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.3578
+   "uptime": 0.3706
   },
   {
    "name": "Double Sleeved",
    "url": "https://www.doublesleeved.co.uk/collections/pre-orders",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9306
+   "uptime": 0.932
   },
   {
    "name": "Magic Madhouse",
@@ -399,7 +399,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.9306
+   "uptime": 0.912
   },
   {
    "name": "Firestorm Games",
@@ -423,7 +423,7 @@
    "name": "Zatu Games",
    "url": "https://zatu.com/collections/trading-card-games-pokemon-tcg",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -814,7 +814,7 @@
      "cart": "https://zatu.com/cart/56945082827130:1"
     }
    ],
-   "uptime": 0.9436
+   "uptime": 0.9247
   },
   {
    "name": "Hokey Poke Games",
@@ -896,7 +896,7 @@
      "cart": "https://hokeypokegames.co.uk/cart/54634059956571:1"
     }
    ],
-   "uptime": 0.9525
+   "uptime": 0.9535
   },
   {
    "name": "Collectors Edge",
@@ -1185,7 +1185,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9236
+   "uptime": 0.9051
   },
   {
    "name": "The Dice Dungeon",
@@ -1744,7 +1744,7 @@
      "cart": "https://thedicedungeon.co.uk/cart/56594268324219:1"
     }
    ],
-   "uptime": 0.9526
+   "uptime": 0.9535
   },
   {
    "name": "Packrat",
@@ -2017,7 +2017,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9302
+   "uptime": 0.9116
   },
   {
    "name": "TCG Paradise",
@@ -2621,7 +2621,7 @@
      "cart": "https://tcgparadise.co.uk/cart/59885897646425:1"
     }
    ],
-   "uptime": 0.9459
+   "uptime": 0.947
   },
   {
    "name": "TCGora",
@@ -3838,7 +3838,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9238
+   "uptime": 0.9053
   },
   {
    "name": "Poke Collect",
@@ -3965,7 +3965,7 @@
      "cart": "https://poke-collect.com/cart/57800927838391:1"
     }
    ],
-   "uptime": 0.9594
+   "uptime": 0.9602
   },
   {
    "name": "Card Cavern",
@@ -3974,7 +3974,7 @@
    "error": null,
    "mode": "page",
    "items": [],
-   "uptime": 0.8187
+   "uptime": 0.8223
   },
   {
    "name": "Dice Cup Cafe",
@@ -4128,13 +4128,13 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9236
+   "uptime": 0.9051
   },
   {
    "name": "The Card Vault",
    "url": "https://thecardvault.co.uk/collections/pokemon-new-releases",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -4480,7 +4480,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.9238
+   "uptime": 0.9253
   },
   {
    "name": "Iconic TCG",
@@ -5678,7 +5678,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9378
+   "uptime": 0.919
   },
   {
    "name": "Evolvault",
@@ -5976,7 +5976,7 @@
      "cart": "https://evolvault.com/cart/52921980420426:1"
     }
    ],
-   "uptime": 0.9459
+   "uptime": 0.947
   },
   {
    "name": "Hobby Addicts",
@@ -7174,7 +7174,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9305
+   "uptime": 0.9119
   },
   {
    "name": "Hoodlums UK",
@@ -7589,13 +7589,13 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.938
+   "uptime": 0.9192
   },
   {
    "name": "The TCG Shop",
    "url": "https://www.thetcgshop.co.uk/collections/pokemon",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -7860,7 +7860,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/56533268005248:1"
     }
    ],
-   "uptime": 0.8808
+   "uptime": 0.8832
   },
   {
    "name": "120HP",
@@ -8572,7 +8572,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9238
+   "uptime": 0.9053
   },
   {
    "name": "JET Cards",
@@ -8681,7 +8681,7 @@
      "cart": "https://jetcards.uk/cart/59211856085373:1"
     }
    ],
-   "uptime": 0.9531
+   "uptime": 0.954
   },
   {
    "name": "Berry Brand Supply TCG",
@@ -8754,13 +8754,13 @@
      "cart": "https://www.bbstcg.co.uk/cart/57169842471290:1"
     }
    ],
-   "uptime": 0.9526
+   "uptime": 0.9535
   },
   {
    "name": "Monster Card Corner",
    "url": "https://monstercardcorner.co.uk/collections/pokemon",
    "skip": null,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": null,
    "mode": "shopify",
    "items": [
     {
@@ -8999,7 +8999,7 @@
     },
     {
      "title": "Pokemon TCG - 30th Celebration - Ultra-Premium Collection - Day (Pre-Order)",
-     "price": 267.0,
+     "price": 268.0,
      "available": false,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day",
      "over_rrp": true,
@@ -9008,7 +9008,7 @@
     },
     {
      "title": "Pokemon TCG - 30th Celebration - Ultra-Premium Collection - Night (Pre-Order)",
-     "price": 267.0,
+     "price": 268.0,
      "available": false,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night",
      "over_rrp": true,
@@ -9198,7 +9198,7 @@
     {
      "title": "Pokemon TCG - Lumiose City Mini Tin - Meganium and Meowstic",
      "price": 20.0,
-     "available": true,
+     "available": false,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-lumiose-city-mini-tin-meganium-and-meowstic",
      "over_rrp": false,
      "rrp": null,
@@ -9512,7 +9512,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG - Mega Evolution Phantasmal Flames Booster Box (36 Packs) + Acrylic Display Case Bundle",
-     "price": 267.0,
+     "price": 268.0,
      "available": false,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-mega-evolution-phantasmal-flames-booster-display-box-36-packs",
      "over_rrp": true,
@@ -9539,7 +9539,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG - Mega Evolution Phantasmal Flames Pokemon Center Elite Trainer Box",
-     "price": 178.0,
+     "price": 179.0,
      "available": false,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-mega-evolution-phantasmal-flames-pokemon-center-elite-trainer-box",
      "over_rrp": true,
@@ -9692,7 +9692,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG - Scarlet & Violet - Prismatic Evolutions - Mini Tin Bundle (Set of 8 Tins)",
-     "price": 178.0,
+     "price": 179.0,
      "available": false,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-scarlet-violet-prismatic-evolutions-mini-tin-bundle-set-of-8-tins",
      "over_rrp": false,
@@ -10042,7 +10042,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9369
+   "uptime": 0.9382
   },
   {
    "name": "Mystic Games",
@@ -10095,7 +10095,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9526
+   "uptime": 0.9535
   },
   {
    "name": "Asmodee UK",
