@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:36:47+00:00",
+ "updated": "2026-12-06T07:41:45+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -93,7 +93,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.2377
+   "uptime": 0.2329
   },
   {
    "name": "Double Sleeved",
@@ -102,7 +102,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9259
+   "uptime": 0.9274
   },
   {
    "name": "Magic Madhouse",
@@ -387,7 +387,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.9261
+   "uptime": 0.9276
   },
   {
    "name": "Firestorm Games",
@@ -802,7 +802,7 @@
      "cart": "https://zatu.com/cart/56945082827130:1"
     }
    ],
-   "uptime": 0.9156
+   "uptime": 0.9173
   },
   {
    "name": "Hokey Poke Games",
@@ -884,7 +884,7 @@
      "cart": "https://hokeypokegames.co.uk/cart/54634059956571:1"
     }
    ],
-   "uptime": 0.9288
+   "uptime": 0.9302
   },
   {
    "name": "Collectors Edge",
@@ -1173,7 +1173,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9155
+   "uptime": 0.9172
   },
   {
    "name": "The Dice Dungeon",
@@ -1732,7 +1732,7 @@
      "cart": "https://thedicedungeon.co.uk/cart/56594268324219:1"
     }
    ],
-   "uptime": 0.929
+   "uptime": 0.9304
   },
   {
    "name": "Packrat",
@@ -2005,7 +2005,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9255
+   "uptime": 0.927
   },
   {
    "name": "TCG Paradise",
@@ -2609,7 +2609,7 @@
      "cart": "https://tcgparadise.co.uk/cart/59885897646425:1"
     }
    ],
-   "uptime": 0.9191
+   "uptime": 0.9207
   },
   {
    "name": "TCGora",
@@ -3826,7 +3826,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9158
+   "uptime": 0.9175
   },
   {
    "name": "Poke Collect",
@@ -3953,7 +3953,7 @@
      "cart": "https://poke-collect.com/cart/57800927838391:1"
     }
    ],
-   "uptime": 0.9392
+   "uptime": 0.9404
   },
   {
    "name": "Card Cavern",
@@ -4116,7 +4116,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9155
+   "uptime": 0.9172
   },
   {
    "name": "The Card Vault",
@@ -4468,7 +4468,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.9158
+   "uptime": 0.9175
   },
   {
    "name": "Iconic TCG",
@@ -5675,7 +5675,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9367
+   "uptime": 0.938
   },
   {
    "name": "Evolvault",
@@ -5973,7 +5973,7 @@
      "cart": "https://evolvault.com/cart/52921980420426:1"
     }
    ],
-   "uptime": 0.9191
+   "uptime": 0.9207
   },
   {
    "name": "Hobby Addicts",
@@ -7171,7 +7171,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9258
+   "uptime": 0.9273
   },
   {
    "name": "Hoodlums UK",
@@ -7586,7 +7586,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.937
+   "uptime": 0.9383
   },
   {
    "name": "The TCG Shop",
@@ -7857,7 +7857,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/56533268005248:1"
     }
    ],
-   "uptime": 0.8514
+   "uptime": 0.8544
   },
   {
    "name": "120HP",
@@ -8569,7 +8569,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9159
+   "uptime": 0.9176
   },
   {
    "name": "JET Cards",
@@ -8678,7 +8678,7 @@
      "cart": "https://jetcards.uk/cart/59211856085373:1"
     }
    ],
-   "uptime": 0.9298
+   "uptime": 0.9312
   },
   {
    "name": "Berry Brand Supply TCG",
@@ -8751,7 +8751,7 @@
      "cart": "https://www.bbstcg.co.uk/cart/57169842471290:1"
     }
    ],
-   "uptime": 0.929
+   "uptime": 0.9304
   },
   {
    "name": "Monster Card Corner",
@@ -10039,7 +10039,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9354
+   "uptime": 0.9367
   },
   {
    "name": "Mystic Games",
@@ -10092,7 +10092,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.929
+   "uptime": 0.9304
   },
   {
    "name": "Asmodee UK",
