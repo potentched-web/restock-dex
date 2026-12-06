@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:59:13+00:00",
+ "updated": "2026-12-06T07:36:47+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -93,7 +93,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.2425
+   "uptime": 0.2377
   },
   {
    "name": "Double Sleeved",
@@ -102,7 +102,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9244
+   "uptime": 0.9259
   },
   {
    "name": "Magic Madhouse",
@@ -387,7 +387,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.9246
+   "uptime": 0.9261
   },
   {
    "name": "Firestorm Games",
@@ -802,7 +802,7 @@
      "cart": "https://zatu.com/cart/56945082827130:1"
     }
    ],
-   "uptime": 0.9139
+   "uptime": 0.9156
   },
   {
    "name": "Hokey Poke Games",
@@ -884,7 +884,7 @@
      "cart": "https://hokeypokegames.co.uk/cart/54634059956571:1"
     }
    ],
-   "uptime": 0.9273
+   "uptime": 0.9288
   },
   {
    "name": "Collectors Edge",
@@ -894,6 +894,24 @@
    "mode": "shopify",
    "items": [
     {
+     "title": "Pokemon TCG: 30th Celebration - 2-Pack Blister",
+     "price": 17.95,
+     "available": true,
+     "url": "https://collectorsedge.co.uk/products/pokemon-tcg-30th-celebration-2-pack-blister",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://collectorsedge.co.uk/cart/54210292023635:1"
+    },
+    {
+     "title": "Pokemon TCG: 30th Celebration - Ditto Premium Collection",
+     "price": 58.95,
+     "available": false,
+     "url": "https://collectorsedge.co.uk/products/pokemon-tcg-30th-celebration-ditto-premium-collection",
+     "over_rrp": true,
+     "rrp": 39.99,
+     "cart": "https://collectorsedge.co.uk/cart/54210292777299:1"
+    },
+    {
      "title": "Pokemon TCG: 30th Celebration - Elite Trainer Box",
      "price": 99.95,
      "available": true,
@@ -901,6 +919,33 @@
      "over_rrp": true,
      "rrp": 49.99,
      "cart": "https://collectorsedge.co.uk/cart/54210291925331:1"
+    },
+    {
+     "title": "Pokemon TCG: 30th Celebration - Tech Sticker Collection - Alolan Exeggutor",
+     "price": 26.5,
+     "available": true,
+     "url": "https://collectorsedge.co.uk/products/pokemon-tcg-30th-celebration-tech-sticker-alolan-exeggutor",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://collectorsedge.co.uk/cart/54210291958099:1"
+    },
+    {
+     "title": "Pokemon TCG: 30th Celebration - Tech Sticker Collection - Lucario",
+     "price": 26.5,
+     "available": true,
+     "url": "https://collectorsedge.co.uk/products/pokemon-tcg-30th-celebration-tech-sticker-lucario",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://collectorsedge.co.uk/cart/54210291990867:1"
+    },
+    {
+     "title": "Pokemon TCG: 30th Celebration - Tin - Greninja ex",
+     "price": 30.95,
+     "available": false,
+     "url": "https://collectorsedge.co.uk/products/pokemon-tcg-30th-celebration-tin-greninja-ex",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://collectorsedge.co.uk/cart/54210298347859:1"
     },
     {
      "title": "Pokemon TCG: Ascended Heroes - SEALED Mini Tin Case - 10 Tins",
@@ -939,6 +984,15 @@
      "cart": "https://collectorsedge.co.uk/cart/55096728912211:1"
     },
     {
+     "title": "Pokemon TCG: Ascended Heroes \u2013 First Partners Deluxe Pin Collection",
+     "price": 49.5,
+     "available": true,
+     "url": "https://collectorsedge.co.uk/products/pokemon-tcg-ascended-heroes-first-partners-deluxe-pin-collection",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://collectorsedge.co.uk/cart/53297280680275:1"
+    },
+    {
      "title": "Pokemon TCG: Charizard ex Super-Premium Collection",
      "price": 89.95,
      "available": true,
@@ -946,6 +1000,24 @@
      "over_rrp": false,
      "rrp": null,
      "cart": "https://collectorsedge.co.uk/cart/52432792518995:1"
+    },
+    {
+     "title": "Pokemon TCG: Delta Reign - Elite Trainer Box",
+     "price": 59.95,
+     "available": true,
+     "url": "https://collectorsedge.co.uk/products/pokemon-tcg-delta-reign-elite-trainer-box",
+     "over_rrp": true,
+     "rrp": 49.99,
+     "cart": "https://collectorsedge.co.uk/cart/55269685264723:1"
+    },
+    {
+     "title": "Pokemon TCG: Destined Rivals - Elite Trainer Box",
+     "price": 84.95,
+     "available": true,
+     "url": "https://collectorsedge.co.uk/products/pokemon-tcg-destined-rivals-elite-trainer-box",
+     "over_rrp": true,
+     "rrp": 49.99,
+     "cart": "https://collectorsedge.co.uk/cart/50639748858195:1"
     },
     {
      "title": "Pokemon TCG: First Partner Illustration Collection - Series 2",
@@ -966,6 +1038,15 @@
      "cart": "https://collectorsedge.co.uk/cart/55537910088019:1"
     },
     {
+     "title": "Pokemon TCG: Journey Together - Booster Box (36 Packs)",
+     "price": 184.95,
+     "available": true,
+     "url": "https://collectorsedge.co.uk/products/pokemon-scarlet-violet-journey-together-booster-box",
+     "over_rrp": true,
+     "rrp": 155.0,
+     "cart": "https://collectorsedge.co.uk/cart/50107219575123:1"
+    },
+    {
      "title": "Pokemon TCG: Journey Together - Booster Bundle (6 Packs)",
      "price": 38.95,
      "available": true,
@@ -975,6 +1056,15 @@
      "cart": "https://collectorsedge.co.uk/cart/50107218559315:1"
     },
     {
+     "title": "Pokemon TCG: Mega Evolution - Enhanced Booster Box (36 Packs)",
+     "price": 239.95,
+     "available": true,
+     "url": "https://collectorsedge.co.uk/products/pokemon-tcg-mega-evolution-enhanced-booster-box-36-packs",
+     "over_rrp": true,
+     "rrp": 155.0,
+     "cart": "https://collectorsedge.co.uk/cart/51376835690835:1"
+    },
+    {
      "title": "Pokemon TCG: Mega Evolution 2 Pack Blister - Zarude",
      "price": 12.5,
      "available": true,
@@ -982,6 +1072,24 @@
      "over_rrp": false,
      "rrp": null,
      "cart": "https://collectorsedge.co.uk/cart/55815529890131:1"
+    },
+    {
+     "title": "Pokemon TCG: Mega Moonlit Tin - Mega Clefable ex",
+     "price": 27.5,
+     "available": true,
+     "url": "https://collectorsedge.co.uk/products/pokemon-tcg-mega-moonlit-tin-mega-clefable-ex",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://collectorsedge.co.uk/cart/56215539482963:1"
+    },
+    {
+     "title": "Pokemon TCG: Perfect Order - Booster Bundle (6 Packs)",
+     "price": 31.5,
+     "available": true,
+     "url": "https://collectorsedge.co.uk/products/pokemon-tcg-perfect-order-booster-bundle-6-packs",
+     "over_rrp": true,
+     "rrp": 24.99,
+     "cart": "https://collectorsedge.co.uk/cart/52741249204563:1"
     },
     {
      "title": "Pokemon TCG: Pitch Black - Booster Box (36 Packs)",
@@ -1009,6 +1117,15 @@
      "over_rrp": false,
      "rrp": null,
      "cart": "https://collectorsedge.co.uk/cart/55096695783763:1"
+    },
+    {
+     "title": "Pokemon TCG: Prismatic Evolutions - Super Premium Collection",
+     "price": 189.95,
+     "available": true,
+     "url": "https://collectorsedge.co.uk/products/pokemon-tcg-prismatic-evolutions-super-premium-collection",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://collectorsedge.co.uk/cart/50478791295315:1"
     },
     {
      "title": "Pokemon TCG: Sword & Shield - Knock Out Collection - Boltund, Eiscue & Galarian Sirfetch'd",
@@ -1056,7 +1173,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9138
+   "uptime": 0.9155
   },
   {
    "name": "The Dice Dungeon",
@@ -1615,7 +1732,7 @@
      "cart": "https://thedicedungeon.co.uk/cart/56594268324219:1"
     }
    ],
-   "uptime": 0.9276
+   "uptime": 0.929
   },
   {
    "name": "Packrat",
@@ -1888,7 +2005,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.924
+   "uptime": 0.9255
   },
   {
    "name": "TCG Paradise",
@@ -2492,7 +2609,7 @@
      "cart": "https://tcgparadise.co.uk/cart/59885897646425:1"
     }
    ],
-   "uptime": 0.9174
+   "uptime": 0.9191
   },
   {
    "name": "TCGora",
@@ -3709,7 +3826,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9141
+   "uptime": 0.9158
   },
   {
    "name": "Poke Collect",
@@ -3836,7 +3953,7 @@
      "cart": "https://poke-collect.com/cart/57800927838391:1"
     }
    ],
-   "uptime": 0.938
+   "uptime": 0.9392
   },
   {
    "name": "Card Cavern",
@@ -3844,12 +3961,7 @@
    "skip": null,
    "error": null,
    "mode": "page",
-   "items": [
-    {
-     "title": "Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
-     "url": "https://cardcavern.co.uk/"
-    }
-   ],
+   "items": [],
    "uptime": 0.9976
   },
   {
@@ -4004,7 +4116,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9138
+   "uptime": 0.9155
   },
   {
    "name": "The Card Vault",
@@ -4356,7 +4468,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.9141
+   "uptime": 0.9158
   },
   {
    "name": "Iconic TCG",
@@ -5563,7 +5675,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9354
+   "uptime": 0.9367
   },
   {
    "name": "Evolvault",
@@ -5861,7 +5973,7 @@
      "cart": "https://evolvault.com/cart/52921980420426:1"
     }
    ],
-   "uptime": 0.9174
+   "uptime": 0.9191
   },
   {
    "name": "Hobby Addicts",
@@ -7059,7 +7171,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9243
+   "uptime": 0.9258
   },
   {
    "name": "Hoodlums UK",
@@ -7474,7 +7586,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9357
+   "uptime": 0.937
   },
   {
    "name": "The TCG Shop",
@@ -7745,7 +7857,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/56533268005248:1"
     }
    ],
-   "uptime": 0.8484
+   "uptime": 0.8514
   },
   {
    "name": "120HP",
@@ -8457,7 +8569,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9142
+   "uptime": 0.9159
   },
   {
    "name": "JET Cards",
@@ -8566,7 +8678,7 @@
      "cart": "https://jetcards.uk/cart/59211856085373:1"
     }
    ],
-   "uptime": 0.9284
+   "uptime": 0.9298
   },
   {
    "name": "Berry Brand Supply TCG",
@@ -8639,7 +8751,7 @@
      "cart": "https://www.bbstcg.co.uk/cart/57169842471290:1"
     }
    ],
-   "uptime": 0.9276
+   "uptime": 0.929
   },
   {
    "name": "Monster Card Corner",
@@ -9927,7 +10039,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9341
+   "uptime": 0.9354
   },
   {
    "name": "Mystic Games",
@@ -9980,7 +10092,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9276
+   "uptime": 0.929
   },
   {
    "name": "Asmodee UK",
@@ -10236,6 +10348,72 @@
   }
  ],
  "alerts": [
+  {
+   "time": "2026-12-06T07:36:47+00:00",
+   "site": "Collectors Edge",
+   "text": "NEW: Pokemon TCG: Journey Together - Booster Box (36 Packs) \u00a3184.95 (over RRP)",
+   "url": "https://collectorsedge.co.uk/cart/50107219575123:1"
+  },
+  {
+   "time": "2026-12-06T07:36:47+00:00",
+   "site": "Collectors Edge",
+   "text": "NEW: Pokemon TCG: Destined Rivals - Elite Trainer Box \u00a384.95 (over RRP)",
+   "url": "https://collectorsedge.co.uk/cart/50639748858195:1"
+  },
+  {
+   "time": "2026-12-06T07:36:47+00:00",
+   "site": "Collectors Edge",
+   "text": "NEW: Pokemon TCG: Prismatic Evolutions - Super Premium Collection \u00a3189.95",
+   "url": "https://collectorsedge.co.uk/cart/50478791295315:1"
+  },
+  {
+   "time": "2026-12-06T07:36:47+00:00",
+   "site": "Collectors Edge",
+   "text": "NEW: Pokemon TCG: Ascended Heroes \u2013 First Partners Deluxe Pin Collection \u00a349.50",
+   "url": "https://collectorsedge.co.uk/cart/53297280680275:1"
+  },
+  {
+   "time": "2026-12-06T07:36:47+00:00",
+   "site": "Collectors Edge",
+   "text": "NEW: Pokemon TCG: 30th Celebration - Tech Sticker Collection - Alolan Exeggutor \u00a326.50",
+   "url": "https://collectorsedge.co.uk/cart/54210291958099:1"
+  },
+  {
+   "time": "2026-12-06T07:36:47+00:00",
+   "site": "Collectors Edge",
+   "text": "NEW: Pokemon TCG: 30th Celebration - Tech Sticker Collection - Lucario \u00a326.50",
+   "url": "https://collectorsedge.co.uk/cart/54210291990867:1"
+  },
+  {
+   "time": "2026-12-06T07:36:47+00:00",
+   "site": "Collectors Edge",
+   "text": "NEW: Pokemon TCG: 30th Celebration - 2-Pack Blister \u00a317.95",
+   "url": "https://collectorsedge.co.uk/cart/54210292023635:1"
+  },
+  {
+   "time": "2026-12-06T07:36:47+00:00",
+   "site": "Collectors Edge",
+   "text": "NEW: Pokemon TCG: Mega Evolution - Enhanced Booster Box (36 Packs) \u00a3239.95 (over RRP)",
+   "url": "https://collectorsedge.co.uk/cart/51376835690835:1"
+  },
+  {
+   "time": "2026-12-06T07:36:47+00:00",
+   "site": "Collectors Edge",
+   "text": "NEW: Pokemon TCG: Perfect Order - Booster Bundle (6 Packs) \u00a331.50 (over RRP)",
+   "url": "https://collectorsedge.co.uk/cart/52741249204563:1"
+  },
+  {
+   "time": "2026-12-06T07:36:47+00:00",
+   "site": "Collectors Edge",
+   "text": "NEW: Pokemon TCG: Delta Reign - Elite Trainer Box \u00a359.95 (over RRP)",
+   "url": "https://collectorsedge.co.uk/cart/55269685264723:1"
+  },
+  {
+   "time": "2026-12-06T07:36:47+00:00",
+   "site": "Collectors Edge",
+   "text": "NEW: Pokemon TCG: Mega Moonlit Tin - Mega Clefable ex \u00a327.50",
+   "url": "https://collectorsedge.co.uk/cart/56215539482963:1"
+  },
   {
    "time": "2026-12-06T00:14:15+00:00",
    "site": "Card Cavern",
@@ -10769,72 +10947,6 @@
    "site": "Chaos Cards",
    "text": "New on page: Pokemon Scarlet & Violet Destined Rivals Booster Box (36 Packs)",
    "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
-  },
-  {
-   "time": "2026-11-27T21:02:11+00:00",
-   "site": "Poke Collect",
-   "text": "BACK IN STOCK: Mega Rayquaza ex Premium Tournament Collection (Pre-Order) \u00a369.95",
-   "url": "https://poke-collect.com/cart/58185236938935:1"
-  },
-  {
-   "time": "2026-11-27T21:02:11+00:00",
-   "site": "Card Cavern",
-   "text": "New on page: Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
-   "url": "https://cardcavern.co.uk/"
-  },
-  {
-   "time": "2026-11-27T12:01:54+00:00",
-   "site": "Chaos Cards",
-   "text": "New on page: Pokemon Mega Evolution Delta Reign Premium Checklane Blister Ampharos",
-   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
-  },
-  {
-   "time": "2026-11-27T12:01:54+00:00",
-   "site": "Chaos Cards",
-   "text": "New on page: Pokemon Mega Evolution Delta Reign Premium Checklane Blister Delphox",
-   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
-  },
-  {
-   "time": "2026-11-27T12:01:54+00:00",
-   "site": "Chaos Cards",
-   "text": "New on page: Pokemon Mega Evolution Pitch Black Premium Checklane Blister Gengar",
-   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
-  },
-  {
-   "time": "2026-11-27T12:01:54+00:00",
-   "site": "Chaos Cards",
-   "text": "New on page: Pokemon Mega Evolution Pitch Black Premium Checklane Blister Luxray",
-   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
-  },
-  {
-   "time": "2026-11-27T12:01:54+00:00",
-   "site": "Chaos Cards",
-   "text": "New on page: Pokemon Mega Forces Random Tin",
-   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
-  },
-  {
-   "time": "2026-11-27T12:01:54+00:00",
-   "site": "Hoodlums UK",
-   "text": "NEW: POK\u00c9MON TCG: 30TH CELEBRATION POK\u00c9MON CENTER ELITE TRAINER BOX \u00a3235.00 (over RRP)",
-   "url": "https://hoodlumsuk.com/cart/57598623613193:1"
-  },
-  {
-   "time": "2026-11-26T20:28:37+00:00",
-   "site": "Total Cards",
-   "text": "NEW: Pokemon - Build & Battle Stadium- Random Used Empty Storage \u00a30.79",
-   "url": "https://www.totalcards.net/cart/59183211970941:1"
-  },
-  {
-   "time": "2026-11-26T20:28:37+00:00",
-   "site": "TCG Paradise",
-   "text": "BACK IN STOCK: Pokemon TCG: 30th Celebration Ultra Premium Collection (UPC) Day \u00a3374.99 (over RRP)",
-   "url": "https://tcgparadise.co.uk/cart/60684795773273:1"
-  },
-  {
-   "time": "2026-11-26T20:28:37+00:00",
-   "site": "Card Cavern",
-   "text": "New on page: Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
-   "url": "https://cardcavern.co.uk/"
   }
  ],
  "wishlist": [
