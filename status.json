@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:28:03+00:00",
+ "updated": "2026-12-12T17:22:16+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.1282
+   "uptime": 0.1256
   },
   {
    "name": "Double Sleeved",
@@ -126,7 +126,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9725
+   "uptime": 0.9731
   },
   {
    "name": "Magic Madhouse",
@@ -411,7 +411,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.9702
+   "uptime": 0.9708
   },
   {
    "name": "Firestorm Games",
@@ -554,15 +554,6 @@
      "over_rrp": false,
      "rrp": null,
      "cart": "https://zatu.com/cart/57248471286138:1"
-    },
-    {
-     "title": "Pokemon TCG: 30th Celebration - Poster Collection",
-     "price": 29.99,
-     "available": true,
-     "url": "https://zatu.com/products/pokemon-tcg-30th-celebration-poster-collection",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://zatu.com/cart/57057314177402:1"
     },
     {
      "title": "Pokemon TCG: 30th Celebration - Sylveon ex Tin",
@@ -799,7 +790,7 @@
      "cart": "https://zatu.com/cart/56945082827130:1"
     }
    ],
-   "uptime": 0.9768
+   "uptime": 0.9773
   },
   {
    "name": "Hokey Poke Games",
@@ -881,7 +872,7 @@
      "cart": "https://hokeypokegames.co.uk/cart/54634059956571:1"
     }
    ],
-   "uptime": 0.9944
+   "uptime": 0.9945
   },
   {
    "name": "Collectors Edge",
@@ -1125,7 +1116,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9719
+   "uptime": 0.9725
   },
   {
    "name": "The Dice Dungeon",
@@ -1684,7 +1675,7 @@
      "cart": "https://thedicedungeon.co.uk/cart/56594268324219:1"
     }
    ],
-   "uptime": 0.9944
+   "uptime": 0.9945
   },
   {
    "name": "Packrat",
@@ -1957,7 +1948,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9728
+   "uptime": 0.9733
   },
   {
    "name": "TCG Paradise",
@@ -2561,7 +2552,7 @@
      "cart": "https://tcgparadise.co.uk/cart/59885897646425:1"
     }
    ],
-   "uptime": 0.9938
+   "uptime": 0.9939
   },
   {
    "name": "TCGora",
@@ -3778,7 +3769,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.972
+   "uptime": 0.9726
   },
   {
    "name": "Poke Collect",
@@ -3789,7 +3780,7 @@
    "items": [
     {
      "title": "Celebrations Elite Trainer Box",
-     "price": 301.95,
+     "price": 299.95,
      "available": true,
      "url": "https://poke-collect.com/products/celebrations-elite-trainer-box",
      "over_rrp": true,
@@ -3798,7 +3789,7 @@
     },
     {
      "title": "Mega Evolution: 30th Celebration Pokemon Center Elite Trainer Box",
-     "price": 278.95,
+     "price": 279.95,
      "available": false,
      "url": "https://poke-collect.com/products/mega-evolution-30th-celebration-pokemon-center-elite-trainer-box",
      "over_rrp": true,
@@ -3816,7 +3807,7 @@
     },
     {
      "title": "Mega Evolution: Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 311.95,
+     "price": 312.95,
      "available": false,
      "url": "https://poke-collect.com/products/mega-evolution-ascended-heroes-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -3834,7 +3825,7 @@
     },
     {
      "title": "Mega Evolution: Delta Reign Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 147.95,
+     "price": 149.95,
      "available": false,
      "url": "https://poke-collect.com/products/mega-evolution-delta-reign-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -3951,8 +3942,8 @@
     },
     {
      "title": "Scarlet & Violet: Destined Rivals Booster Box",
-     "price": 401.95,
-     "available": true,
+     "price": 395.95,
+     "available": false,
      "url": "https://poke-collect.com/products/scarlet-violet-destined-rivals-booster-box",
      "over_rrp": true,
      "rrp": 155.0,
@@ -3960,7 +3951,7 @@
     },
     {
      "title": "Scarlet & Violet: Destined Rivals Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 379.95,
+     "price": 385.95,
      "available": false,
      "url": "https://poke-collect.com/products/scarlet-violet-destined-rivals-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -3969,7 +3960,7 @@
     },
     {
      "title": "Scarlet & Violet: Journey Together Elite Trainer Box",
-     "price": 143.95,
+     "price": 144.95,
      "available": true,
      "url": "https://poke-collect.com/products/scarlet-violet-journey-together-elite-trainer-box",
      "over_rrp": true,
@@ -3978,7 +3969,7 @@
     },
     {
      "title": "Scarlet & Violet: Paldean Fates Elite Trainer Box",
-     "price": 440.95,
+     "price": 439.95,
      "available": true,
      "url": "https://poke-collect.com/products/scarlet-violet-paldean-fates-elite-trainer-box",
      "over_rrp": true,
@@ -4005,7 +3996,7 @@
     },
     {
      "title": "Scarlet & Violet: Prismatic Evolutions Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 385.95,
+     "price": 386.95,
      "available": false,
      "url": "https://poke-collect.com/products/scarlet-violet-prismatic-evolutions-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -4014,7 +4005,7 @@
     },
     {
      "title": "Scarlet & Violet: Scarlet & Violet 151 151 Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 1079.95,
+     "price": 1066.95,
      "available": false,
      "url": "https://poke-collect.com/products/scarlet-violet-scarlet-violet-151-151-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -4032,7 +4023,7 @@
     },
     {
      "title": "Scarlet & Violet: Surging Sparks Elite Trainer Box",
-     "price": 134.95,
+     "price": 135.95,
      "available": true,
      "url": "https://poke-collect.com/products/scarlet-violet-surging-sparks-elite-trainer-box",
      "over_rrp": true,
@@ -4059,7 +4050,7 @@
     },
     {
      "title": "Scarlet & Violet: White Flare Elite Trainer Box",
-     "price": 151.95,
+     "price": 152.95,
      "available": true,
      "url": "https://poke-collect.com/products/scarlet-violet-white-flare-elite-trainer-box",
      "over_rrp": true,
@@ -4077,7 +4068,7 @@
     },
     {
      "title": "Sword & Shield: Astral Radiance Elite Trainer Box",
-     "price": 136.95,
+     "price": 133.95,
      "available": false,
      "url": "https://poke-collect.com/products/sword-shield-astral-radiance-elite-trainer-box",
      "over_rrp": true,
@@ -4104,7 +4095,7 @@
     },
     {
      "title": "Sword & Shield: Fusion Strike Elite Trainer Box",
-     "price": 345.95,
+     "price": 319.95,
      "available": false,
      "url": "https://poke-collect.com/products/sword-shield-fusion-strike-elite-trainer-box",
      "over_rrp": true,
@@ -4112,7 +4103,7 @@
      "cart": "https://poke-collect.com/cart/58518372810935:1"
     }
    ],
-   "uptime": 0.9952
+   "uptime": 0.9953
   },
   {
    "name": "Card Cavern",
@@ -4126,7 +4117,7 @@
      "url": "https://cardcavern.co.uk/"
     }
    ],
-   "uptime": 0.9759
+   "uptime": 0.9764
   },
   {
    "name": "Dice Cup Cafe",
@@ -4280,7 +4271,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9695
+   "uptime": 0.9701
   },
   {
    "name": "The Card Vault",
@@ -4318,7 +4309,7 @@
     },
     {
      "title": "Pokemon TCG - Mega Evolution - 30th Celebration - Elite Trainer Box",
-     "price": 90.0,
+     "price": 50.0,
      "available": false,
      "url": "https://thecardvault.co.uk/products/pokemon-tcg-mega-evolution-30th-celebration-elite-trainer-box",
      "over_rrp": true,
@@ -4400,7 +4391,7 @@
     {
      "title": "Pokemon TCG - Mega Evolution - Ascended Heroes - Premium Poster Collection - Mega Gardevoir",
      "price": 99.95,
-     "available": false,
+     "available": true,
      "url": "https://thecardvault.co.uk/products/pokemon-tcg-mega-evolution-ascended-heroes-premium-poster-collection-mega-gardevoir",
      "over_rrp": false,
      "rrp": null,
@@ -4408,8 +4399,8 @@
     },
     {
      "title": "Pokemon TCG - Mega Evolution - Ascended Heroes - Premium Poster Collection - Mega Lucario",
-     "price": 99.95,
-     "available": false,
+     "price": 109.95,
+     "available": true,
      "url": "https://thecardvault.co.uk/products/pokemon-tcg-mega-evolution-ascended-heroes-premium-poster-collection-mega-lucario",
      "over_rrp": false,
      "rrp": null,
@@ -4623,7 +4614,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.9742
+   "uptime": 0.9747
   },
   {
    "name": "Iconic TCG",
@@ -4671,7 +4662,7 @@
     {
      "title": "Pok\u00e9mon TCG: 30th Celebration - Ditto Premium Collection",
      "price": 80.0,
-     "available": true,
+     "available": false,
      "url": "https://iconic-tcg.com/products/pokemon-tcg-30th-celebration-ditto-premium-collection",
      "over_rrp": true,
      "rrp": 39.99,
@@ -5758,7 +5749,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9736
+   "uptime": 0.9741
   },
   {
    "name": "Evolvault",
@@ -6056,7 +6047,7 @@
      "cart": "https://evolvault.com/cart/52921980420426:1"
     }
    ],
-   "uptime": 0.9938
+   "uptime": 0.9939
   },
   {
    "name": "Hobby Addicts",
@@ -7254,7 +7245,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9701
+   "uptime": 0.9707
   },
   {
    "name": "Hoodlums UK",
@@ -7669,7 +7660,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9738
+   "uptime": 0.9743
   },
   {
    "name": "The TCG Shop",
@@ -7940,7 +7931,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/56533268005248:1"
     }
    ],
-   "uptime": 0.967
+   "uptime": 0.9677
   },
   {
    "name": "120HP",
@@ -8249,7 +8240,7 @@
     {
      "title": "Pok\u00e9mon TCG: Delta Reign Elite Trainer Box",
      "price": 61.95,
-     "available": true,
+     "available": false,
      "url": "https://www.120hp.co.uk/products/pokemon-tcg-delta-reign-elite-trainer-box",
      "over_rrp": true,
      "rrp": 49.99,
@@ -8652,7 +8643,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.972
+   "uptime": 0.9726
   },
   {
    "name": "JET Cards",
@@ -8761,7 +8752,7 @@
      "cart": "https://jetcards.uk/cart/59211856085373:1"
     }
    ],
-   "uptime": 0.9945
+   "uptime": 0.9946
   },
   {
    "name": "Berry Brand Supply TCG",
@@ -8834,7 +8825,7 @@
      "cart": "https://www.bbstcg.co.uk/cart/57169842471290:1"
     }
    ],
-   "uptime": 0.9944
+   "uptime": 0.9945
   },
   {
    "name": "Monster Card Corner",
@@ -10113,7 +10104,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9733
+   "uptime": 0.9738
   },
   {
    "name": "Mystic Games",
@@ -10176,7 +10167,7 @@
      "cart": "https://www.japan2uk.com/cart/53489504518521:1"
     }
    ],
-   "uptime": 0.9944
+   "uptime": 0.9945
   },
   {
    "name": "Asmodee UK",
@@ -10432,6 +10423,18 @@
   }
  ],
  "alerts": [
+  {
+   "time": "2026-12-12T17:22:16+00:00",
+   "site": "The Card Vault",
+   "text": "BACK IN STOCK: Pokemon TCG - Mega Evolution - Ascended Heroes - Premium Poster Collection - Mega Lucario \u00a3109.95",
+   "url": "https://thecardvault.co.uk/cart/50282301685998:1"
+  },
+  {
+   "time": "2026-12-12T17:22:16+00:00",
+   "site": "The Card Vault",
+   "text": "BACK IN STOCK: Pokemon TCG - Mega Evolution - Ascended Heroes - Premium Poster Collection - Mega Gardevoir \u00a399.95",
+   "url": "https://thecardvault.co.uk/cart/47788942295278:1"
+  },
   {
    "time": "2026-12-12T03:08:02+00:00",
    "site": "Collectors Edge",
@@ -11019,18 +11022,6 @@
    "site": "Poke Collect",
    "text": "BACK IN STOCK: Mega Evolution: Ascended Heroes Focused Fighters Premium Collection (Sam's Club) \u00a3168.49",
    "url": "https://poke-collect.com/cart/57886524997815:1"
-  },
-  {
-   "time": "2026-12-05T09:27:42+00:00",
-   "site": "TCG Paradise",
-   "text": "BACK IN STOCK: Pokemon TCG: 30th Celebration Ultra Premium Collection (UPC) Night \u00a3359.99 (over RRP)",
-   "url": "https://tcgparadise.co.uk/cart/60878568751449:1"
-  },
-  {
-   "time": "2026-12-05T09:27:42+00:00",
-   "site": "Card Cavern",
-   "text": "New on page: Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
-   "url": "https://cardcavern.co.uk/"
   }
  ],
  "wishlist": [
