@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:03:02+00:00",
+ "updated": "2026-12-12T03:08:02+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.1418
+   "uptime": 0.139
   },
   {
    "name": "Double Sleeved",
@@ -126,7 +126,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9695
+   "uptime": 0.9701
   },
   {
    "name": "Magic Madhouse",
@@ -411,7 +411,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.9671
+   "uptime": 0.9678
   },
   {
    "name": "Firestorm Games",
@@ -799,7 +799,7 @@
      "cart": "https://zatu.com/cart/56945082827130:1"
     }
    ],
-   "uptime": 0.9743
+   "uptime": 0.9748
   },
   {
    "name": "Hokey Poke Games",
@@ -881,7 +881,7 @@
      "cart": "https://hokeypokegames.co.uk/cart/54634059956571:1"
     }
    ],
-   "uptime": 0.9939
+   "uptime": 0.994
   },
   {
    "name": "Collectors Edge",
@@ -1071,6 +1071,15 @@
      "cart": "https://collectorsedge.co.uk/cart/55096695783763:1"
     },
     {
+     "title": "Pokemon TCG: Prismatic Evolutions - Super Premium Collection",
+     "price": 189.95,
+     "available": true,
+     "url": "https://collectorsedge.co.uk/products/pokemon-tcg-prismatic-evolutions-super-premium-collection",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://collectorsedge.co.uk/cart/50478791295315:1"
+    },
+    {
      "title": "Pokemon TCG: Sword & Shield - Knock Out Collection - Boltund, Eiscue & Galarian Sirfetch'd",
      "price": 21.5,
      "available": true,
@@ -1116,7 +1125,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9689
+   "uptime": 0.9695
   },
   {
    "name": "The Dice Dungeon",
@@ -1675,7 +1684,7 @@
      "cart": "https://thedicedungeon.co.uk/cart/56594268324219:1"
     }
    ],
-   "uptime": 0.9939
+   "uptime": 0.994
   },
   {
    "name": "Packrat",
@@ -1948,7 +1957,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9698
+   "uptime": 0.9704
   },
   {
    "name": "TCG Paradise",
@@ -2552,7 +2561,7 @@
      "cart": "https://tcgparadise.co.uk/cart/59885897646425:1"
     }
    ],
-   "uptime": 0.9933
+   "uptime": 0.9934
   },
   {
    "name": "TCGora",
@@ -3769,7 +3778,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.969
+   "uptime": 0.9696
   },
   {
    "name": "Poke Collect",
@@ -4103,7 +4112,7 @@
      "cart": "https://poke-collect.com/cart/58518372810935:1"
     }
    ],
-   "uptime": 0.9947
+   "uptime": 0.9948
   },
   {
    "name": "Card Cavern",
@@ -4117,7 +4126,7 @@
      "url": "https://cardcavern.co.uk/"
     }
    ],
-   "uptime": 0.9734
+   "uptime": 0.9739
   },
   {
    "name": "Dice Cup Cafe",
@@ -4271,7 +4280,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9663
+   "uptime": 0.967
   },
   {
    "name": "The Card Vault",
@@ -4614,7 +4623,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.9715
+   "uptime": 0.9721
   },
   {
    "name": "Iconic TCG",
@@ -5749,7 +5758,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9707
+   "uptime": 0.9713
   },
   {
    "name": "Evolvault",
@@ -6047,7 +6056,7 @@
      "cart": "https://evolvault.com/cart/52921980420426:1"
     }
    ],
-   "uptime": 0.9933
+   "uptime": 0.9934
   },
   {
    "name": "Hobby Addicts",
@@ -7245,7 +7254,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.967
+   "uptime": 0.9677
   },
   {
    "name": "Hoodlums UK",
@@ -7660,7 +7669,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.971
+   "uptime": 0.9716
   },
   {
    "name": "The TCG Shop",
@@ -7931,7 +7940,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/56533268005248:1"
     }
    ],
-   "uptime": 0.9635
+   "uptime": 0.9642
   },
   {
    "name": "120HP",
@@ -8643,7 +8652,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.969
+   "uptime": 0.9696
   },
   {
    "name": "JET Cards",
@@ -8752,7 +8761,7 @@
      "cart": "https://jetcards.uk/cart/59211856085373:1"
     }
    ],
-   "uptime": 0.994
+   "uptime": 0.9941
   },
   {
    "name": "Berry Brand Supply TCG",
@@ -8825,7 +8834,7 @@
      "cart": "https://www.bbstcg.co.uk/cart/57169842471290:1"
     }
    ],
-   "uptime": 0.9939
+   "uptime": 0.994
   },
   {
    "name": "Monster Card Corner",
@@ -10104,7 +10113,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9704
+   "uptime": 0.971
   },
   {
    "name": "Mystic Games",
@@ -10167,7 +10176,7 @@
      "cart": "https://www.japan2uk.com/cart/53489504518521:1"
     }
    ],
-   "uptime": 0.9939
+   "uptime": 0.994
   },
   {
    "name": "Asmodee UK",
@@ -10423,6 +10432,12 @@
   }
  ],
  "alerts": [
+  {
+   "time": "2026-12-12T03:08:02+00:00",
+   "site": "Collectors Edge",
+   "text": "NEW: Pokemon TCG: Prismatic Evolutions - Super Premium Collection \u00a3189.95",
+   "url": "https://collectorsedge.co.uk/cart/50478791295315:1"
+  },
   {
    "time": "2026-12-12T02:43:04+00:00",
    "site": "TCG Paradise",
@@ -11016,12 +11031,6 @@
    "site": "Card Cavern",
    "text": "New on page: Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
    "url": "https://cardcavern.co.uk/"
-  },
-  {
-   "time": "2026-12-05T09:27:42+00:00",
-   "site": "120HP",
-   "text": "BACK IN STOCK: Pok\u00e9mon TCG: First Partner Illustration Collection \u2013 Series 2 \u00a324.95",
-   "url": "https://www.120hp.co.uk/cart/57381331730807:1"
   }
  ],
  "wishlist": [
