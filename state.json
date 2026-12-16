@@ -3058,6 +3058,24 @@
     6.5,
     false,
     "https://jetcards.uk/products/pok-singles-me30cc-genesectex-11-team-plasma"
+   ],
+   "68340277936509": [
+    "Luxray Gl Lv.X (109) - Celebrations: Classic Collection - Classic Collection (Holofoil / Near Mint)",
+    6.5,
+    false,
+    "https://jetcards.uk/products/pok-singles-cel25c-luxraygllvx-109"
+   ],
+   "68340277969277": [
+    "Gardevoir Ex - Delta Species (93) - Celebrations: Classic Collection - Classic Collection (Holofoil / Near Mint)",
+    12.0,
+    false,
+    "https://jetcards.uk/products/pok-singles-cel25c-gardevoirex-93-delta-species"
+   ],
+   "68340278395261": [
+    "Venusaur (15) - Celebrations: Classic Collection - Classic Collection (Holofoil / Near Mint)",
+    14.0,
+    false,
+    "https://jetcards.uk/products/pok-singles-cel25c-venusaur-15"
    ]
   },
   "mode": "shopify"
@@ -6572,35 +6590,35 @@
  "_ping_fixed": "2026-11-03T18:16:58+00:00",
  "_reminded": [],
  "_uptime": {
-  "120HP": 0.994,
+  "120HP": 0.9941,
   "Berry Brand Supply TCG": 0.9976,
-  "Card Cavern": 0.9948,
+  "Card Cavern": 0.9949,
   "CardDeckr": 1.0,
-  "Chaos Cards": 0.026,
-  "Collectors Edge": 0.994,
-  "Dice Cup Cafe": 0.9936,
-  "Double Sleeved": 0.9941,
+  "Chaos Cards": 0.0255,
+  "Collectors Edge": 0.9941,
+  "Dice Cup Cafe": 0.9937,
+  "Double Sleeved": 0.9942,
   "Evolvault": 0.9976,
   "Firestorm Games": 0.9976,
-  "Hobby Addicts": 0.9937,
+  "Hobby Addicts": 0.9938,
   "Hokey Poke Games": 0.9976,
-  "Hoodlums UK": 0.9944,
-  "Iconic TCG": 0.9943,
+  "Hoodlums UK": 0.9945,
+  "Iconic TCG": 0.9944,
   "JET Cards": 0.9976,
   "Japan2UK": 0.9976,
   "Magic Madhouse": 0.9976,
-  "Monster Card Corner": 0.9943,
+  "Monster Card Corner": 0.9944,
   "Mystic Games": 1.0,
   "Packrat": 0.9976,
-  "Pixel Hub": 0.994,
+  "Pixel Hub": 0.9941,
   "Poke Collect": 0.9976,
   "TCG Paradise": 0.9976,
   "TCGora": 0.0024,
-  "The Card Vault": 0.9945,
+  "The Card Vault": 0.9946,
   "The Dice Dungeon": 0.9976,
-  "The TCG Shop": 0.9932,
-  "Titan Cards": 0.9942,
-  "Total Cards": 0.9937,
-  "Zatu Games": 0.995
+  "The TCG Shop": 0.9933,
+  "Titan Cards": 0.9943,
+  "Total Cards": 0.9938,
+  "Zatu Games": 0.9951
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:52:28+00:00",
+ "updated": "2026-12-16T22:57:27+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.026
+   "uptime": 0.0255
   },
   {
    "name": "Double Sleeved",
@@ -126,7 +126,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9941
+   "uptime": 0.9942
   },
   {
    "name": "Magic Madhouse",
@@ -442,7 +442,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.9937
+   "uptime": 0.9938
   },
   {
    "name": "Firestorm Games",
@@ -812,7 +812,7 @@
      "cart": "https://zatu.com/cart/56945081942394:1"
     }
    ],
-   "uptime": 0.995
+   "uptime": 0.9951
   },
   {
    "name": "Hokey Poke Games",
@@ -1138,7 +1138,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.994
+   "uptime": 0.9941
   },
   {
    "name": "The Dice Dungeon",
@@ -1970,7 +1970,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9942
+   "uptime": 0.9943
   },
   {
    "name": "TCG Paradise",
@@ -3665,7 +3665,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.994
+   "uptime": 0.9941
   },
   {
    "name": "Poke Collect",
@@ -4004,7 +4004,7 @@
      "url": "https://cardcavern.co.uk/"
     }
    ],
-   "uptime": 0.9948
+   "uptime": 0.9949
   },
   {
    "name": "Dice Cup Cafe",
@@ -4158,7 +4158,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9936
+   "uptime": 0.9937
   },
   {
    "name": "The Card Vault",
@@ -4501,7 +4501,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.9945
+   "uptime": 0.9946
   },
   {
    "name": "Iconic TCG",
@@ -5627,7 +5627,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9943
+   "uptime": 0.9944
   },
   {
    "name": "Evolvault",
@@ -7150,7 +7150,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9937
+   "uptime": 0.9938
   },
   {
    "name": "Hoodlums UK",
@@ -7565,7 +7565,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9944
+   "uptime": 0.9945
   },
   {
    "name": "The TCG Shop",
@@ -7647,7 +7647,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/60224672661888:1"
     }
    ],
-   "uptime": 0.9932
+   "uptime": 0.9933
   },
   {
    "name": "120HP",
@@ -8359,7 +8359,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.994
+   "uptime": 0.9941
   },
   {
    "name": "JET Cards",
@@ -8368,6 +8368,15 @@
    "error": null,
    "mode": "shopify",
    "items": [
+    {
+     "title": "Gardevoir Ex - Delta Species (93) - Celebrations: Classic Collection - Classic Collection (Holofoil / Near Mint)",
+     "price": 12.0,
+     "available": false,
+     "url": "https://jetcards.uk/products/pok-singles-cel25c-gardevoirex-93-delta-species",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://jetcards.uk/cart/68340277969277:1"
+    },
     {
      "title": "Genesect Ex - Team Plasma (11) - ME: 30th Celebration Classic Collection - Classic Collection (Holofoil / Near Mint)",
      "price": 6.5,
@@ -8378,6 +8387,15 @@
      "cart": "https://jetcards.uk/cart/68338037260669:1"
     },
     {
+     "title": "Luxray Gl Lv.X (109) - Celebrations: Classic Collection - Classic Collection (Holofoil / Near Mint)",
+     "price": 6.5,
+     "available": false,
+     "url": "https://jetcards.uk/products/pok-singles-cel25c-luxraygllvx-109",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://jetcards.uk/cart/68340277936509:1"
+    },
+    {
      "title": "Uxie (43) - ME: 30th Celebration Classic Collection - Classic Collection (Holofoil / Near Mint)",
      "price": 5.0,
      "available": false,
@@ -8385,6 +8403,15 @@
      "over_rrp": false,
      "rrp": null,
      "cart": "https://jetcards.uk/cart/68336188981629:1"
+    },
+    {
+     "title": "Venusaur (15) - Celebrations: Classic Collection - Classic Collection (Holofoil / Near Mint)",
+     "price": 14.0,
+     "available": false,
+     "url": "https://jetcards.uk/products/pok-singles-cel25c-venusaur-15",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://jetcards.uk/cart/68340278395261:1"
     }
    ],
    "uptime": 0.9976
@@ -9739,7 +9766,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9943
+   "uptime": 0.9944
   },
   {
    "name": "Mystic Games",
