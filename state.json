@@ -754,7 +754,7 @@
    "54210291958099": [
     "Pokemon TCG: 30th Celebration - Tech Sticker Collection - Alolan Exeggutor",
     26.5,
-    true,
+    false,
     "https://collectorsedge.co.uk/products/pokemon-tcg-30th-celebration-tech-sticker-alolan-exeggutor"
    ],
    "54210291990867": [
@@ -2991,7 +2991,7 @@
    "60148328530252": [
     "Pok\u00e9mon TCG: Ascended Heroes - Mini Tin (Random Design)",
     25.0,
-    true,
+    false,
     "https://iconic-tcg.com/products/pokemon-ascended-heroes-mini-tin-random-design"
    ],
    "60153430344012": [
@@ -3047,71 +3047,17 @@
  },
  "JET Cards": {
   "items": {
-   "59161524404605": [
-    "Pokemon - Mega Forces Tin - Mega Dragonite",
-    21.99,
+   "68336188981629": [
+    "Uxie (43) - ME: 30th Celebration Classic Collection - Classic Collection (Holofoil / Near Mint)",
+    5.0,
     false,
-    "https://jetcards.uk/products/pokemon-mega-forces-tin-mega-dragonite"
+    "https://jetcards.uk/products/pok-singles-me30cc-uxie-43"
    ],
-   "59161608094077": [
-    "Pokemon - Mega Forces Tin - Mega Darkrai",
-    21.99,
+   "68338037260669": [
+    "Genesect Ex - Team Plasma (11) - ME: 30th Celebration Classic Collection - Classic Collection (Holofoil / Near Mint)",
+    6.5,
     false,
-    "https://jetcards.uk/products/pokemon-mega-forces-tin-mega-darkrai"
-   ],
-   "59161609830781": [
-    "Pokemon - Mega Forces Tin - Mega Zeraora",
-    21.99,
-    false,
-    "https://jetcards.uk/products/pokemon-mega-forces-tin-mega-zeraora"
-   ],
-   "59165679419773": [
-    "Pokemon - Pokemon Day 2027 Collection (Preorder)",
-    15.99,
-    false,
-    "https://jetcards.uk/products/pokemon-pokemon-day-2027-collection"
-   ],
-   "59173994922365": [
-    "Pokemon - 30th Celebration - Figure Collection - Mew",
-    29.99,
-    false,
-    "https://jetcards.uk/products/pokemon-30th-celebration-figure-collection-mew"
-   ],
-   "59174367953277": [
-    "Pokemon - 30th Celebration - Figure Collection - Mewtwo",
-    29.99,
-    false,
-    "https://jetcards.uk/products/pokemon-30th-celebration-figure-collection-mewtwo"
-   ],
-   "59211786748285": [
-    "Pokemon - Wonderful Waters Mini Tin - Amaura (Preorder)",
-    12.99,
-    false,
-    "https://jetcards.uk/products/pokemon-wonderful-waters-mini-tin-amaura"
-   ],
-   "59211830133117": [
-    "Pokemon - Wonderful Waters Mini Tin - Slowbro (Preorder)",
-    12.99,
-    false,
-    "https://jetcards.uk/products/pokemon-wonderful-waters-mini-tin-slowbro"
-   ],
-   "59211856085373": [
-    "Pokemon - Wonderful Waters Mini Tin - Staryu (Preorder)",
-    12.99,
-    false,
-    "https://jetcards.uk/products/pokemon-wonderful-waters-mini-tin-staryu"
-   ],
-   "59211883807101": [
-    "Pokemon - Wonderful Waters Mini Tin - Froakie (Preorder)",
-    12.99,
-    false,
-    "https://jetcards.uk/products/pokemon-wonderful-waters-mini-tin-froakie"
-   ],
-   "59211890721149": [
-    "Pokemon - Wonderful Waters Mini Tin - Dragonair (Preorder)",
-    12.99,
-    false,
-    "https://jetcards.uk/products/pokemon-wonderful-waters-mini-tin-dragonair"
+    "https://jetcards.uk/products/pok-singles-me30cc-genesectex-11-team-plasma"
    ]
   },
   "mode": "shopify"
@@ -3377,7 +3323,7 @@
    ],
    "55936172130648": [
     "Pok\u00e9mon TCG - Iono\u2019s Bellibolt ex Premium Collection",
-    52.0,
+    51.0,
     false,
     "https://monstercardcorner.co.uk/products/pokemon-tcg-iono-bellibolt-ex-premium-collection"
    ],
@@ -3461,7 +3407,7 @@
    ],
    "56291307585880": [
     "Pok\u00e9mon TCG - Mega Charizard X EX Ultra Premium Collection",
-    227.0,
+    226.0,
     false,
     "https://monstercardcorner.co.uk/products/pokemon-tcg-mega-charizard-x-ex-ultra-premium-collection"
    ],
@@ -3611,7 +3557,7 @@
    ],
    "56683337089368": [
     "Pok\u00e9mon TCG - Scarlet and Violet Prismatic Evolutions Pokemon Center Elite Trainer Box",
-    431.0,
+    430.0,
     false,
     "https://monstercardcorner.co.uk/products/pokemon-tcg-scarlet-and-violet-prismatic-evolutions-pokemon-center-elite-trainer-box"
    ],
@@ -3851,13 +3797,13 @@
    ],
    "57962863329624": [
     "Pokemon TCG - 30th Celebration - Figure Collection - Mew (Pre-Order)",
-    52.0,
+    51.0,
     false,
     "https://monstercardcorner.co.uk/products/pokemon-tcg-30th-celebration-figure-collection-mew"
    ],
    "57962863559000": [
     "Pokemon TCG - 30th Celebration - Figure Collection - Mewtwo (Pre-Order)",
-    52.0,
+    51.0,
     false,
     "https://monstercardcorner.co.uk/products/pokemon-tcg-30th-celebration-figure-collection-mewtwo"
    ],
@@ -3917,7 +3863,7 @@
    ],
    "58783337185624": [
     "Pokemon TCG - Mega Evolution - Delta Reign - Booster Box (Pre-Order)",
-    227.0,
+    226.0,
     false,
     "https://monstercardcorner.co.uk/products/pokemon-tcg-delta-reign-booster-box"
    ],
@@ -4081,7 +4027,7 @@
    ],
    "49812617494870": [
     "Pokemon TCG: Scarlet & Violet 9 \u2013 Journey Together - Elite Trainer Box (CASE OF 10)",
-    899.0,
+    898.0,
     false,
     "https://pixel-hub.co.uk/products/pokemon-tcg-scarlet-violet-9-journey-together-etb-case"
    ],
@@ -4111,7 +4057,7 @@
    ],
    "50259136708950": [
     "Pokemon - Scarlet & Violet - Destined Rivals - Destined Rivals Booster Box (36 packs)",
-    540.0,
+    539.0,
     true,
     "https://pixel-hub.co.uk/products/pokemon-tcg-destined-rivals-booster-box-36-packs"
    ],
@@ -4291,7 +4237,7 @@
    ],
    "51399547650390": [
     "Pok\u00e9mon TCG: Scarlet & Violet 3.5: 151 \u2013 Full Booster Bundle Display",
-    2995.0,
+    2993.0,
     false,
     "https://pixel-hub.co.uk/products/pokemon-tcg-scarlet-violet-3-5-151-full-booster-bundle-display"
    ],
@@ -4321,19 +4267,19 @@
    ],
    "51573165293910": [
     "Pokemon - Destined Rivals - Booster Box Case (6 Booster Boxes)",
-    3744.0,
+    3741.0,
     false,
     "https://pixel-hub.co.uk/products/pokemon-destined-rivals-booster-box-case-6-booster-boxes"
    ],
    "51573169848662": [
     "Pok\u00e9mon TCG - Journey Together SV09 Booster Box (36 Packs) - SEALED CASE OF 6",
-    1648.0,
+    1647.0,
     false,
     "https://pixel-hub.co.uk/products/pokemon-tcg-journey-together-sv09-booster-box-36-packs-sealed-case-of-6"
    ],
    "51573178696022": [
     "Pok\u00e9mon - Prismatic Evolutions Booster Bundle Master Case (60 bundles)",
-    8985.0,
+    8979.0,
     false,
     "https://pixel-hub.co.uk/products/pokemon-prismatic-evolutions-booster-bundle-master-case-60-bundles"
    ],
@@ -4363,13 +4309,13 @@
    ],
    "51774878089558": [
     "Pok\u00e9mon TCG: Mega Lucario ex Figure Collection -  Sealed Case of 6",
-    450.0,
+    449.0,
     false,
     "https://pixel-hub.co.uk/products/pokemon-tcg-mega-lucario-ex-figure-collection-sealed-case-of-6"
    ],
    "51775840256342": [
     "Pok\u00e9mon TCG: Mega Evolution Phantasmal Flames - Booster Box",
-    525.0,
+    524.0,
     false,
     "https://pixel-hub.co.uk/products/pokemon-tcg-mega-evolution-phantasmal-flames-booster-box"
    ],
@@ -4435,7 +4381,7 @@
    ],
    "51979323212118": [
     "Pok\u00e9mon TCG: Scarlet & Violet-Obsidian Flames Booster Display Box (36 Packs)",
-    510.0,
+    509.0,
     false,
     "https://pixel-hub.co.uk/products/pokemon-tcg-scarlet-violet-obsidian-flames-booster-display-box-36-packs"
    ],
@@ -5493,13 +5439,13 @@
    ],
    "48169855844590": [
     "Pokemon TCG - Mega Evolution - First Partner Illustration Collection - Series 2",
-    22.95,
-    false,
+    24.95,
+    true,
     "https://thecardvault.co.uk/products/pokemon-tcg-mega-evolution-first-partner-illustration-collection-series-2"
    ],
    "49366191374574": [
     "Pokemon TCG - Mega Evolution - First Partner Illustration Collection - Series 3",
-    19.95,
+    24.95,
     false,
     "https://thecardvault.co.uk/products/pokemon-tcg-mega-evolution-first-partner-illustration-collection-series-3"
    ],
@@ -5624,43 +5570,43 @@
   "items": {
    "54939289190779": [
     "Pokemon Scarlet & Violet Journey Together Booster Box",
-    221.19,
+    221.05,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-scarlet-violet-journey-together-booster-box"
    ],
    "55275989172603": [
     "Pokemon Scarlet & Violet Surging Sparks Booster Box",
-    358.05,
+    357.82,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-scarlet-violet-surging-sparks-booster-box"
    ],
    "55839999361403": [
     "Pokemon Mega Evolution Booster Box",
-    221.19,
+    221.05,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-mega-evolution-booster-box"
    ],
    "55840036520315": [
     "Pokemon Mega Evolution Elite Trainer Box (Gardevoir)",
-    71.6,
+    71.55,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-mega-evolution-elite-trainer-box-gardevoir"
    ],
    "55840036618619": [
     "Pokemon Mega Evolution Elite Trainer Box (Lucario)",
-    71.6,
+    71.55,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-mega-evolution-elite-trainer-box-lucario"
    ],
    "55840038125947": [
     "Pokemon TCG: Mega Heroes - Mini Tins",
-    15.74,
+    15.73,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-heroes-mini-tins"
    ],
    "55840038420859": [
     "Pok\u00e9mon TCG: Mega Evolution - 3-pack Blister",
-    20.04,
+    20.03,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-3-pack-blister"
    ],
@@ -5672,19 +5618,19 @@
    ],
    "55906040873339": [
     "Pokemon Mega Evolution: Phantasmal Flames Booster Box",
-    221.19,
+    221.05,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-mega-evolution-phantasmal-flames-booster-box"
    ],
    "55906046050683": [
     "Pokemon Mega Evolution: Phantasmal Flames Elite Trainer Box",
-    71.6,
+    71.55,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-mega-evolution-phantasmal-flames-elite-trainer-box"
    ],
    "55906046607739": [
     "Pokemon Mega Evolution: Phantasmal Flames 3 Pack Blister",
-    20.04,
+    20.03,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-mega-evolution-phantasmal-flames-3-pack-blister"
    ],
@@ -5696,121 +5642,121 @@
    ],
    "55954810143099": [
     "Pokemon TCG: Terapagos ex Ultra Premium Collection",
-    150.37,
+    150.28,
     false,
     "https://thedicedungeon.co.uk/products/terapagos-ex-ultra-premium-collection"
    ],
    "55954831212923": [
     "Pokemon TCG: Combined Powers Premium Collection",
-    85.92,
+    85.87,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-combined-powers-premium-collection"
    ],
    "55954832818555": [
     "Pok\u00e9mon TCG: Scarlet & Violet - 151 Mini Tin",
-    35.79,
+    35.77,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-151-mini-tin"
    ],
    "55958567354747": [
     "Pok\u00e9mon TCG: Mega Charizard Ultra-Premium Collection",
-    229.16,
+    229.01,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-charizard-ultra-premium-collection"
    ],
    "56022881010043": [
     "Pokemon TCG: Team Rocket's Moltres ex Ultra-Premium Collection (Retail Exclusive)",
-    179.02,
+    178.9,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-team-rockets-moltres-ex-ultra-premium-collection-retail-exclusive"
    ],
    "56025593414011": [
     "Pokemon TCG: Poke Ball Tin (2025)",
-    21.47,
+    21.46,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-poke-ball-tin-2025"
    ],
    "56041700589947": [
     "Pokemon TCG: Mega Evolution - Ascended Heroes Tech Sticker Collection",
-    24.34,
+    24.32,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-ascended-heroes-tech-sticker-collection"
    ],
    "56041701376379": [
     "Pokemon TCG: Pokemon Day 2026 Collection",
-    22.9,
+    22.89,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-pokemon-day-2026-collection"
    ],
    "56091767406971": [
     "Pokemon TCG: Mega Evolution - Ascended Heroes Elite Trainer Box",
-    71.6,
+    71.55,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box"
    ],
    "56091768291707": [
     "Pokemon TCG: Mega Evolution - Ascended Heroes Mini Tin",
-    28.64,
+    28.63,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-ascended-heroes-mini-tin"
    ],
    "56091789263227": [
     "Pokemon TCG: Mega Charizard ex Tin",
-    31.5,
+    31.48,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-charizard-ex-tin"
    ],
    "56127436849531": [
     "Pokemon TCG: Mega Evolution - Ascended Heroes 2 Pack Blister",
-    28.64,
+    28.63,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-ascended-heroes-2-pack-blister"
    ],
    "56131464298875": [
     "Pokemon Scarlet & Violet Destined Rivals Booster Bundle",
-    85.92,
+    85.87,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-scarlet-violet-destined-rivals-booster-bundle"
    ],
    "56155030094203": [
     "Pokemon TCG: Mega Evolution Ascended Heroes Premium Poster Collection",
-    71.6,
+    71.55,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-ascended-heroes-premium-poster-collection"
    ],
    "56155034124667": [
     "Pokemon TCG: Mega Evolution Ascended Heroes - First Partners Deluxe Pin Collection",
-    71.61,
+    71.57,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-ascended-heroes-first-partners-deluxe-pin-collection"
    ],
    "56155037860219": [
     "Pokemon TCG: First Partner Illustration Collection - Series 1",
-    21.47,
+    21.46,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-first-partner-illustration-collection-series-1"
    ],
    "56166585860475": [
     "Pokemon TCG: Mega Evolution - Perfect Order Elite Trainer Box",
-    71.6,
+    71.55,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-perfect-order-elite-trainer-box"
    ],
    "56166599491963": [
     "Pokemon TCG: Mega Evolution - Perfect Order Booster Box",
-    221.19,
+    221.05,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-perfect-order-booster-box"
    ],
    "56263026147707": [
     "Pokemon TCG: Mega Evolution - Chaos Rising Elite Trainer Box",
-    71.6,
+    71.55,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-chaos-rising-elite-trainer-box"
    ],
    "56263061012859": [
     "Pokemon TCG: Mega Evolution - Chaos Rising Booster Box",
-    937.31,
+    936.72,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-chaos-rising-booster-box"
    ],
@@ -5822,169 +5768,169 @@
    ],
    "56264962998651": [
     "Pokemon TCG: Mega Zygarde ex Premium Collection",
-    100.24,
+    100.18,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-zygarde-ex-premium-collection"
    ],
    "56265036267899": [
     "Pokemon TCG: Mega Evolution - Ascended Heroes Booster Bundle",
-    85.93,
+    85.88,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-bundle"
    ],
    "56282342916475": [
     "Pokemon TCG: Lumiose City Mini Tin",
-    15.74,
+    15.73,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-lumiose-city-mini-tin"
    ],
    "56282351206779": [
     "Pokemon TCG: Mega Moonlit Tin",
-    747.62,
+    747.14,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-moonlit-tins"
    ],
    "56283823604091": [
     "Pokemon TCG: Mega Zygarde ex Premium Collection + 2 Lumiose Mini Tin Bundle",
-    131.75,
+    131.67,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-zygarde-ex-lumiose-mini-tin-bundle"
    ],
    "56299350688123": [
     "Pokemon TCG: First Partner Illustration Collection - Series 2",
-    21.47,
+    21.46,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-first-partner-illustration-collection-series-2"
    ],
    "56302804369787": [
     "Pokemon TCG: First Partner Illustration Collection Series 2 + 1 Mega Moonlit Tin + 2 Lumiose Mini Tin Bundle",
-    84.45,
+    84.4,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-first-partner-illustration-collection-series-2-1-mega-moonlit-tin-2-lumiose-mini-tin-bundle"
    ],
    "56321970078075": [
     "Pokemon TCG: Mega Greninja ex Premium Collection",
-    773.4,
+    772.91,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-greninja-ex-premium-collection"
    ],
    "56339095978363": [
     "Pokemon TCG: Mega Evolution - Pitch Black Booster Box",
-    221.19,
+    221.05,
     true,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-pitch-black-booster-box"
    ],
    "56339104924027": [
     "Pokemon TCG: Mega Evolution - Pitch Black Elite Trainer Box",
-    71.6,
+    71.55,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-pitch-black-elite-trainer-box"
    ],
    "56356581835131": [
     "Pokemon TCG: Lumiose City Mini Tin Display",
-    157.53,
+    157.43,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-lumiose-city-mini-tin-display"
    ],
    "56365551780219": [
     "Pokemon TCG: First Partner Illustration Collection - Series 3",
-    42.95,
+    42.93,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-first-partner-illustration-collection-series-3"
    ],
    "56386995683707": [
     "Pokemon TCG: 30th Celebration Elite Trainer Box",
-    71.6,
+    71.55,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-30th-celebration-elite-trainer-box"
    ],
    "56387013050747": [
     "Pokemon TCG: 30th Celebration Tech Sticker Collection",
-    24.34,
+    24.32,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-30th-celebration-tech-sticker-collection"
    ],
    "56387031761275": [
     "Pokemon TCG: 30th Celebration ex Tin - Sylveon",
-    31.5,
+    31.48,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-30th-celebration-ex-tin-sylveon"
    ],
    "56387038773627": [
     "Pokemon TCG: 30th Celebration ex Tin - Greninja",
-    31.5,
+    31.48,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-30th-celebration-ex-tin-greninja"
    ],
    "56387041886587": [
     "Pokemon TCG: 30th Celebration Poster Collection",
-    744.75,
+    744.28,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-30th-celebration-poster-collection"
    ],
    "56387058303355": [
     "Pokemon TCG: 30th Celebration 2 Pack Blister",
-    14.31,
+    14.3,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-30th-celebration-2-pack-blister"
    ],
    "56559444722043": [
     "Pokemon TCG: Mega Evolution - Delta Reign Elite Trainer Box",
-    71.6,
+    71.55,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box"
    ],
    "56559574450555": [
     "Pokemon TCG: Mega Evolution - Delta Reign Booster Box",
-    221.19,
+    221.05,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-delta-reign-booster-box"
    ],
    "56559652995451": [
     "Pokemon TCG: Figure Collection Mew 30th Celebration",
-    42.95,
+    42.93,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-figure-collection-mew-30th-celebration"
    ],
    "56559733703035": [
     "Pokemon TCG: Figure Collection Mewtwo 30th Celebration",
-    42.95,
+    42.93,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-figure-collection-mewtwo-30th-celebration"
    ],
    "56594268324219": [
     "Pok\u00e9mon TCG: Ultra Premium Collection - Night 30th Celebration",
-    243.47,
+    243.31,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-ultra-premium-collection-night-30th-celebration"
    ],
    "56594270191995": [
     "Pok\u00e9mon TCG: Ultra Premium Collection - Day 30th Celebration",
-    243.47,
+    243.31,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-ultra-premium-collection-day-30th-celebration"
    ],
    "56594283266427": [
     "Pokemon 30th Celebration Ditto Premium Collection",
-    57.28,
+    57.24,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-30th-celebration-ditto-premium-collection"
    ],
    "56614987563387": [
     "Pokemon TCG: 30th Celebration Mini Tin",
-    18.61,
+    18.59,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-30th-celebration-mini-tin"
    ],
    "56619784962427": [
     "Pokemon TCG: Pitch Black Booster Box - Mega Force Tin - 30th 2 Pack Blister - 30th Mini Tin x2",
-    318.53,
+    318.33,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-pitch-black-booster-box-mega-force-tin-30th-2-pack-blister-30th-mini-tin-x2"
    ],
    "56619804131707": [
     "Pokemon TCG: Delta Reign Booster Box - Mega Force Tin - 30th Celebration Ditto Premium Collection - 30th Celebration Mini Tin x2",
-    347.18,
+    346.96,
     false,
     "https://thedicedungeon.co.uk/products/pokemon-tcg-delta-reign-booster-box-mega-force-tin-30th-celebration-ditto-premium-collection-30th-celebration-mini-tin-x2"
    ]
@@ -6230,6 +6176,24 @@
     0.0,
     false,
     "https://www.totalcards.net/products/pokemon-heroic-charge-tin-mega-rayquaza-ex"
+   ],
+   "68333802520957": [
+    "Pokemon - Theme Deck & Blisters Exclusives - Ralts - 058/132",
+    1.63,
+    true,
+    "https://www.totalcards.net/products/pokemon-theme-deck-blisters-exclusives-ralts-058-132"
+   ],
+   "68333809303933": [
+    "Pokemon - Theme Deck & Blisters Exclusives - Riolu - 076/132",
+    1.63,
+    true,
+    "https://www.totalcards.net/products/pokemon-theme-deck-blisters-exclusives-riolu-076-132"
+   ],
+   "68333817397629": [
+    "Pokemon - Theme Deck & Blisters Exclusives - Kirlia - 059/132",
+    1.21,
+    true,
+    "https://www.totalcards.net/products/pokemon-theme-deck-blisters-exclusives-kirlia-059-132"
    ]
   },
   "mode": "shopify"
@@ -6608,35 +6572,35 @@
  "_ping_fixed": "2026-11-03T18:16:58+00:00",
  "_reminded": [],
  "_uptime": {
-  "120HP": 0.9931,
+  "120HP": 0.9932,
   "Berry Brand Supply TCG": 0.9976,
-  "Card Cavern": 0.9939,
+  "Card Cavern": 0.994,
   "CardDeckr": 1.0,
-  "Chaos Cards": 0.0312,
-  "Collectors Edge": 0.9931,
-  "Dice Cup Cafe": 0.9927,
-  "Double Sleeved": 0.9932,
+  "Chaos Cards": 0.0306,
+  "Collectors Edge": 0.9932,
+  "Dice Cup Cafe": 0.9928,
+  "Double Sleeved": 0.9933,
   "Evolvault": 0.9976,
   "Firestorm Games": 0.9976,
-  "Hobby Addicts": 0.9928,
+  "Hobby Addicts": 0.9929,
   "Hokey Poke Games": 0.9976,
-  "Hoodlums UK": 0.9935,
-  "Iconic TCG": 0.9934,
+  "Hoodlums UK": 0.9936,
+  "Iconic TCG": 0.9935,
   "JET Cards": 0.9976,
   "Japan2UK": 0.9976,
   "Magic Madhouse": 0.9976,
-  "Monster Card Corner": 0.9934,
+  "Monster Card Corner": 0.9935,
   "Mystic Games": 1.0,
   "Packrat": 0.9976,
-  "Pixel Hub": 0.9931,
+  "Pixel Hub": 0.9932,
   "Poke Collect": 0.9976,
   "TCG Paradise": 0.9976,
   "TCGora": 0.0024,
-  "The Card Vault": 0.9936,
+  "The Card Vault": 0.9937,
   "The Dice Dungeon": 0.9976,
-  "The TCG Shop": 0.992,
-  "Titan Cards": 0.9933,
-  "Total Cards": 0.9928,
-  "Zatu Games": 0.9941
+  "The TCG Shop": 0.9922,
+  "Titan Cards": 0.9934,
+  "Total Cards": 0.9929,
+  "Zatu Games": 0.9942
  }
 }
