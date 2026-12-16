@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:18:37+00:00",
+ "updated": "2026-12-16T03:23:36+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.0439
+   "uptime": 0.043
   },
   {
    "name": "Double Sleeved",
@@ -126,7 +126,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9904
+   "uptime": 0.9906
   },
   {
    "name": "Magic Madhouse",
@@ -415,7 +415,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.9896
+   "uptime": 0.9898
   },
   {
    "name": "Firestorm Games",
@@ -803,7 +803,7 @@
      "cart": "https://zatu.com/cart/56945082827130:1"
     }
    ],
-   "uptime": 0.9921
+   "uptime": 0.9923
   },
   {
    "name": "Hokey Poke Games",
@@ -1129,7 +1129,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9902
+   "uptime": 0.9904
   },
   {
    "name": "The Dice Dungeon",
@@ -1961,7 +1961,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9905
+   "uptime": 0.9907
   },
   {
    "name": "TCG Paradise",
@@ -3656,7 +3656,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9902
+   "uptime": 0.9904
   },
   {
    "name": "Poke Collect",
@@ -3995,7 +3995,7 @@
      "url": "https://cardcavern.co.uk/"
     }
    ],
-   "uptime": 0.9918
+   "uptime": 0.992
   },
   {
    "name": "Dice Cup Cafe",
@@ -4149,7 +4149,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9894
+   "uptime": 0.9896
   },
   {
    "name": "The Card Vault",
@@ -4501,7 +4501,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.9911
+   "uptime": 0.9913
   },
   {
    "name": "Iconic TCG",
@@ -5627,7 +5627,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9908
+   "uptime": 0.991
   },
   {
    "name": "Evolvault",
@@ -7150,7 +7150,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9896
+   "uptime": 0.9898
   },
   {
    "name": "Hoodlums UK",
@@ -7206,8 +7206,8 @@
     },
     {
      "title": "POK\u00c9MON TCG: MEGA EVOLUTION \u2014 DELTA REIGN BOOSTER BUNDLE (6 PACKS)",
-     "price": 79.0,
-     "available": false,
+     "price": 86.0,
+     "available": true,
      "url": "https://hoodlumsuk.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-bundle-6-packs",
      "over_rrp": true,
      "rrp": 24.99,
@@ -7243,7 +7243,7 @@
     {
      "title": "Pok\u00e9mon TCG 30Th Celebration Booster Bundle",
      "price": 112.0,
-     "available": false,
+     "available": true,
      "url": "https://hoodlumsuk.com/products/pokemon-tcg-30th-celebration-booster-bundle",
      "over_rrp": true,
      "rrp": 24.99,
@@ -7565,7 +7565,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9909
+   "uptime": 0.9911
   },
   {
    "name": "The TCG Shop",
@@ -7836,7 +7836,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/56533268005248:1"
     }
    ],
-   "uptime": 0.9886
+   "uptime": 0.9888
   },
   {
    "name": "120HP",
@@ -8548,7 +8548,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9902
+   "uptime": 0.9904
   },
   {
    "name": "JET Cards",
@@ -10009,7 +10009,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9907
+   "uptime": 0.9909
   },
   {
    "name": "Mystic Games",
@@ -10318,6 +10318,18 @@
   }
  ],
  "alerts": [
+  {
+   "time": "2026-12-16T03:23:36+00:00",
+   "site": "Hoodlums UK",
+   "text": "BACK IN STOCK: Pok\u00e9mon TCG 30Th Celebration Booster Bundle \u00a3112.00 (over RRP)",
+   "url": "https://hoodlumsuk.com/cart/57372567994633:1"
+  },
+  {
+   "time": "2026-12-16T03:23:36+00:00",
+   "site": "Hoodlums UK",
+   "text": "BACK IN STOCK: POK\u00c9MON TCG: MEGA EVOLUTION \u2014 DELTA REIGN BOOSTER BUNDLE (6 PACKS) \u00a386.00 (over RRP)",
+   "url": "https://hoodlumsuk.com/cart/57536149127433:1"
+  },
   {
    "time": "2026-12-16T03:08:39+00:00",
    "site": "Zatu Games",
@@ -10905,18 +10917,6 @@
    "site": "120HP",
    "text": "BACK IN STOCK: Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pikachu \u2013 Night) \u00a322.95",
    "url": "https://www.120hp.co.uk/cart/57565294952823:1"
-  },
-  {
-   "time": "2026-12-06T23:24:22+00:00",
-   "site": "120HP",
-   "text": "BACK IN STOCK: Pok\u00e9mon TCG: 30th Celebration Ditto Premium Collection \u00a369.95 (over RRP)",
-   "url": "https://www.120hp.co.uk/cart/57771020091767:1"
-  },
-  {
-   "time": "2026-12-06T23:24:22+00:00",
-   "site": "120HP",
-   "text": "BACK IN STOCK: Pok\u00e9mon TCG: 30th Celebration Mini Tin (Mewtwo) \u00a319.95",
-   "url": "https://www.120hp.co.uk/cart/57565294985591:1"
   }
  ],
  "wishlist": [
