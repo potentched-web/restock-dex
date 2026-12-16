@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:20:45+00:00",
+ "updated": "2026-12-16T03:08:39+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.0466
+   "uptime": 0.0457
   },
   {
    "name": "Double Sleeved",
@@ -126,7 +126,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9898
+   "uptime": 0.99
   },
   {
    "name": "Magic Madhouse",
@@ -415,7 +415,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.989
+   "uptime": 0.9892
   },
   {
    "name": "Firestorm Games",
@@ -686,6 +686,15 @@
      "cart": "https://zatu.com/cart/56495316926842:1"
     },
     {
+     "title": "Pokemon TCG: Mega Evolution Perfect Order - Booster Bundle",
+     "price": 35.99,
+     "available": true,
+     "url": "https://zatu.com/products/pokemon-tcg-mega-evolution-perfect-order-booster-bundle",
+     "over_rrp": true,
+     "rrp": 24.99,
+     "cart": "https://zatu.com/cart/56495318335866:1"
+    },
+    {
      "title": "Pokemon TCG: Mega Evolution Perfect Order - Elite Trainer Box",
      "price": 79.99,
      "available": true,
@@ -758,6 +767,15 @@
      "cart": "https://zatu.com/cart/56047499772282:1"
     },
     {
+     "title": "Pok\u00e9mon TCG: Booster Bundle - 30th Celebration",
+     "price": 54.99,
+     "available": true,
+     "url": "https://zatu.com/products/pokemon-tcg-booster-bundle-30th-celebration",
+     "over_rrp": true,
+     "rrp": 24.99,
+     "cart": "https://zatu.com/cart/57693664608634:1"
+    },
+    {
      "title": "Pok\u00e9mon TCG: Figure Collection Mew 30th Celebration",
      "price": 69.99,
      "available": true,
@@ -785,7 +803,7 @@
      "cart": "https://zatu.com/cart/56945082827130:1"
     }
    ],
-   "uptime": 0.9915
+   "uptime": 0.9917
   },
   {
    "name": "Hokey Poke Games",
@@ -1111,7 +1129,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9896
+   "uptime": 0.9898
   },
   {
    "name": "The Dice Dungeon",
@@ -1122,7 +1140,7 @@
    "items": [
     {
      "title": "Pokemon 30th Celebration Ditto Premium Collection",
-     "price": 57.57,
+     "price": 57.55,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-30th-celebration-ditto-premium-collection",
      "over_rrp": true,
@@ -1131,7 +1149,7 @@
     },
     {
      "title": "Pokemon Mega Evolution Booster Box",
-     "price": 222.32,
+     "price": 222.24,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-mega-evolution-booster-box",
      "over_rrp": true,
@@ -1140,7 +1158,7 @@
     },
     {
      "title": "Pokemon Mega Evolution Elite Trainer Box (Gardevoir)",
-     "price": 71.97,
+     "price": 71.94,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-mega-evolution-elite-trainer-box-gardevoir",
      "over_rrp": true,
@@ -1149,7 +1167,7 @@
     },
     {
      "title": "Pokemon Mega Evolution Elite Trainer Box (Lucario)",
-     "price": 71.97,
+     "price": 71.94,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-mega-evolution-elite-trainer-box-lucario",
      "over_rrp": true,
@@ -1158,7 +1176,7 @@
     },
     {
      "title": "Pokemon Mega Evolution: Phantasmal Flames 3 Pack Blister",
-     "price": 20.14,
+     "price": 20.13,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-mega-evolution-phantasmal-flames-3-pack-blister",
      "over_rrp": false,
@@ -1167,7 +1185,7 @@
     },
     {
      "title": "Pokemon Mega Evolution: Phantasmal Flames Booster Box",
-     "price": 222.32,
+     "price": 222.24,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-mega-evolution-phantasmal-flames-booster-box",
      "over_rrp": true,
@@ -1176,7 +1194,7 @@
     },
     {
      "title": "Pokemon Mega Evolution: Phantasmal Flames Elite Trainer Box",
-     "price": 71.97,
+     "price": 71.94,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-mega-evolution-phantasmal-flames-elite-trainer-box",
      "over_rrp": true,
@@ -1194,7 +1212,7 @@
     },
     {
      "title": "Pokemon Scarlet & Violet Destined Rivals Booster Bundle",
-     "price": 86.36,
+     "price": 86.33,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-scarlet-violet-destined-rivals-booster-bundle",
      "over_rrp": true,
@@ -1203,7 +1221,7 @@
     },
     {
      "title": "Pokemon Scarlet & Violet Journey Together Booster Box",
-     "price": 222.32,
+     "price": 222.24,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-scarlet-violet-journey-together-booster-box",
      "over_rrp": true,
@@ -1212,7 +1230,7 @@
     },
     {
      "title": "Pokemon Scarlet & Violet Surging Sparks Booster Box",
-     "price": 359.88,
+     "price": 359.74,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-scarlet-violet-surging-sparks-booster-box",
      "over_rrp": true,
@@ -1230,7 +1248,7 @@
     },
     {
      "title": "Pokemon TCG: 30th Celebration Elite Trainer Box",
-     "price": 71.97,
+     "price": 71.94,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-30th-celebration-elite-trainer-box",
      "over_rrp": true,
@@ -1239,7 +1257,7 @@
     },
     {
      "title": "Pokemon TCG: 30th Celebration Mini Tin",
-     "price": 18.7,
+     "price": 18.69,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-30th-celebration-mini-tin",
      "over_rrp": false,
@@ -1248,7 +1266,7 @@
     },
     {
      "title": "Pokemon TCG: 30th Celebration Poster Collection",
-     "price": 748.56,
+     "price": 748.28,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-30th-celebration-poster-collection",
      "over_rrp": false,
@@ -1257,7 +1275,7 @@
     },
     {
      "title": "Pokemon TCG: 30th Celebration Tech Sticker Collection",
-     "price": 24.46,
+     "price": 24.45,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-30th-celebration-tech-sticker-collection",
      "over_rrp": false,
@@ -1266,7 +1284,7 @@
     },
     {
      "title": "Pokemon TCG: 30th Celebration ex Tin - Greninja",
-     "price": 31.66,
+     "price": 31.65,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-30th-celebration-ex-tin-greninja",
      "over_rrp": false,
@@ -1275,7 +1293,7 @@
     },
     {
      "title": "Pokemon TCG: 30th Celebration ex Tin - Sylveon",
-     "price": 31.66,
+     "price": 31.65,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-30th-celebration-ex-tin-sylveon",
      "over_rrp": false,
@@ -1284,7 +1302,7 @@
     },
     {
      "title": "Pokemon TCG: Combined Powers Premium Collection",
-     "price": 86.36,
+     "price": 86.33,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-combined-powers-premium-collection",
      "over_rrp": false,
@@ -1293,7 +1311,7 @@
     },
     {
      "title": "Pokemon TCG: Delta Reign Booster Box - Mega Force Tin - 30th Celebration Ditto Premium Collection - 30th Celebration Mini Tin x2",
-     "price": 348.95,
+     "price": 348.82,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-delta-reign-booster-box-mega-force-tin-30th-celebration-ditto-premium-collection-30th-celebration-mini-tin-x2",
      "over_rrp": true,
@@ -1302,7 +1320,7 @@
     },
     {
      "title": "Pokemon TCG: Figure Collection Mew 30th Celebration",
-     "price": 43.17,
+     "price": 43.16,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-figure-collection-mew-30th-celebration",
      "over_rrp": true,
@@ -1311,7 +1329,7 @@
     },
     {
      "title": "Pokemon TCG: Figure Collection Mewtwo 30th Celebration",
-     "price": 43.17,
+     "price": 43.16,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-figure-collection-mewtwo-30th-celebration",
      "over_rrp": true,
@@ -1320,7 +1338,7 @@
     },
     {
      "title": "Pokemon TCG: First Partner Illustration Collection - Series 1",
-     "price": 21.58,
+     "price": 21.57,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-first-partner-illustration-collection-series-1",
      "over_rrp": false,
@@ -1329,7 +1347,7 @@
     },
     {
      "title": "Pokemon TCG: First Partner Illustration Collection - Series 2",
-     "price": 21.58,
+     "price": 21.57,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-first-partner-illustration-collection-series-2",
      "over_rrp": false,
@@ -1338,7 +1356,7 @@
     },
     {
      "title": "Pokemon TCG: First Partner Illustration Collection - Series 3",
-     "price": 43.17,
+     "price": 43.16,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-first-partner-illustration-collection-series-3",
      "over_rrp": false,
@@ -1347,7 +1365,7 @@
     },
     {
      "title": "Pokemon TCG: First Partner Illustration Collection Series 2 + 1 Mega Moonlit Tin + 2 Lumiose Mini Tin Bundle",
-     "price": 84.88,
+     "price": 84.85,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-first-partner-illustration-collection-series-2-1-mega-moonlit-tin-2-lumiose-mini-tin-bundle",
      "over_rrp": false,
@@ -1365,7 +1383,7 @@
     },
     {
      "title": "Pokemon TCG: Lumiose City Mini Tin Display",
-     "price": 158.34,
+     "price": 158.28,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-lumiose-city-mini-tin-display",
      "over_rrp": false,
@@ -1374,7 +1392,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Charizard ex Tin",
-     "price": 31.66,
+     "price": 31.65,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-charizard-ex-tin",
      "over_rrp": false,
@@ -1383,7 +1401,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution - Ascended Heroes 2 Pack Blister",
-     "price": 28.79,
+     "price": 28.78,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-ascended-heroes-2-pack-blister",
      "over_rrp": false,
@@ -1392,7 +1410,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution - Ascended Heroes Booster Bundle",
-     "price": 86.37,
+     "price": 86.34,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-ascended-heroes-booster-bundle",
      "over_rrp": true,
@@ -1401,7 +1419,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution - Ascended Heroes Elite Trainer Box",
-     "price": 71.97,
+     "price": 71.94,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box",
      "over_rrp": true,
@@ -1410,7 +1428,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution - Ascended Heroes Mini Tin",
-     "price": 28.79,
+     "price": 28.78,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-ascended-heroes-mini-tin",
      "over_rrp": false,
@@ -1419,7 +1437,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution - Ascended Heroes Tech Sticker Collection",
-     "price": 24.46,
+     "price": 24.45,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-ascended-heroes-tech-sticker-collection",
      "over_rrp": false,
@@ -1428,7 +1446,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution - Chaos Rising Booster Box",
-     "price": 942.11,
+     "price": 941.76,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-chaos-rising-booster-box",
      "over_rrp": true,
@@ -1437,7 +1455,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution - Chaos Rising Elite Trainer Box",
-     "price": 71.97,
+     "price": 71.94,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-chaos-rising-elite-trainer-box",
      "over_rrp": true,
@@ -1455,7 +1473,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution - Delta Reign Booster Box",
-     "price": 222.32,
+     "price": 222.24,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-delta-reign-booster-box",
      "over_rrp": true,
@@ -1464,7 +1482,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution - Delta Reign Elite Trainer Box",
-     "price": 71.97,
+     "price": 71.94,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box",
      "over_rrp": true,
@@ -1473,7 +1491,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution - Perfect Order Booster Box",
-     "price": 222.32,
+     "price": 222.24,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-perfect-order-booster-box",
      "over_rrp": true,
@@ -1482,7 +1500,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution - Perfect Order Elite Trainer Box",
-     "price": 71.97,
+     "price": 71.94,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-perfect-order-elite-trainer-box",
      "over_rrp": true,
@@ -1491,7 +1509,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution - Pitch Black Booster Box",
-     "price": 222.32,
+     "price": 222.24,
      "available": true,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-pitch-black-booster-box",
      "over_rrp": true,
@@ -1500,7 +1518,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution - Pitch Black Elite Trainer Box",
-     "price": 71.97,
+     "price": 71.94,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-pitch-black-elite-trainer-box",
      "over_rrp": true,
@@ -1518,7 +1536,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution Ascended Heroes - First Partners Deluxe Pin Collection",
-     "price": 71.98,
+     "price": 71.95,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-ascended-heroes-first-partners-deluxe-pin-collection",
      "over_rrp": false,
@@ -1527,7 +1545,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution Ascended Heroes Premium Poster Collection",
-     "price": 71.97,
+     "price": 71.94,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-ascended-heroes-premium-poster-collection",
      "over_rrp": false,
@@ -1536,7 +1554,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Greninja ex Premium Collection",
-     "price": 777.36,
+     "price": 777.06,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-greninja-ex-premium-collection",
      "over_rrp": false,
@@ -1554,7 +1572,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Moonlit Tin",
-     "price": 751.44,
+     "price": 751.16,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-moonlit-tins",
      "over_rrp": false,
@@ -1563,7 +1581,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Zygarde ex Premium Collection",
-     "price": 100.76,
+     "price": 100.72,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-zygarde-ex-premium-collection",
      "over_rrp": false,
@@ -1572,7 +1590,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Zygarde ex Premium Collection + 2 Lumiose Mini Tin Bundle",
-     "price": 132.43,
+     "price": 132.38,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-zygarde-ex-lumiose-mini-tin-bundle",
      "over_rrp": false,
@@ -1581,7 +1599,7 @@
     },
     {
      "title": "Pokemon TCG: Pitch Black Booster Box - Mega Force Tin - 30th 2 Pack Blister - 30th Mini Tin x2",
-     "price": 320.16,
+     "price": 320.04,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-pitch-black-booster-box-mega-force-tin-30th-2-pack-blister-30th-mini-tin-x2",
      "over_rrp": true,
@@ -1590,7 +1608,7 @@
     },
     {
      "title": "Pokemon TCG: Poke Ball Tin (2025)",
-     "price": 21.58,
+     "price": 21.57,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-poke-ball-tin-2025",
      "over_rrp": false,
@@ -1599,7 +1617,7 @@
     },
     {
      "title": "Pokemon TCG: Pokemon Day 2026 Collection",
-     "price": 23.02,
+     "price": 23.01,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-pokemon-day-2026-collection",
      "over_rrp": false,
@@ -1608,7 +1626,7 @@
     },
     {
      "title": "Pokemon TCG: Team Rocket's Moltres ex Ultra-Premium Collection (Retail Exclusive)",
-     "price": 179.93,
+     "price": 179.87,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-team-rockets-moltres-ex-ultra-premium-collection-retail-exclusive",
      "over_rrp": true,
@@ -1617,7 +1635,7 @@
     },
     {
      "title": "Pokemon TCG: Terapagos ex Ultra Premium Collection",
-     "price": 151.14,
+     "price": 151.09,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/terapagos-ex-ultra-premium-collection",
      "over_rrp": false,
@@ -1626,7 +1644,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Mega Charizard Ultra-Premium Collection",
-     "price": 230.33,
+     "price": 230.25,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-charizard-ultra-premium-collection",
      "over_rrp": true,
@@ -1635,7 +1653,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Mega Evolution - 3-pack Blister",
-     "price": 20.14,
+     "price": 20.13,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-mega-evolution-3-pack-blister",
      "over_rrp": false,
@@ -1644,7 +1662,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Scarlet & Violet - 151 Mini Tin",
-     "price": 35.98,
+     "price": 35.96,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-151-mini-tin",
      "over_rrp": false,
@@ -1653,7 +1671,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Ultra Premium Collection - Day 30th Celebration",
-     "price": 244.71,
+     "price": 244.62,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-ultra-premium-collection-day-30th-celebration",
      "over_rrp": true,
@@ -1662,7 +1680,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Ultra Premium Collection - Night 30th Celebration",
-     "price": 244.71,
+     "price": 244.62,
      "available": false,
      "url": "https://thedicedungeon.co.uk/products/pokemon-tcg-ultra-premium-collection-night-30th-celebration",
      "over_rrp": true,
@@ -1943,7 +1961,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9899
+   "uptime": 0.9901
   },
   {
    "name": "TCG Paradise",
@@ -2018,7 +2036,7 @@
     {
      "title": "Pokemon TCG: 30th Celebration Ultra Premium Collection (UPC) Day",
      "price": 359.99,
-     "available": true,
+     "available": false,
      "url": "https://tcgparadise.co.uk/products/pokemon-tcg-30th-celebration-ultra-premium-collection-upc-day",
      "over_rrp": true,
      "rrp": 169.99,
@@ -2116,7 +2134,7 @@
     },
     {
      "title": "Pokemon TCG: Delta Reign Booster Bundle",
-     "price": 44.99,
+     "price": 39.99,
      "available": true,
      "url": "https://tcgparadise.co.uk/products/pokemon-tcg-delta-reign-booster-bundle",
      "over_rrp": true,
@@ -2250,15 +2268,6 @@
      "cart": "https://tcgparadise.co.uk/cart/56721752490329:1"
     },
     {
-     "title": "Pokemon TCG: Paradox Rift Booster Box",
-     "price": 150.0,
-     "available": false,
-     "url": "https://tcgparadise.co.uk/products/pokemon-tcg-paradox-rift-booster-box",
-     "over_rrp": false,
-     "rrp": 155.0,
-     "cart": "https://tcgparadise.co.uk/cart/54600247148889:1"
-    },
-    {
      "title": "Pokemon TCG: Perfect Order Booster Box",
      "price": 209.99,
      "available": false,
@@ -2376,24 +2385,6 @@
      "cart": "https://tcgparadise.co.uk/cart/54600260682073:1"
     },
     {
-     "title": "Pokemon TCG: Stellar Crown Booster Box",
-     "price": 150.0,
-     "available": false,
-     "url": "https://tcgparadise.co.uk/products/pokemon-tcg-stellar-crown-booster-box",
-     "over_rrp": false,
-     "rrp": 155.0,
-     "cart": "https://tcgparadise.co.uk/cart/54600198062425:1"
-    },
-    {
-     "title": "Pokemon TCG: Surging Sparks Booster Box",
-     "price": 185.0,
-     "available": false,
-     "url": "https://tcgparadise.co.uk/products/pokemon-tcg-surging-sparks-booster-box",
-     "over_rrp": true,
-     "rrp": 155.0,
-     "cart": "https://tcgparadise.co.uk/cart/54600186560857:1"
-    },
-    {
      "title": "Pokemon TCG: Surging Sparks Booster Bundle",
      "price": 54.99,
      "available": false,
@@ -2430,24 +2421,6 @@
      "cart": "https://tcgparadise.co.uk/cart/58596083695961:1"
     },
     {
-     "title": "Pokemon TCG: Temporal Forces Booster Box",
-     "price": 150.0,
-     "available": false,
-     "url": "https://tcgparadise.co.uk/products/pokemon-tcg-temporal-forces-booster-box",
-     "over_rrp": false,
-     "rrp": 155.0,
-     "cart": "https://tcgparadise.co.uk/cart/54600230633817:1"
-    },
-    {
-     "title": "Pokemon TCG: Twilight Masquerade Booster Box",
-     "price": 160.0,
-     "available": false,
-     "url": "https://tcgparadise.co.uk/products/pokemon-tcg-twilight-masquerade-booster-box",
-     "over_rrp": true,
-     "rrp": 155.0,
-     "cart": "https://tcgparadise.co.uk/cart/54600224735577:1"
-    },
-    {
      "title": "Pokemon TCG: White Flare Booster Bundle",
      "price": 54.99,
      "available": false,
@@ -2459,7 +2432,7 @@
     {
      "title": "Pokemon TCG: White Flare Elite Trainer Box",
      "price": 119.99,
-     "available": true,
+     "available": false,
      "url": "https://tcgparadise.co.uk/products/pokemon-tcg-white-flare-elite-trainer-box",
      "over_rrp": true,
      "rrp": 49.99,
@@ -2892,7 +2865,7 @@
     },
     {
      "title": "POKEMON CENTRE Mega Evolution Ascended Heroes - Elite Trainer Box",
-     "price": 633.0,
+     "price": 632.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-centre-mega-evolution-ascended-heroes-elite-trainer-box",
      "over_rrp": true,
@@ -2910,7 +2883,7 @@
     },
     {
      "title": "Pokemon - Destined Rivals - Booster Box Case (6 Booster Boxes)",
-     "price": 3763.0,
+     "price": 3762.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-destined-rivals-booster-box-case-6-booster-boxes",
      "over_rrp": true,
@@ -3018,7 +2991,7 @@
     },
     {
      "title": "Pokemon Scarlet & Violet Surging Sparks Elite Trainer Box",
-     "price": 168.0,
+     "price": 167.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-scarlet-violet-surging-sparks-elite-trainer-box",
      "over_rrp": true,
@@ -3072,7 +3045,7 @@
     },
     {
      "title": "Pokemon TCG: Scarlet & Violet 4.5 Paldean Fates Tin - Great Tusk/Iron Treads/Charizard (Sealed case (x2 of each))",
-     "price": 633.0,
+     "price": 632.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-scarlet-violet-paldean-fates-tin-great-tusk-iron-treads-charizard",
      "over_rrp": false,
@@ -3099,7 +3072,7 @@
     },
     {
      "title": "Pok\u00e9mon - Prismatic Evolutions Booster Bundle Master Case (60 bundles)",
-     "price": 9031.0,
+     "price": 9027.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-prismatic-evolutions-booster-bundle-master-case-60-bundles",
      "over_rrp": true,
@@ -3144,7 +3117,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG - Journey Together SV09 Booster Box (36 Packs) - SEALED CASE OF 6",
-     "price": 1656.0,
+     "price": 1655.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-journey-together-sv09-booster-box-36-packs-sealed-case-of-6",
      "over_rrp": true,
@@ -3288,7 +3261,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Mega Evolution Perfect Order - Booster Display CDU (36)",
-     "price": 317.0,
+     "price": 316.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-mega-evolution-perfect-order-booster-display-cdu-36",
      "over_rrp": true,
@@ -3324,7 +3297,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Mega Evolution Pitch Black - Booster Box Display CDU",
-     "price": 317.0,
+     "price": 316.0,
      "available": true,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-mega-evolution-pitch-black-booster-display-cdu",
      "over_rrp": true,
@@ -3432,7 +3405,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Scarlet & Violet 10.5 - Black Bolt - Booster Bundle CDU (10)",
-     "price": 678.0,
+     "price": 677.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-scarlet-violet-10-5-black-bolt-boosterbundle-cdu",
      "over_rrp": true,
@@ -3450,7 +3423,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Scarlet & Violet 10.5 - White Flare - Booster Bundle CDU (10)",
-     "price": 678.0,
+     "price": 677.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-scarlet-violet-10-5-white-flare-booster-bundle-cdu-10",
      "over_rrp": true,
@@ -3468,7 +3441,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Scarlet & Violet 3.5: 151 \u2013 Full Booster Bundle Display",
-     "price": 3010.0,
+     "price": 3009.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-scarlet-violet-3-5-151-full-booster-bundle-display",
      "over_rrp": true,
@@ -3683,7 +3656,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9896
+   "uptime": 0.9898
   },
   {
    "name": "Poke Collect",
@@ -3749,7 +3722,7 @@
     {
      "title": "Mega Evolution: Flowing Fists Booster Box (Pre-Order)",
      "price": 169.95,
-     "available": false,
+     "available": true,
      "url": "https://poke-collect.com/products/mega-evolution-flowing-fists-booster-box",
      "over_rrp": true,
      "rrp": 155.0,
@@ -3767,7 +3740,7 @@
     {
      "title": "Mega Evolution: Flowing Fists Elite Trainer Box (Pre-Order)",
      "price": 79.95,
-     "available": false,
+     "available": true,
      "url": "https://poke-collect.com/products/mega-evolution-flowing-fists-elite-trainer-box",
      "over_rrp": true,
      "rrp": 49.99,
@@ -4022,7 +3995,7 @@
      "url": "https://cardcavern.co.uk/"
     }
    ],
-   "uptime": 0.9912
+   "uptime": 0.9914
   },
   {
    "name": "Dice Cup Cafe",
@@ -4176,7 +4149,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9888
+   "uptime": 0.989
   },
   {
    "name": "The Card Vault",
@@ -4220,6 +4193,24 @@
      "over_rrp": true,
      "rrp": 49.99,
      "cart": "https://thecardvault.co.uk/cart/49574531924206:1"
+    },
+    {
+     "title": "Pokemon TCG - Mega Evolution - 30th Celebration - Figure Collection - Mew",
+     "price": 29.95,
+     "available": false,
+     "url": "https://thecardvault.co.uk/products/pokemon-tcg-mega-evolution-30th-celebration-figure-collection-mew",
+     "over_rrp": false,
+     "rrp": 29.99,
+     "cart": "https://thecardvault.co.uk/cart/49969012048110:1"
+    },
+    {
+     "title": "Pokemon TCG - Mega Evolution - 30th Celebration - Figure Collection - Mewtwo",
+     "price": 29.95,
+     "available": false,
+     "url": "https://thecardvault.co.uk/products/pokemon-tcg-mega-evolution-30th-celebration-figure-collection-mewtwo",
+     "over_rrp": false,
+     "rrp": 29.99,
+     "cart": "https://thecardvault.co.uk/cart/49969012244718:1"
     },
     {
      "title": "Pokemon TCG - Mega Evolution - 30th Celebration - Greninja ex Tin",
@@ -4510,7 +4501,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.9905
+   "uptime": 0.9907
   },
   {
    "name": "Iconic TCG",
@@ -4977,15 +4968,6 @@
      "over_rrp": false,
      "rrp": null,
      "cart": "https://iconic-tcg.com/cart/58394768965964:1"
-    },
-    {
-     "title": "Pok\u00e9mon TCG: Mega Heroes - Mini Tin - Mega Gardevoir",
-     "price": 11.99,
-     "available": false,
-     "url": "https://iconic-tcg.com/products/pokemon-mega-heroes-mini-tin-mega-gardevoir",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://iconic-tcg.com/cart/58325793079628:1"
     },
     {
      "title": "Pok\u00e9mon TCG: Mega Heroes - Mini Tin - Mega Kangaskhan",
@@ -5645,7 +5627,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9902
+   "uptime": 0.9904
   },
   {
    "name": "Evolvault",
@@ -5719,7 +5701,7 @@
     },
     {
      "title": "Pok\u00e9mon Black Bolt Elite Trainer Box \u2014 Pok\u00e9mon Center Exclusive",
-     "price": 158.0,
+     "price": 157.0,
      "available": false,
      "url": "https://evolvault.com/products/black-bolt-pokemon-center-etb",
      "over_rrp": true,
@@ -5746,7 +5728,7 @@
     },
     {
      "title": "Pok\u00e9mon Delta Reign Booster Box \u2014 36 Packs",
-     "price": 230.0,
+     "price": 229.0,
      "available": false,
      "url": "https://evolvault.com/products/pokemon-delta-reign-booster-box",
      "over_rrp": true,
@@ -5764,7 +5746,7 @@
     },
     {
      "title": "Pok\u00e9mon Delta Reign Elite Trainer Box \u2014 Pok\u00e9mon Center Exclusive",
-     "price": 158.0,
+     "price": 157.0,
      "available": false,
      "url": "https://evolvault.com/products/pokemon-delta-reign-pokemon-center-etb",
      "over_rrp": true,
@@ -5845,7 +5827,7 @@
     },
     {
      "title": "Pok\u00e9mon Mega Evolution Elite Trainer Box \u2014 Pok\u00e9mon Center Exclusive (Mega Gardevoir) (Default)",
-     "price": 158.0,
+     "price": 157.0,
      "available": false,
      "url": "https://evolvault.com/products/mega-evolutions-pokemon-center-etb",
      "over_rrp": true,
@@ -5854,7 +5836,7 @@
     },
     {
      "title": "Pok\u00e9mon Mega Evolution Elite Trainer Box \u2014 Pok\u00e9mon Center Exclusive (Mega Lucario) (Default)",
-     "price": 158.0,
+     "price": 157.0,
      "available": false,
      "url": "https://evolvault.com/products/mega-evolution-pokemon-center-etb-mega-lucario-pre-order",
      "over_rrp": true,
@@ -5917,7 +5899,7 @@
     },
     {
      "title": "Pok\u00e9mon Pitch Black Booster Box \u2014 36 Packs",
-     "price": 230.0,
+     "price": 229.0,
      "available": false,
      "url": "https://evolvault.com/products/pitch-black-booster-box",
      "over_rrp": true,
@@ -5962,7 +5944,7 @@
     },
     {
      "title": "Pok\u00e9mon White Flare Elite Trainer Box \u2014 Pok\u00e9mon Center Exclusive",
-     "price": 158.0,
+     "price": 157.0,
      "available": false,
      "url": "https://evolvault.com/products/white-flare-pokemon-center-etb",
      "over_rrp": true,
@@ -7168,7 +7150,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.989
+   "uptime": 0.9892
   },
   {
    "name": "Hoodlums UK",
@@ -7179,7 +7161,7 @@
    "items": [
     {
      "title": "POK\u00c9MON TCG: 30TH CELEBRATION POK\u00c9MON CENTER ELITE TRAINER BOX",
-     "price": 230.0,
+     "price": 229.0,
      "available": true,
      "url": "https://hoodlumsuk.com/products/pokemon-tcg-30th-celebration-pokemon-center-elite-trainer-box",
      "over_rrp": true,
@@ -7215,7 +7197,7 @@
     },
     {
      "title": "POK\u00c9MON TCG: MEGA EVOLUTION \u2014 DELTA REIGN BOOSTER BOX (36 PACKS)",
-     "price": 315.0,
+     "price": 314.0,
      "available": true,
      "url": "https://hoodlumsuk.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-box-36-packs",
      "over_rrp": true,
@@ -7242,7 +7224,7 @@
     },
     {
      "title": "Pok\u00e9mon Center Ascended Heroes Elite Trainer Box",
-     "price": 459.0,
+     "price": 458.0,
      "available": true,
      "url": "https://hoodlumsuk.com/products/pokemon-centre-mega-evolution-ascended-heroes-elite-trainer-box",
      "over_rrp": true,
@@ -7395,7 +7377,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG Destined Rivals Elite Trainer Box",
-     "price": 158.0,
+     "price": 157.0,
      "available": true,
      "url": "https://hoodlumsuk.com/products/pokemon-scarlet-violet-destined-rivals-elite-trainer-box",
      "over_rrp": true,
@@ -7476,7 +7458,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG Perfect Order Half Booster Box (18 Packs)",
-     "price": 158.0,
+     "price": 157.0,
      "available": true,
      "url": "https://hoodlumsuk.com/products/pokemon-tcg-mega-evolution-perfect-order-half-booster-box-18-packs",
      "over_rrp": true,
@@ -7530,7 +7512,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG Prismatic Evolutions Elite Trainer Box",
-     "price": 315.0,
+     "price": 314.0,
      "available": true,
      "url": "https://hoodlumsuk.com/products/pokemon-tcg-scarlet-violet-prismatic-evolution-elite-trainer-box",
      "over_rrp": true,
@@ -7583,7 +7565,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9903
+   "uptime": 0.9905
   },
   {
    "name": "The TCG Shop",
@@ -7854,7 +7836,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/56533268005248:1"
     }
    ],
-   "uptime": 0.988
+   "uptime": 0.9882
   },
   {
    "name": "120HP",
@@ -7947,7 +7929,7 @@
     {
      "title": "Pok\u00e9mon TCG: 30th Celebration Ditto Premium Collection",
      "price": 64.95,
-     "available": true,
+     "available": false,
      "url": "https://www.120hp.co.uk/products/pokemon-tcg-30th-celebration-ditto-premium-collection",
      "over_rrp": true,
      "rrp": 39.99,
@@ -7965,7 +7947,7 @@
     {
      "title": "Pok\u00e9mon TCG: 30th Celebration Figure Collection (Mew)",
      "price": 51.95,
-     "available": true,
+     "available": false,
      "url": "https://www.120hp.co.uk/products/pokemon-tcg-30th-celebration-figure-collection-mew",
      "over_rrp": true,
      "rrp": 29.99,
@@ -8082,7 +8064,7 @@
     {
      "title": "Pok\u00e9mon TCG: 30th Celebration Poster Collection Box",
      "price": 24.95,
-     "available": true,
+     "available": false,
      "url": "https://www.120hp.co.uk/products/pokemon-tcg-30th-celebration-poster-collection-box",
      "over_rrp": false,
      "rrp": null,
@@ -8566,7 +8548,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9896
+   "uptime": 0.9898
   },
   {
    "name": "JET Cards",
@@ -8904,7 +8886,7 @@
     {
      "title": "Pokemon TCG - 30th Celebration - Mini Tin - Umbreon",
      "price": 27.0,
-     "available": true,
+     "available": false,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-30th-celebration-mini-tin-umbreon",
      "over_rrp": false,
      "rrp": null,
@@ -9192,7 +9174,7 @@
     {
      "title": "Pokemon TCG - Mega Charizard X ex Tin",
      "price": 53.0,
-     "available": true,
+     "available": false,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-mega-charizard-x-ex-tin",
      "over_rrp": false,
      "rrp": null,
@@ -9479,7 +9461,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG - Mega Evolution Booster Box (36 Packs) (Factory Sealed)",
-     "price": 316.0,
+     "price": 315.0,
      "available": false,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-mega-evolution-booster-box-36-packs",
      "over_rrp": true,
@@ -10027,7 +10009,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9901
+   "uptime": 0.9903
   },
   {
    "name": "Mystic Games",
@@ -10336,6 +10318,30 @@
   }
  ],
  "alerts": [
+  {
+   "time": "2026-12-16T03:08:39+00:00",
+   "site": "Zatu Games",
+   "text": "NEW: Pokemon TCG: Mega Evolution Perfect Order - Booster Bundle \u00a335.99 (over RRP)",
+   "url": "https://zatu.com/cart/56495318335866:1"
+  },
+  {
+   "time": "2026-12-16T03:08:39+00:00",
+   "site": "Zatu Games",
+   "text": "NEW: Pok\u00e9mon TCG: Booster Bundle - 30th Celebration \u00a354.99 (over RRP)",
+   "url": "https://zatu.com/cart/57693664608634:1"
+  },
+  {
+   "time": "2026-12-16T03:08:39+00:00",
+   "site": "Poke Collect",
+   "text": "BACK IN STOCK: Mega Evolution: Flowing Fists Elite Trainer Box (Pre-Order) \u00a379.95 (over RRP)",
+   "url": "https://poke-collect.com/cart/58184960409783:1"
+  },
+  {
+   "time": "2026-12-16T03:08:39+00:00",
+   "site": "Poke Collect",
+   "text": "BACK IN STOCK: Mega Evolution: Flowing Fists Booster Box (Pre-Order) \u00a3169.95 (over RRP)",
+   "url": "https://poke-collect.com/cart/58184894578871:1"
+  },
   {
    "time": "2026-12-15T07:35:47+00:00",
    "site": "Magic Madhouse",
@@ -10911,30 +10917,6 @@
    "site": "120HP",
    "text": "BACK IN STOCK: Pok\u00e9mon TCG: 30th Celebration Mini Tin (Mewtwo) \u00a319.95",
    "url": "https://www.120hp.co.uk/cart/57565294985591:1"
-  },
-  {
-   "time": "2026-12-06T23:24:22+00:00",
-   "site": "120HP",
-   "text": "BACK IN STOCK: Pok\u00e9mon TCG: 30th Celebration Mini Tin (Zapdos) \u00a319.95",
-   "url": "https://www.120hp.co.uk/cart/57565295051127:1"
-  },
-  {
-   "time": "2026-12-06T23:24:22+00:00",
-   "site": "120HP",
-   "text": "BACK IN STOCK: Pok\u00e9mon TCG: 30th Celebration Mini Tin (Umbreon) \u00a319.95",
-   "url": "https://www.120hp.co.uk/cart/57565295018359:1"
-  },
-  {
-   "time": "2026-12-06T23:24:22+00:00",
-   "site": "120HP",
-   "text": "BACK IN STOCK: Pok\u00e9mon TCG: 30th Celebration Mini Tin (Pikachu \u2013 Day) \u00a322.95",
-   "url": "https://www.120hp.co.uk/cart/57565295182199:1"
-  },
-  {
-   "time": "2026-12-06T23:24:22+00:00",
-   "site": "120HP",
-   "text": "BACK IN STOCK: Pok\u00e9mon TCG: 30th Celebration Night Ultra-Premium Collection \u00a3309.95 (over RRP)",
-   "url": "https://www.120hp.co.uk/cart/57597046522231:1"
   }
  ],
  "wishlist": [
@@ -11193,7 +11175,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-01T23:29:54+00:00",
    "expected": "2027-01-29",
-   "date_checked": "2026-12-09T01:01:53+00:00"
+   "date_checked": "2026-12-16T03:08:39+00:00"
   },
   {
    "shop": "JET Cards",
@@ -11204,7 +11186,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-01T23:29:54+00:00",
    "expected": "2027-01-29",
-   "date_checked": "2026-12-09T01:01:53+00:00"
+   "date_checked": "2026-12-16T03:08:39+00:00"
   },
   {
    "shop": "JET Cards",
@@ -11215,7 +11197,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-01T23:29:54+00:00",
    "expected": "2027-01-29",
-   "date_checked": "2026-12-09T01:01:53+00:00"
+   "date_checked": "2026-12-16T03:08:39+00:00"
   },
   {
    "shop": "JET Cards",
@@ -11226,7 +11208,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-01T23:29:54+00:00",
    "expected": "2027-01-29",
-   "date_checked": "2026-12-09T01:01:53+00:00"
+   "date_checked": "2026-12-16T03:08:39+00:00"
   },
   {
    "shop": "JET Cards",
@@ -11237,7 +11219,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-01T23:29:54+00:00",
    "expected": "2027-01-29",
-   "date_checked": "2026-12-09T01:01:53+00:00"
+   "date_checked": "2026-12-16T03:08:39+00:00"
   },
   {
    "shop": "Dice Cup Cafe",
@@ -11248,7 +11230,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-01T23:29:54+00:00",
    "expected": null,
-   "date_checked": "2026-12-09T01:01:53+00:00"
+   "date_checked": "2026-12-16T03:08:39+00:00"
   },
   {
    "shop": "JET Cards",
@@ -11259,7 +11241,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-11-24T17:57:28+00:00",
    "expected": "2027-01-29",
-   "date_checked": "2026-12-09T01:01:53+00:00"
+   "date_checked": "2026-12-16T03:08:39+00:00"
   },
   {
    "shop": "Chaos Cards",
