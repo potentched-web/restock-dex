@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:51:25+00:00",
+ "updated": "2026-12-17T15:56:26+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.0149
+   "uptime": 0.0146
   },
   {
    "name": "Double Sleeved",
@@ -126,7 +126,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9969
+   "uptime": 0.997
   },
   {
    "name": "Magic Madhouse",
@@ -442,7 +442,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.9965
+   "uptime": 0.9966
   },
   {
    "name": "Firestorm Games",
@@ -1138,7 +1138,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9968
+   "uptime": 0.9969
   },
   {
    "name": "The Dice Dungeon",
@@ -1970,7 +1970,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.997
+   "uptime": 0.9971
   },
   {
    "name": "TCG Paradise",
@@ -3665,7 +3665,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9968
+   "uptime": 0.9969
   },
   {
    "name": "Poke Collect",
@@ -4158,7 +4158,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9964
+   "uptime": 0.9965
   },
   {
    "name": "The Card Vault",
@@ -4492,7 +4492,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.9973
+   "uptime": 0.9974
   },
   {
    "name": "Iconic TCG",
@@ -5618,7 +5618,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9971
+   "uptime": 0.9972
   },
   {
    "name": "Evolvault",
@@ -7141,7 +7141,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9965
+   "uptime": 0.9966
   },
   {
    "name": "Hoodlums UK",
@@ -7556,7 +7556,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9972
+   "uptime": 0.9973
   },
   {
    "name": "The TCG Shop",
@@ -7638,7 +7638,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/60224672661888:1"
     }
    ],
-   "uptime": 0.996
+   "uptime": 0.9961
   },
   {
    "name": "120HP",
@@ -8350,7 +8350,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9968
+   "uptime": 0.9969
   },
   {
    "name": "JET Cards",
@@ -8358,7 +8358,17 @@
    "skip": null,
    "error": null,
    "mode": "shopify",
-   "items": [],
+   "items": [
+    {
+     "title": "Gengar - Cosmos Holo (50) - Blister Exclusives - Rare (Holofoil / Near Mint)",
+     "price": 6.0,
+     "available": false,
+     "url": "https://jetcards.uk/products/pok-singles-be-gengar-50-cosmos-holo",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://jetcards.uk/cart/68350707794301:1"
+    }
+   ],
    "uptime": 0.9976
   },
   {
@@ -9711,7 +9721,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9971
+   "uptime": 0.9972
   },
   {
    "name": "Mystic Games",
@@ -9755,7 +9765,7 @@
      "url": "https://carddeckr.com/"
     }
    ],
-   "uptime": 0.9804
+   "uptime": 0.9808
   },
   {
    "name": "Japan2UK",
