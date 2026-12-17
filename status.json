@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:59:00+00:00",
+ "updated": "2026-12-17T20:04:00+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -129,7 +129,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.0719
+   "uptime": 0.0905
   },
   {
    "name": "Double Sleeved",
@@ -138,7 +138,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9975
+   "uptime": 0.9976
   },
   {
    "name": "Magic Madhouse",
@@ -454,7 +454,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.9971
+   "uptime": 0.9972
   },
   {
    "name": "Firestorm Games",
@@ -1150,7 +1150,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9974
+   "uptime": 0.9975
   },
   {
    "name": "The Dice Dungeon",
@@ -3677,7 +3677,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9974
+   "uptime": 0.9975
   },
   {
    "name": "Poke Collect",
@@ -4174,7 +4174,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.997
+   "uptime": 0.9971
   },
   {
    "name": "The Card Vault",
@@ -7157,7 +7157,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9971
+   "uptime": 0.9972
   },
   {
    "name": "Hoodlums UK",
@@ -7654,7 +7654,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/60224672661888:1"
     }
    ],
-   "uptime": 0.9966
+   "uptime": 0.9967
   },
   {
    "name": "120HP",
@@ -8366,7 +8366,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9974
+   "uptime": 0.9975
   },
   {
    "name": "JET Cards",
@@ -9781,7 +9781,7 @@
      "url": "https://carddeckr.com/"
     }
    ],
-   "uptime": 0.9828
+   "uptime": 0.9831
   },
   {
    "name": "Japan2UK",
@@ -11393,72 +11393,6 @@
    "found": "2026-11-19T17:13:46+00:00",
    "expected": null,
    "date_checked": "2026-12-11T09:28:33+00:00"
-  },
-  {
-   "shop": "Total Cards",
-   "name": "Pokemon - Wonderful Waters Mini Tin - Dragonair (Pre-Order)",
-   "url": "https://www.totalcards.net/products/pokemon-wonderful-waters-mini-tin-dragonair",
-   "closes": null,
-   "type": "pre-order",
-   "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
-   "found": "2026-11-17T20:03:12+00:00",
-   "expected": "2027-01-29",
-   "date_checked": "2026-12-17T08:38:31+00:00"
-  },
-  {
-   "shop": "Total Cards",
-   "name": "Pokemon - Wonderful Waters Mini Tin - Slowbro (Pre-Order)",
-   "url": "https://www.totalcards.net/products/pokemon-wonderful-waters-mini-tin-slowbro",
-   "closes": null,
-   "type": "pre-order",
-   "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
-   "found": "2026-11-17T20:03:12+00:00",
-   "expected": "2027-01-29",
-   "date_checked": "2026-12-17T08:38:31+00:00"
-  },
-  {
-   "shop": "Total Cards",
-   "name": "Pokemon - Wonderful Waters Mini Tin - Amaura (Pre-Order)",
-   "url": "https://www.totalcards.net/products/pokemon-wonderful-waters-mini-tin-amaura",
-   "closes": null,
-   "type": "pre-order",
-   "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
-   "found": "2026-11-17T20:03:12+00:00",
-   "expected": "2027-01-29",
-   "date_checked": "2026-12-17T08:38:31+00:00"
-  },
-  {
-   "shop": "Total Cards",
-   "name": "Pokemon - Wonderful Waters Mini Tin - Froakie (Pre-Order)",
-   "url": "https://www.totalcards.net/products/pokemon-wonderful-waters-mini-tin-froakie",
-   "closes": null,
-   "type": "pre-order",
-   "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
-   "found": "2026-11-17T20:03:12+00:00",
-   "expected": "2027-01-29",
-   "date_checked": "2026-12-17T08:38:31+00:00"
-  },
-  {
-   "shop": "Total Cards",
-   "name": "Pokemon - Wonderful Waters Mini Tin - Staryu (Pre-Order)",
-   "url": "https://www.totalcards.net/products/pokemon-wonderful-waters-mini-tin-staryu",
-   "closes": null,
-   "type": "pre-order",
-   "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
-   "found": "2026-11-17T20:03:12+00:00",
-   "expected": "2027-01-29",
-   "date_checked": "2026-12-17T08:38:31+00:00"
-  },
-  {
-   "shop": "Total Cards",
-   "name": "Pokemon - Pokemon Day 2027 Collection (Pre-Order)",
-   "url": "https://www.totalcards.net/products/pokemon-pokemon-day-2027-collection",
-   "closes": null,
-   "type": "pre-order",
-   "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
-   "found": "2026-11-17T20:03:12+00:00",
-   "expected": "2027-01-29",
-   "date_checked": "2026-12-17T08:38:31+00:00"
   }
  ],
  "amazon_auto": []
