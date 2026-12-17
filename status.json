@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:13:42+00:00",
+ "updated": "2026-12-17T23:18:43+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -129,7 +129,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.1866
+   "uptime": 0.1829
   },
   {
    "name": "Double Sleeved",
@@ -7659,7 +7659,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/60224672661888:1"
     }
    ],
-   "uptime": 0.9975
+   "uptime": 0.9976
   },
   {
    "name": "120HP",
@@ -9786,7 +9786,7 @@
      "url": "https://carddeckr.com/"
     }
    ],
-   "uptime": 0.9855
+   "uptime": 0.9858
   },
   {
    "name": "Japan2UK",
