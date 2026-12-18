@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:37:47+00:00",
+ "updated": "2026-12-18T02:42:47+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -129,7 +129,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.2548
+   "uptime": 0.2697
   },
   {
    "name": "Double Sleeved",
@@ -138,7 +138,7 @@
    "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9216
+   "uptime": 0.9032
   },
   {
    "name": "Magic Madhouse",
@@ -454,7 +454,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.8836
+   "uptime": 0.8659
   },
   {
    "name": "Firestorm Games",
@@ -833,7 +833,7 @@
      "cart": "https://zatu.com/cart/56945083056506:1"
     }
    ],
-   "uptime": 0.8836
+   "uptime": 0.8659
   },
   {
    "name": "Hokey Poke Games",
@@ -1150,7 +1150,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.8836
+   "uptime": 0.8659
   },
   {
    "name": "The Dice Dungeon",
@@ -1982,7 +1982,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.8836
+   "uptime": 0.8659
   },
   {
    "name": "TCG Paradise",
@@ -3677,7 +3677,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9024
+   "uptime": 0.8844
   },
   {
    "name": "Poke Collect",
@@ -4174,7 +4174,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.8836
+   "uptime": 0.8659
   },
   {
    "name": "The Card Vault",
@@ -4508,7 +4508,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.8836
+   "uptime": 0.8659
   },
   {
    "name": "Iconic TCG",
@@ -5634,7 +5634,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.8836
+   "uptime": 0.8659
   },
   {
    "name": "Evolvault",
@@ -5965,7 +5965,7 @@
    "name": "Hobby Addicts",
    "url": "https://www.hobby-addicts.com/collections/pokemon-tcg",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 429: Too Many Requests",
    "mode": "shopify",
    "items": [
     {
@@ -6825,21 +6825,21 @@
     },
     {
      "title": "Pokemon: Scarlet & Violet Build & Battle Box",
-     "price": 26.99,
-     "available": false,
-     "url": "https://www.hobby-addicts.com/products/pokemon-scarlet-violet-build-battle-box",
-     "over_rrp": true,
-     "rrp": 19.99,
-     "cart": "https://www.hobby-addicts.com/cart/51666068275507:1"
-    },
-    {
-     "title": "Pokemon: Scarlet & Violet Build & Battle Box",
      "price": 24.99,
      "available": false,
      "url": "https://www.hobby-addicts.com/products/pokemon-scarlet-violet-build-battle-box-1",
      "over_rrp": true,
      "rrp": 19.99,
      "cart": "https://www.hobby-addicts.com/cart/44835975561523:1"
+    },
+    {
+     "title": "Pokemon: Scarlet & Violet Build & Battle Box",
+     "price": 26.99,
+     "available": false,
+     "url": "https://www.hobby-addicts.com/products/pokemon-scarlet-violet-build-battle-box",
+     "over_rrp": true,
+     "rrp": 19.99,
+     "cart": "https://www.hobby-addicts.com/cart/51666068275507:1"
     },
     {
      "title": "Pokemon: Scarlet & Violet Build & Battle Stadium",
@@ -7157,7 +7157,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9604
+   "uptime": 0.9412
   },
   {
    "name": "Hoodlums UK",
@@ -7572,7 +7572,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.8836
+   "uptime": 0.8659
   },
   {
    "name": "The TCG Shop",
@@ -7654,7 +7654,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/60224672661888:1"
     }
    ],
-   "uptime": 0.8836
+   "uptime": 0.8659
   },
   {
    "name": "120HP",
@@ -8366,7 +8366,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.902
+   "uptime": 0.884
   },
   {
    "name": "JET Cards",
@@ -9737,7 +9737,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.8836
+   "uptime": 0.8659
   },
   {
    "name": "Mystic Games",
@@ -9781,7 +9781,7 @@
      "url": "https://carddeckr.com/"
     }
    ],
-   "uptime": 0.989
+   "uptime": 0.9892
   },
   {
    "name": "Japan2UK",
