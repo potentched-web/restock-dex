@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:13:53+00:00",
+ "updated": "2026-12-18T08:18:51+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -129,7 +129,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.3263
+   "uptime": 0.3398
   },
   {
    "name": "Double Sleeved",
@@ -138,7 +138,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.8911
+   "uptime": 0.8933
   },
   {
    "name": "Magic Madhouse",
@@ -454,7 +454,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.8375
+   "uptime": 0.8407
   },
   {
    "name": "Firestorm Games",
@@ -833,7 +833,7 @@
      "cart": "https://zatu.com/cart/56945083056506:1"
     }
    ],
-   "uptime": 0.8187
+   "uptime": 0.8223
   },
   {
    "name": "Hokey Poke Games",
@@ -1141,7 +1141,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.8187
+   "uptime": 0.8223
   },
   {
    "name": "The Dice Dungeon",
@@ -1973,7 +1973,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.8187
+   "uptime": 0.8223
   },
   {
    "name": "TCG Paradise",
@@ -3668,7 +3668,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.8358
+   "uptime": 0.8391
   },
   {
    "name": "Poke Collect",
@@ -4165,7 +4165,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.8187
+   "uptime": 0.8223
   },
   {
    "name": "The Card Vault",
@@ -4499,7 +4499,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.8187
+   "uptime": 0.8223
   },
   {
    "name": "Iconic TCG",
@@ -5625,7 +5625,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.8187
+   "uptime": 0.8223
   },
   {
    "name": "Evolvault",
@@ -7148,7 +7148,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.8882
+   "uptime": 0.8904
   },
   {
    "name": "Hoodlums UK",
@@ -7563,7 +7563,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.8187
+   "uptime": 0.8223
   },
   {
    "name": "The TCG Shop",
@@ -7645,7 +7645,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/60224672661888:1"
     }
    ],
-   "uptime": 0.8187
+   "uptime": 0.8223
   },
   {
    "name": "120HP",
@@ -8357,7 +8357,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.8354
+   "uptime": 0.8387
   },
   {
    "name": "JET Cards",
@@ -9728,7 +9728,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.8187
+   "uptime": 0.8223
   },
   {
    "name": "Mystic Games",
@@ -9772,7 +9772,7 @@
      "url": "https://carddeckr.com/"
     }
    ],
-   "uptime": 0.99
+   "uptime": 0.9902
   },
   {
    "name": "Japan2UK",
