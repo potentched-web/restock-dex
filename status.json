@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:38:50+00:00",
+ "updated": "2026-12-19T02:43:49+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -129,7 +129,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.3333
+   "uptime": 0.3266
   },
   {
    "name": "Double Sleeved",
@@ -138,7 +138,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9543
+   "uptime": 0.9552
   },
   {
    "name": "Magic Madhouse",
@@ -508,7 +508,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.9318
+   "uptime": 0.9332
   },
   {
    "name": "Firestorm Games",
@@ -526,7 +526,7 @@
      "url": "https://www.firestormgames.co.uk/card-games/pokemon-tcg-cards"
     }
    ],
-   "uptime": 0.9861
+   "uptime": 0.9864
   },
   {
    "name": "Zatu Games",
@@ -914,7 +914,7 @@
      "cart": "https://zatu.com/cart/56945083056506:1"
     }
    ],
-   "uptime": 0.924
+   "uptime": 0.9255
   },
   {
    "name": "Hokey Poke Games",
@@ -1240,7 +1240,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.924
+   "uptime": 0.9255
   },
   {
    "name": "The Dice Dungeon",
@@ -2072,7 +2072,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.924
+   "uptime": 0.9255
   },
   {
    "name": "TCG Paradise",
@@ -3740,7 +3740,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9312
+   "uptime": 0.9326
   },
   {
    "name": "Poke Collect",
@@ -4251,7 +4251,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.924
+   "uptime": 0.9255
   },
   {
    "name": "The Card Vault",
@@ -4576,7 +4576,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.924
+   "uptime": 0.9255
   },
   {
    "name": "Iconic TCG",
@@ -5702,7 +5702,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.924
+   "uptime": 0.9255
   },
   {
    "name": "Evolvault",
@@ -7225,7 +7225,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9531
+   "uptime": 0.954
   },
   {
    "name": "Hoodlums UK",
@@ -7640,7 +7640,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.924
+   "uptime": 0.9255
   },
   {
    "name": "The TCG Shop",
@@ -7722,7 +7722,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/60224672661888:1"
     }
    ],
-   "uptime": 0.924
+   "uptime": 0.9255
   },
   {
    "name": "120HP",
@@ -8434,7 +8434,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9309
+   "uptime": 0.9323
   },
   {
    "name": "JET Cards",
@@ -9805,7 +9805,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.924
+   "uptime": 0.9255
   },
   {
    "name": "Mystic Games",
@@ -9849,7 +9849,7 @@
      "url": "https://carddeckr.com/"
     }
    ],
-   "uptime": 0.9956
+   "uptime": 0.9957
   },
   {
    "name": "Japan2UK",
@@ -11372,7 +11372,7 @@
    "seeded": false,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-20T20:52:03+00:00",
-   "date_checked": "2026-12-12T02:43:04+00:00"
+   "date_checked": "2026-12-19T02:43:49+00:00"
   },
   {
    "shop": "Chaos Cards",
@@ -11383,7 +11383,7 @@
    "seeded": false,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-20T20:52:03+00:00",
-   "date_checked": "2026-12-12T02:43:04+00:00"
+   "date_checked": "2026-12-19T02:43:49+00:00"
   },
   {
    "shop": "Chaos Cards",
@@ -11394,7 +11394,7 @@
    "seeded": false,
    "note": "Spotted automatically. Open it to check if it's open and when it closes.",
    "found": "2026-11-20T20:52:03+00:00",
-   "date_checked": "2026-12-12T02:43:04+00:00"
+   "date_checked": "2026-12-19T02:43:49+00:00"
   },
   {
    "shop": "Poke Collect",
@@ -11405,7 +11405,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-11-20T20:52:03+00:00",
    "expected": "2027-12-02",
-   "date_checked": "2026-12-12T02:43:04+00:00"
+   "date_checked": "2026-12-19T02:43:49+00:00"
   },
   {
    "shop": "Poke Collect",
@@ -11416,7 +11416,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-11-20T20:52:03+00:00",
    "expected": null,
-   "date_checked": "2026-12-12T02:43:04+00:00"
+   "date_checked": "2026-12-19T02:43:49+00:00"
   },
   {
    "shop": "Total Cards",
