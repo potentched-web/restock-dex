@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:40:24+00:00",
+ "updated": "2026-12-19T13:45:24+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -125,7 +125,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.3101
+   "uptime": 0.3239
   },
   {
    "name": "Double Sleeved",
@@ -134,7 +134,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9655
+   "uptime": 0.9662
   },
   {
    "name": "Magic Madhouse",
@@ -567,7 +567,7 @@
      "cart": "https://www.totalcards.net/cart/68366738391421:1"
     }
    ],
-   "uptime": 0.9486
+   "uptime": 0.9496
   },
   {
    "name": "Firestorm Games",
@@ -585,7 +585,7 @@
      "url": "https://www.firestormgames.co.uk/card-games/pokemon-tcg-cards"
     }
    ],
-   "uptime": 0.9894
+   "uptime": 0.9896
   },
   {
    "name": "Zatu Games",
@@ -964,7 +964,7 @@
      "cart": "https://zatu.com/cart/56945083056506:1"
     }
    ],
-   "uptime": 0.9427
+   "uptime": 0.9438
   },
   {
    "name": "Hokey Poke Games",
@@ -1290,7 +1290,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9427
+   "uptime": 0.9438
   },
   {
    "name": "The Dice Dungeon",
@@ -2122,7 +2122,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9427
+   "uptime": 0.9438
   },
   {
    "name": "TCG Paradise",
@@ -3790,7 +3790,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9481
+   "uptime": 0.9491
   },
   {
    "name": "Poke Collect",
@@ -4296,7 +4296,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9427
+   "uptime": 0.9438
   },
   {
    "name": "The Card Vault",
@@ -4430,15 +4430,6 @@
      "over_rrp": false,
      "rrp": null,
      "cart": "https://thecardvault.co.uk/cart/47669466202350:1"
-    },
-    {
-     "title": "Pokemon TCG - Mega Evolution - Ascended Heroes - Premium Poster Collection - Mega Lucario",
-     "price": 109.95,
-     "available": true,
-     "url": "https://thecardvault.co.uk/products/pokemon-tcg-mega-evolution-ascended-heroes-premium-poster-collection-mega-lucario",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://thecardvault.co.uk/cart/50282301685998:1"
     },
     {
      "title": "Pokemon TCG - Mega Evolution - Chaos Rising - Booster Bundle",
@@ -4621,7 +4612,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.9427
+   "uptime": 0.9438
   },
   {
    "name": "Iconic TCG",
@@ -5747,7 +5738,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9427
+   "uptime": 0.9438
   },
   {
    "name": "Evolvault",
@@ -7270,7 +7261,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9646
+   "uptime": 0.9653
   },
   {
    "name": "Hoodlums UK",
@@ -7685,7 +7676,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9427
+   "uptime": 0.9438
   },
   {
    "name": "The TCG Shop",
@@ -7767,7 +7758,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/60224672661888:1"
     }
    ],
-   "uptime": 0.9427
+   "uptime": 0.9438
   },
   {
    "name": "120HP",
@@ -8479,7 +8470,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.948
+   "uptime": 0.949
   },
   {
    "name": "JET Cards",
@@ -9850,7 +9841,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9427
+   "uptime": 0.9438
   },
   {
    "name": "Mystic Games",
@@ -9894,7 +9885,7 @@
      "url": "https://carddeckr.com/"
     }
    ],
-   "uptime": 0.997
+   "uptime": 0.9971
   },
   {
    "name": "Japan2UK",
