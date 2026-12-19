@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:43:49+00:00",
+ "updated": "2026-12-19T07:31:42+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -129,7 +129,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.3266
+   "uptime": 0.3201
   },
   {
    "name": "Double Sleeved",
@@ -138,7 +138,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9552
+   "uptime": 0.9561
   },
   {
    "name": "Magic Madhouse",
@@ -508,7 +508,7 @@
      "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.9332
+   "uptime": 0.9345
   },
   {
    "name": "Firestorm Games",
@@ -526,7 +526,7 @@
      "url": "https://www.firestormgames.co.uk/card-games/pokemon-tcg-cards"
     }
    ],
-   "uptime": 0.9864
+   "uptime": 0.9867
   },
   {
    "name": "Zatu Games",
@@ -914,7 +914,7 @@
      "cart": "https://zatu.com/cart/56945083056506:1"
     }
    ],
-   "uptime": 0.9255
+   "uptime": 0.927
   },
   {
    "name": "Hokey Poke Games",
@@ -1240,7 +1240,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9255
+   "uptime": 0.927
   },
   {
    "name": "The Dice Dungeon",
@@ -2072,7 +2072,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9255
+   "uptime": 0.927
   },
   {
    "name": "TCG Paradise",
@@ -3740,7 +3740,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9326
+   "uptime": 0.9339
   },
   {
    "name": "Poke Collect",
@@ -3751,7 +3751,7 @@
    "items": [
     {
      "title": "Celebrations Elite Trainer Box",
-     "price": 303.95,
+     "price": 307.95,
      "available": true,
      "url": "https://poke-collect.com/products/celebrations-elite-trainer-box",
      "over_rrp": true,
@@ -3787,7 +3787,7 @@
     },
     {
      "title": "Mega Evolution: Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 309.95,
+     "price": 324.95,
      "available": false,
      "url": "https://poke-collect.com/products/mega-evolution-ascended-heroes-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -3805,7 +3805,7 @@
     },
     {
      "title": "Mega Evolution: Delta Reign Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 148.95,
+     "price": 150.95,
      "available": false,
      "url": "https://poke-collect.com/products/mega-evolution-delta-reign-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -3922,7 +3922,7 @@
     },
     {
      "title": "Scarlet & Violet: Black Bolt Elite Trainer Box",
-     "price": 169.95,
+     "price": 170.95,
      "available": true,
      "url": "https://poke-collect.com/products/scarlet-violet-black-bolt-elite-trainer-box",
      "over_rrp": true,
@@ -3940,7 +3940,7 @@
     },
     {
      "title": "Scarlet & Violet: Destined Rivals Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 377.95,
+     "price": 373.95,
      "available": false,
      "url": "https://poke-collect.com/products/scarlet-violet-destined-rivals-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -3958,7 +3958,7 @@
     },
     {
      "title": "Scarlet & Violet: Paldean Fates Elite Trainer Box",
-     "price": 439.95,
+     "price": 436.95,
      "available": true,
      "url": "https://poke-collect.com/products/scarlet-violet-paldean-fates-elite-trainer-box",
      "over_rrp": true,
@@ -3985,7 +3985,7 @@
     },
     {
      "title": "Scarlet & Violet: Stellar Crown Elite Trainer Box",
-     "price": 147.95,
+     "price": 148.95,
      "available": true,
      "url": "https://poke-collect.com/products/scarlet-violet-stellar-crown-elite-trainer-box",
      "over_rrp": true,
@@ -4012,7 +4012,7 @@
     },
     {
      "title": "Scarlet & Violet: Twilight Masquerade Elite Trainer Box",
-     "price": 113.95,
+     "price": 112.95,
      "available": true,
      "url": "https://poke-collect.com/products/scarlet-violet-twilight-masquerade-elite-trainer-box",
      "over_rrp": true,
@@ -4030,7 +4030,7 @@
     },
     {
      "title": "Scarlet & Violet: White Flare Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 248.95,
+     "price": 262.95,
      "available": false,
      "url": "https://poke-collect.com/products/scarlet-violet-white-flare-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -4039,7 +4039,7 @@
     },
     {
      "title": "Sword & Shield: Astral Radiance Elite Trainer Box",
-     "price": 137.95,
+     "price": 138.95,
      "available": false,
      "url": "https://poke-collect.com/products/sword-shield-astral-radiance-elite-trainer-box",
      "over_rrp": true,
@@ -4251,7 +4251,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9255
+   "uptime": 0.927
   },
   {
    "name": "The Card Vault",
@@ -4576,7 +4576,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.9255
+   "uptime": 0.927
   },
   {
    "name": "Iconic TCG",
@@ -5702,7 +5702,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9255
+   "uptime": 0.927
   },
   {
    "name": "Evolvault",
@@ -7225,7 +7225,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.954
+   "uptime": 0.9549
   },
   {
    "name": "Hoodlums UK",
@@ -7640,7 +7640,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9255
+   "uptime": 0.927
   },
   {
    "name": "The TCG Shop",
@@ -7722,7 +7722,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/60224672661888:1"
     }
    ],
-   "uptime": 0.9255
+   "uptime": 0.927
   },
   {
    "name": "120HP",
@@ -8434,7 +8434,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9323
+   "uptime": 0.9337
   },
   {
    "name": "JET Cards",
@@ -9805,7 +9805,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9255
+   "uptime": 0.927
   },
   {
    "name": "Mystic Games",
@@ -9849,7 +9849,7 @@
      "url": "https://carddeckr.com/"
     }
    ],
-   "uptime": 0.9957
+   "uptime": 0.9958
   },
   {
    "name": "Japan2UK",
