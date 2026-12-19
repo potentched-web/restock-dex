@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T08:16:40+00:00",
+ "updated": "2026-12-19T13:30:26+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
    "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon",
    "skip": null,
-   "error": "HTTP Error 403: Forbidden",
+   "error": null,
    "mode": "page",
    "items": [
     {
@@ -49,6 +49,10 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     },
     {
+     "title": "Pokemon Mega Evolution Ascended Heroes - Mini Tin Riolu",
+     "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
+    },
+    {
      "title": "Pokemon Mega Evolution Ascended Heroes - Mini Tin Togepi",
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     },
@@ -58,10 +62,6 @@
     },
     {
      "title": "Pokemon Mega Evolution Chaos Rising Premium Checklane Blister Set of Two",
-     "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
-    },
-    {
-     "title": "Pokemon Mega Evolution Delta Reign Booster Box (36 Packs)",
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     },
     {
@@ -101,7 +101,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     },
     {
-     "title": "Pokemon Mega Evolution Pitch Black Premium Checklane Blister Luxray",
+     "title": "Pokemon Mega Forces Random Tin",
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     },
     {
@@ -129,7 +129,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.2669
+   "uptime": 0.2816
   },
   {
    "name": "Double Sleeved",
@@ -138,7 +138,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9634
+   "uptime": 0.9641
   },
   {
    "name": "Magic Madhouse",
@@ -166,6 +166,51 @@
    "mode": "shopify",
    "items": [
     {
+     "title": "Pokemon - 30th Anniversary Celebration: First Partner Illustration Collection - Fennekin - 017/30th-P",
+     "price": 7.46,
+     "available": true,
+     "url": "https://www.totalcards.net/products/pokemon-30th-anniversary-celebration-first-partner-illustration-collection-fennekin-017-30th-p",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68375848714621:1"
+    },
+    {
+     "title": "Pokemon - 30th Anniversary Celebration: First Partner Illustration Collection - Oshawott - 015/30th-P",
+     "price": 3.29,
+     "available": true,
+     "url": "https://www.totalcards.net/products/pokemon-30th-anniversary-celebration-first-partner-illustration-collection-oshawott-015-30th-p",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68375841374589:1"
+    },
+    {
+     "title": "Pokemon - 30th Anniversary Celebration: First Partner Illustration Collection - Sobble - 024/30th-P",
+     "price": 4.13,
+     "available": false,
+     "url": "https://www.totalcards.net/products/pokemon-30th-anniversary-celebration-first-partner-illustration-collection-sobble-024-30th-p",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68375842455933:1"
+    },
+    {
+     "title": "Pokemon - 30th Anniversary Celebration: First Partner Illustration Collection - Sprigatito - 025/30th-P",
+     "price": 7.46,
+     "available": true,
+     "url": "https://www.totalcards.net/products/pokemon-30th-anniversary-celebration-first-partner-illustration-collection-sprigatito-025-30th-p",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68375848190333:1"
+    },
+    {
+     "title": "Pokemon - 30th Anniversary Celebration: First Partner Illustration Collection - Tepig - 014/30th-P",
+     "price": 3.71,
+     "available": true,
+     "url": "https://www.totalcards.net/products/pokemon-30th-anniversary-celebration-first-partner-illustration-collection-tepig-014-30th-p",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68375847829885:1"
+    },
+    {
      "title": "Pokemon - 30th Celebration - Ditto Premium Collection - Acrylic Display Card Frame",
      "price": 4.13,
      "available": true,
@@ -191,6 +236,33 @@
      "over_rrp": false,
      "rrp": 19.99,
      "cart": "https://www.totalcards.net/cart/59183211970941:1"
+    },
+    {
+     "title": "Pokemon - Collection Sun - Gumshoos GX - 050/060",
+     "price": 2.46,
+     "available": true,
+     "url": "https://www.totalcards.net/products/pokemon-collection-sun-gumshoos-gx-050-060",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68376422678909:1"
+    },
+    {
+     "title": "Pokemon - Collection Sun - Lapras GX - 016/060",
+     "price": 3.71,
+     "available": true,
+     "url": "https://www.totalcards.net/products/pokemon-collection-sun-lapras-gx-016-060",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68375965827453:1"
+    },
+    {
+     "title": "Pokemon - Collection Sun - Solgaleo GX - 040/060",
+     "price": 3.29,
+     "available": true,
+     "url": "https://www.totalcards.net/products/pokemon-collection-sun-solgaleo-gx-040-060",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68375965401469:1"
     },
     {
      "title": "Pokemon - Heroic Charge Tin - Eevee ex (Pre-Order)",
@@ -220,6 +292,24 @@
      "cart": "https://www.totalcards.net/cart/59224301404541:1"
     },
     {
+     "title": "Pokemon - MEGA Start Deck 100 Battle Collection - Iron Boulder ex - 429/742",
+     "price": 0.79,
+     "available": true,
+     "url": "https://www.totalcards.net/products/pokemon-mega-start-deck-100-battle-collection-iron-boulder-ex-429-742",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68375861264765:1"
+    },
+    {
+     "title": "Pokemon - MEGA Start Deck 100 Battle Collection - Iron Leaves ex - 077/742",
+     "price": 1.21,
+     "available": true,
+     "url": "https://www.totalcards.net/products/pokemon-mega-start-deck-100-battle-collection-iron-leaves-ex-077-742",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68375960748413:1"
+    },
+    {
      "title": "Pokemon - Mega Evolution - Aura Seeker - Ting-Lu - 055/078",
      "price": 0.79,
      "available": true,
@@ -236,78 +326,6 @@
      "over_rrp": false,
      "rrp": 49.99,
      "cart": "https://www.totalcards.net/cart/59145890922877:1"
-    },
-    {
-     "title": "Pokemon - Mega Evolution - Flowing Fists - 3-Pack Blister - Wimpod (Pre-Order)",
-     "price": 0.0,
-     "available": false,
-     "url": "https://www.totalcards.net/products/pokemon-mega-evolution-flowing-fists-3-pack-blister-wimpod",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://www.totalcards.net/cart/59141123768701:1"
-    },
-    {
-     "title": "Pokemon - Mega Evolution - Flowing Fists - Booster Box (36 Packs) (Pre-Order)",
-     "price": 0.0,
-     "available": false,
-     "url": "https://www.totalcards.net/products/pokemon-mega-evolution-flowing-fists-booster-box-36-boosters",
-     "over_rrp": false,
-     "rrp": 155.0,
-     "cart": "https://www.totalcards.net/cart/59140763058557:1"
-    },
-    {
-     "title": "Pokemon - Mega Evolution - Flowing Fists - Booster Bundle (Pre-Order)",
-     "price": 0.0,
-     "available": false,
-     "url": "https://www.totalcards.net/products/pokemon-mega-evolution-flowing-fists-booster-bundle",
-     "over_rrp": false,
-     "rrp": 24.99,
-     "cart": "https://www.totalcards.net/cart/59141568627069:1"
-    },
-    {
-     "title": "Pokemon - Mega Evolution - Flowing Fists - Checklane Blister - Tynamo (Pre-Order)",
-     "price": 0.0,
-     "available": false,
-     "url": "https://www.totalcards.net/products/pokemon-mega-evolution-flowing-fists-checklane-blister-tynamo",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://www.totalcards.net/cart/59141431656829:1"
-    },
-    {
-     "title": "Pokemon - Mega Evolution - Flowing Fists - Elite Trainer Box (Pre-Order)",
-     "price": 0.0,
-     "available": false,
-     "url": "https://www.totalcards.net/products/pokemon-mega-evolution-flowing-fists-elite-trainer-box",
-     "over_rrp": false,
-     "rrp": 49.99,
-     "cart": "https://www.totalcards.net/cart/59140951638397:1"
-    },
-    {
-     "title": "Pokemon - Mega Evolution - Flowing Fists - Half Booster Box (18 Packs) (Pre-Order)",
-     "price": 0.0,
-     "available": false,
-     "url": "https://www.totalcards.net/products/pokemon-mega-evolution-flowing-fists-half-booster-box-18-packs",
-     "over_rrp": false,
-     "rrp": 155.0,
-     "cart": "https://www.totalcards.net/cart/59141539660157:1"
-    },
-    {
-     "title": "Pokemon - Mega Evolution - Flowing Fists - Premium Checklane Blister - Bastiodon (Pre-Order)",
-     "price": 0.0,
-     "available": false,
-     "url": "https://www.totalcards.net/products/pokemon-mega-evolution-flowing-fists-premium-checklane-blister-bastiodon",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://www.totalcards.net/cart/59141223448957:1"
-    },
-    {
-     "title": "Pokemon - Mega Evolution - Flowing Fists - Premium Checklane Blister - Primarina (Pre-Order)",
-     "price": 0.0,
-     "available": false,
-     "url": "https://www.totalcards.net/products/pokemon-mega-evolution-flowing-fists-premium-checklane-blister-primarina",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://www.totalcards.net/cart/59141281907069:1"
     },
     {
      "title": "Pokemon - Mega Evolution - Stacking Tin - Mega Diancie (Pre-Order)",
@@ -346,22 +364,112 @@
      "cart": "https://www.totalcards.net/cart/68365932527997:1"
     },
     {
-     "title": "Pokemon - Mega Rayquaza ex - Premium Tournament Collection (Pre-Order)",
-     "price": 0.0,
-     "available": false,
-     "url": "https://www.totalcards.net/products/pokemon-mega-rayquaza-ex-premium-tournament-collection",
+     "title": "Pokemon - Mythical & Legendary Dream Shine Collection - Keldeo - 013 (First Edition)",
+     "price": 4.13,
+     "available": true,
+     "url": "https://www.totalcards.net/products/pokemon-mythical-legendary-dream-shine-collection-keldeo-013",
      "over_rrp": false,
      "rrp": null,
-     "cart": "https://www.totalcards.net/cart/59065346785661:1"
+     "cart": "https://www.totalcards.net/cart/68375962943869:1"
     },
     {
-     "title": "Pokemon - Pokemon Day 2027 Collection (Pre-Order)",
-     "price": 0.0,
+     "title": "Pokemon - Mythical & Legendary Dream Shine Collection - Keldeo - 013 (Unlimited)",
+     "price": 4.13,
      "available": false,
-     "url": "https://www.totalcards.net/products/pokemon-pokemon-day-2027-collection",
+     "url": "https://www.totalcards.net/products/pokemon-mythical-legendary-dream-shine-collection-keldeo-013",
      "over_rrp": false,
      "rrp": null,
-     "cart": "https://www.totalcards.net/cart/59125327954301:1"
+     "cart": "https://www.totalcards.net/cart/68375962976637:1"
+    },
+    {
+     "title": "Pokemon - Pok\u00e9Kyun Collection - Altaria - 029/032 (First Edition)",
+     "price": 29.13,
+     "available": true,
+     "url": "https://www.totalcards.net/products/pokemon-pokekyun-collection-altaria-029-032",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68376653529469:1"
+    },
+    {
+     "title": "Pokemon - Pok\u00e9Kyun Collection - Altaria - 029/032 (Unlimited)",
+     "price": 29.13,
+     "available": false,
+     "url": "https://www.totalcards.net/products/pokemon-pokekyun-collection-altaria-029-032",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68376653562237:1"
+    },
+    {
+     "title": "Pokemon - Pok\u00e9Kyun Collection - Flab\u00e9b\u00e9 - 021/032 (First Edition)",
+     "price": 5.79,
+     "available": true,
+     "url": "https://www.totalcards.net/products/pokemon-pokekyun-collection-flabebe-021-032",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68376653136253:1"
+    },
+    {
+     "title": "Pokemon - Pok\u00e9Kyun Collection - Flab\u00e9b\u00e9 - 021/032 (Unlimited)",
+     "price": 5.79,
+     "available": false,
+     "url": "https://www.totalcards.net/products/pokemon-pokekyun-collection-flabebe-021-032",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68376653169021:1"
+    },
+    {
+     "title": "Pokemon - Pok\u00e9Kyun Collection - Floette - 022/032 (First Edition)",
+     "price": 16.63,
+     "available": true,
+     "url": "https://www.totalcards.net/products/pokemon-pokekyun-collection-floette-022-032",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68376657559933:1"
+    },
+    {
+     "title": "Pokemon - Pok\u00e9Kyun Collection - Floette - 022/032 (Unlimited)",
+     "price": 16.63,
+     "available": false,
+     "url": "https://www.totalcards.net/products/pokemon-pokekyun-collection-floette-022-032",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68376657592701:1"
+    },
+    {
+     "title": "Pokemon - Pok\u00e9Kyun Collection - Pikachu - 010/032 (First Edition)",
+     "price": 1249.96,
+     "available": true,
+     "url": "https://www.totalcards.net/products/pokemon-pokekyun-collection-pikachu-010-032",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68376614470013:1"
+    },
+    {
+     "title": "Pokemon - Pok\u00e9Kyun Collection - Pikachu - 010/032 (Unlimited)",
+     "price": 1249.96,
+     "available": false,
+     "url": "https://www.totalcards.net/products/pokemon-pokekyun-collection-pikachu-010-032",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68376614502781:1"
+    },
+    {
+     "title": "Pokemon - Pok\u00e9Kyun Collection - Swablu - 028/032 (First Edition)",
+     "price": 12.46,
+     "available": true,
+     "url": "https://www.totalcards.net/products/pokemon-pokekyun-collection-swablu-028-032",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68376654086525:1"
+    },
+    {
+     "title": "Pokemon - Pok\u00e9Kyun Collection - Swablu - 028/032 (Unlimited)",
+     "price": 12.46,
+     "available": false,
+     "url": "https://www.totalcards.net/products/pokemon-pokekyun-collection-swablu-028-032",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://www.totalcards.net/cart/68376654119293:1"
     },
     {
      "title": "Pokemon - Scarlet & Violet - Temporal Forces - Elite Trainer Box - Walking Wake - (EMPTY)",
@@ -461,54 +569,9 @@
      "over_rrp": false,
      "rrp": null,
      "cart": "https://www.totalcards.net/cart/68366738391421:1"
-    },
-    {
-     "title": "Pokemon - Wonderful Waters Mini Tin - Amaura (Pre-Order)",
-     "price": 0.0,
-     "available": false,
-     "url": "https://www.totalcards.net/products/pokemon-wonderful-waters-mini-tin-amaura",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://www.totalcards.net/cart/59125327823229:1"
-    },
-    {
-     "title": "Pokemon - Wonderful Waters Mini Tin - Dragonair (Pre-Order)",
-     "price": 0.0,
-     "available": false,
-     "url": "https://www.totalcards.net/products/pokemon-wonderful-waters-mini-tin-dragonair",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://www.totalcards.net/cart/59125327266173:1"
-    },
-    {
-     "title": "Pokemon - Wonderful Waters Mini Tin - Froakie (Pre-Order)",
-     "price": 0.0,
-     "available": false,
-     "url": "https://www.totalcards.net/products/pokemon-wonderful-waters-mini-tin-froakie",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://www.totalcards.net/cart/59125327855997:1"
-    },
-    {
-     "title": "Pokemon - Wonderful Waters Mini Tin - Slowbro (Pre-Order)",
-     "price": 0.0,
-     "available": false,
-     "url": "https://www.totalcards.net/products/pokemon-wonderful-waters-mini-tin-slowbro",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://www.totalcards.net/cart/59125327298941:1"
-    },
-    {
-     "title": "Pokemon - Wonderful Waters Mini Tin - Staryu (Pre-Order)",
-     "price": 0.0,
-     "available": false,
-     "url": "https://www.totalcards.net/products/pokemon-wonderful-waters-mini-tin-staryu",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://www.totalcards.net/cart/59125327888765:1"
     }
    ],
-   "uptime": 0.9454
+   "uptime": 0.9465
   },
   {
    "name": "Firestorm Games",
@@ -526,7 +589,7 @@
      "url": "https://www.firestormgames.co.uk/card-games/pokemon-tcg-cards"
     }
    ],
-   "uptime": 0.9888
+   "uptime": 0.989
   },
   {
    "name": "Zatu Games",
@@ -716,15 +779,6 @@
      "cart": "https://zatu.com/cart/56495316205946:1"
     },
     {
-     "title": "Pokemon TCG: Mega Evolution Ascended Heroes - 2 Pack Blister - Larry",
-     "price": 24.99,
-     "available": true,
-     "url": "https://zatu.com/products/pokemon-tcg-mega-evolution-ascended-heroes-2-pack-blister-larry",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://zatu.com/cart/56361941729658:1"
-    },
-    {
      "title": "Pokemon TCG: Mega Evolution Ascended Heroes - First Partners Deluxe Pin Collection",
      "price": 59.99,
      "available": true,
@@ -786,6 +840,15 @@
      "over_rrp": true,
      "rrp": 49.99,
      "cart": "https://zatu.com/cart/56495319843194:1"
+    },
+    {
+     "title": "Pokemon TCG: Mega Forces Tin - Mega Darkrai",
+     "price": 39.99,
+     "available": true,
+     "url": "https://zatu.com/products/pokemon-tcg-mega-forces-tin-mega-darkrai",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://zatu.com/cart/57025920958842:1"
     },
     {
      "title": "Pokemon TCG: Mega Forces Tin - Mega Dragonite",
@@ -905,7 +968,7 @@
      "cart": "https://zatu.com/cart/56945083056506:1"
     }
    ],
-   "uptime": 0.9391
+   "uptime": 0.9403
   },
   {
    "name": "Hokey Poke Games",
@@ -1231,7 +1294,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9391
+   "uptime": 0.9403
   },
   {
    "name": "The Dice Dungeon",
@@ -2063,7 +2126,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9391
+   "uptime": 0.9403
   },
   {
    "name": "TCG Paradise",
@@ -3731,7 +3794,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9448
+   "uptime": 0.9459
   },
   {
    "name": "Poke Collect",
@@ -4082,12 +4145,7 @@
    "skip": null,
    "error": null,
    "mode": "page",
-   "items": [
-    {
-     "title": "Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
-     "url": "https://cardcavern.co.uk/"
-    }
-   ],
+   "items": [],
    "uptime": 0.9976
   },
   {
@@ -4242,7 +4300,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9391
+   "uptime": 0.9403
   },
   {
    "name": "The Card Vault",
@@ -4567,7 +4625,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.9391
+   "uptime": 0.9403
   },
   {
    "name": "Iconic TCG",
@@ -4813,7 +4871,7 @@
     {
      "title": "Pok\u00e9mon TCG: Deck Crafter's Collection",
      "price": 10.0,
-     "available": true,
+     "available": false,
      "url": "https://iconic-tcg.com/products/pokemon-tcg-deck-crafters-collection",
      "over_rrp": false,
      "rrp": null,
@@ -5317,7 +5375,7 @@
     {
      "title": "Pok\u00e9mon TCG: Pitch Black - Pok\u00e9mon Center Elite Trainer Box (Exclusive)",
      "price": 90.0,
-     "available": true,
+     "available": false,
      "url": "https://iconic-tcg.com/products/pitch-black-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
      "rrp": 56.99,
@@ -5693,7 +5751,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9391
+   "uptime": 0.9403
   },
   {
    "name": "Evolvault",
@@ -7216,7 +7274,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9624
+   "uptime": 0.9632
   },
   {
    "name": "Hoodlums UK",
@@ -7631,7 +7689,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9391
+   "uptime": 0.9403
   },
   {
    "name": "The TCG Shop",
@@ -7713,7 +7771,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/60224672661888:1"
     }
    ],
-   "uptime": 0.9391
+   "uptime": 0.9403
   },
   {
    "name": "120HP",
@@ -8425,7 +8483,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9447
+   "uptime": 0.9458
   },
   {
    "name": "JET Cards",
@@ -9796,7 +9854,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9391
+   "uptime": 0.9403
   },
   {
    "name": "Mystic Games",
@@ -9840,7 +9898,7 @@
      "url": "https://carddeckr.com/"
     }
    ],
-   "uptime": 0.9967
+   "uptime": 0.9968
   },
   {
    "name": "Japan2UK",
@@ -10386,6 +10444,114 @@
  ],
  "alerts": [
   {
+   "time": "2026-12-19T13:30:26+00:00",
+   "site": "Chaos Cards",
+   "text": "New on page: Pokemon Mega Evolution Ascended Heroes - Mini Tin Riolu",
+   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
+  },
+  {
+   "time": "2026-12-19T13:30:26+00:00",
+   "site": "Chaos Cards",
+   "text": "New on page: Pokemon Mega Forces Random Tin",
+   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
+  },
+  {
+   "time": "2026-12-19T13:30:26+00:00",
+   "site": "Total Cards",
+   "text": "NEW: Pokemon - Pok\u00e9Kyun Collection - Floette - 022/032 (First Edition) \u00a316.63",
+   "url": "https://www.totalcards.net/cart/68376657559933:1"
+  },
+  {
+   "time": "2026-12-19T13:30:26+00:00",
+   "site": "Total Cards",
+   "text": "NEW: Pokemon - Pok\u00e9Kyun Collection - Swablu - 028/032 (First Edition) \u00a312.46",
+   "url": "https://www.totalcards.net/cart/68376654086525:1"
+  },
+  {
+   "time": "2026-12-19T13:30:26+00:00",
+   "site": "Total Cards",
+   "text": "NEW: Pokemon - Pok\u00e9Kyun Collection - Altaria - 029/032 (First Edition) \u00a329.13",
+   "url": "https://www.totalcards.net/cart/68376653529469:1"
+  },
+  {
+   "time": "2026-12-19T13:30:26+00:00",
+   "site": "Total Cards",
+   "text": "NEW: Pokemon - Pok\u00e9Kyun Collection - Flab\u00e9b\u00e9 - 021/032 (First Edition) \u00a35.79",
+   "url": "https://www.totalcards.net/cart/68376653136253:1"
+  },
+  {
+   "time": "2026-12-19T13:30:26+00:00",
+   "site": "Total Cards",
+   "text": "NEW: Pokemon - Pok\u00e9Kyun Collection - Pikachu - 010/032 (First Edition) \u00a31249.96",
+   "url": "https://www.totalcards.net/cart/68376614470013:1"
+  },
+  {
+   "time": "2026-12-19T13:30:26+00:00",
+   "site": "Total Cards",
+   "text": "NEW: Pokemon - Collection Sun - Gumshoos GX - 050/060 \u00a32.46",
+   "url": "https://www.totalcards.net/cart/68376422678909:1"
+  },
+  {
+   "time": "2026-12-19T13:30:26+00:00",
+   "site": "Total Cards",
+   "text": "NEW: Pokemon - Collection Sun - Lapras GX - 016/060 \u00a33.71",
+   "url": "https://www.totalcards.net/cart/68375965827453:1"
+  },
+  {
+   "time": "2026-12-19T13:30:26+00:00",
+   "site": "Total Cards",
+   "text": "NEW: Pokemon - Collection Sun - Solgaleo GX - 040/060 \u00a33.29",
+   "url": "https://www.totalcards.net/cart/68375965401469:1"
+  },
+  {
+   "time": "2026-12-19T13:30:26+00:00",
+   "site": "Total Cards",
+   "text": "NEW: Pokemon - Mythical & Legendary Dream Shine Collection - Keldeo - 013 (First Edition) \u00a34.13",
+   "url": "https://www.totalcards.net/cart/68375962943869:1"
+  },
+  {
+   "time": "2026-12-19T13:30:26+00:00",
+   "site": "Total Cards",
+   "text": "NEW: Pokemon - MEGA Start Deck 100 Battle Collection - Iron Leaves ex - 077/742 \u00a31.21",
+   "url": "https://www.totalcards.net/cart/68375960748413:1"
+  },
+  {
+   "time": "2026-12-19T13:30:26+00:00",
+   "site": "Total Cards",
+   "text": "NEW: Pokemon - MEGA Start Deck 100 Battle Collection - Iron Boulder ex - 429/742 \u00a30.79",
+   "url": "https://www.totalcards.net/cart/68375861264765:1"
+  },
+  {
+   "time": "2026-12-19T13:30:26+00:00",
+   "site": "Total Cards",
+   "text": "NEW: Pokemon - 30th Anniversary Celebration: First Partner Illustration Collection - Fennekin - 017/30th-P \u00a37.46",
+   "url": "https://www.totalcards.net/cart/68375848714621:1"
+  },
+  {
+   "time": "2026-12-19T13:30:26+00:00",
+   "site": "Total Cards",
+   "text": "NEW: Pokemon - 30th Anniversary Celebration: First Partner Illustration Collection - Sprigatito - 025/30th-P \u00a37.46",
+   "url": "https://www.totalcards.net/cart/68375848190333:1"
+  },
+  {
+   "time": "2026-12-19T13:30:26+00:00",
+   "site": "Total Cards",
+   "text": "NEW: Pokemon - 30th Anniversary Celebration: First Partner Illustration Collection - Tepig - 014/30th-P \u00a33.71",
+   "url": "https://www.totalcards.net/cart/68375847829885:1"
+  },
+  {
+   "time": "2026-12-19T13:30:26+00:00",
+   "site": "Total Cards",
+   "text": "NEW: Pokemon - 30th Anniversary Celebration: First Partner Illustration Collection - Oshawott - 015/30th-P \u00a33.29",
+   "url": "https://www.totalcards.net/cart/68375841374589:1"
+  },
+  {
+   "time": "2026-12-19T13:30:26+00:00",
+   "site": "Zatu Games",
+   "text": "NEW: Pokemon TCG: Mega Forces Tin - Mega Darkrai \u00a339.99",
+   "url": "https://zatu.com/cart/57025920958842:1"
+  },
+  {
    "time": "2026-12-18T23:02:49+00:00",
    "site": "Hokey Poke Games",
    "text": "NEW: Pokemon TCG: CSV10.5 Black Bolt Jumbo Booster Box \u00a367.99",
@@ -10876,114 +11042,6 @@
    "site": "Poke Collect",
    "text": "BACK IN STOCK: Mega Evolution: Delta Reign Pokemon Center Elite Trainer Box (Exclusive) \u00a3147.95 (over RRP)",
    "url": "https://poke-collect.com/cart/58518366978231:1"
-  },
-  {
-   "time": "2026-12-11T09:28:33+00:00",
-   "site": "Poke Collect",
-   "text": "BACK IN STOCK: Mega Evolution: Chaos Rising Pokemon Center Elite Trainer Box \u00a3121.95 (over RRP)",
-   "url": "https://poke-collect.com/cart/58518366879927:1"
-  },
-  {
-   "time": "2026-12-11T09:28:33+00:00",
-   "site": "Monster Card Corner",
-   "text": "BACK IN STOCK: Pok\u00e9mon TCG - Charizard ex Special Collection \u00a375.00",
-   "url": "https://monstercardcorner.co.uk/cart/54833227497816:1"
-  },
-  {
-   "time": "2026-12-11T09:28:33+00:00",
-   "site": "Monster Card Corner",
-   "text": "BACK IN STOCK: Pokemon TCG - Chaos Rising - Booster Bundle (6 Packs) \u00a354.00 (over RRP)",
-   "url": "https://monstercardcorner.co.uk/cart/56899648946520:1"
-  },
-  {
-   "time": "2026-12-10T18:51:10+00:00",
-   "site": "Zatu Games",
-   "text": "NEW: Pokemon TCG: 30th Celebration - Elite Trainer Box \u00a3129.99 (over RRP)",
-   "url": "https://zatu.com/cart/57057314341242:1"
-  },
-  {
-   "time": "2026-12-10T18:51:10+00:00",
-   "site": "Iconic TCG",
-   "text": "NEW: Pok\u00e9mon TCG: Mega Charizard X ex Tin \u00a345.00",
-   "url": "https://iconic-tcg.com/cart/58325792194892:1"
-  },
-  {
-   "time": "2026-12-10T18:51:10+00:00",
-   "site": "Monster Card Corner",
-   "text": "BACK IN STOCK: Pokemon TCG - Perfect Order - Booster Bundle \u00a349.00 (over RRP)",
-   "url": "https://monstercardcorner.co.uk/cart/56990158848344:1"
-  },
-  {
-   "time": "2026-12-10T03:34:35+00:00",
-   "site": "Iconic TCG",
-   "text": "BACK IN STOCK: Pok\u00e9mon TCG: 30th Celebration - Booster Bundle (6 Packs) \u00a380.00 (over RRP)",
-   "url": "https://iconic-tcg.com/cart/58325668888908:1"
-  },
-  {
-   "time": "2026-12-09T13:05:55+00:00",
-   "site": "Card Cavern",
-   "text": "New on page: Re-158H/20-110H Hippokampos (Legacy Collection)",
-   "url": "https://cardcavern.co.uk/"
-  },
-  {
-   "time": "2026-12-09T12:50:56+00:00",
-   "site": "Zatu Games",
-   "text": "NEW: Pok\u00e9mon TCG: Booster Bundle - 30th Celebration \u00a354.99 (over RRP)",
-   "url": "https://zatu.com/cart/57693664608634:1"
-  },
-  {
-   "time": "2026-12-09T01:06:51+00:00",
-   "site": "120HP",
-   "text": "BACK IN STOCK: Pok\u00e9mon TCG: 30th Celebration Ditto Premium Collection \u00a369.95 (over RRP)",
-   "url": "https://www.120hp.co.uk/cart/57771020091767:1"
-  },
-  {
-   "time": "2026-12-09T01:01:53+00:00",
-   "site": "Chaos Cards",
-   "text": "New on page: Pokemon Heroic Charge Eevee EX Tin",
-   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
-  },
-  {
-   "time": "2026-12-09T01:01:53+00:00",
-   "site": "Chaos Cards",
-   "text": "New on page: Pokemon Heroic Charge Pikachu EX Tin",
-   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
-  },
-  {
-   "time": "2026-12-09T01:01:53+00:00",
-   "site": "Chaos Cards",
-   "text": "New on page: Pokemon Heroic Charge Rayquaza EX Tin",
-   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
-  },
-  {
-   "time": "2026-12-09T01:01:53+00:00",
-   "site": "TCG Paradise",
-   "text": "BACK IN STOCK: Pokemon TCG: Prismatic Evolutions Elite Trainer Box \u00a3139.99 (over RRP)",
-   "url": "https://tcgparadise.co.uk/cart/57380614635865:1"
-  },
-  {
-   "time": "2026-12-09T01:01:53+00:00",
-   "site": "120HP",
-   "text": "BACK IN STOCK: Pok\u00e9mon TCG: First Partner Illustration Collection \u2013 Series 3 \u00a324.95",
-   "url": "https://www.120hp.co.uk/cart/57381375148407:1"
-  },
-  {
-   "time": "2026-12-09T01:01:53+00:00",
-   "site": "120HP",
-   "text": "BACK IN STOCK: Pok\u00e9mon TCG: 30th Celebration Poster Collection Box \u00a324.95",
-   "url": "https://www.120hp.co.uk/cart/57565273129335:1"
-  },
-  {
-   "time": "2026-12-09T01:01:53+00:00",
-   "site": "120HP",
-   "text": "BACK IN STOCK: Pok\u00e9mon TCG: 30th Celebration Figure Collection (Mew) \u00a351.95 (over RRP)",
-   "url": "https://www.120hp.co.uk/cart/57717432222071:1"
-  },
-  {
-   "time": "2026-12-09T01:01:53+00:00",
-   "site": "120HP",
-   "text": "BACK IN STOCK: Pok\u00e9mon TCG: 30th Celebration Booster Bundle \u00a351.95 (over RRP)",
-   "url": "https://www.120hp.co.uk/cart/57565253501303:1"
   }
  ],
  "wishlist": [
