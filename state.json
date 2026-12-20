@@ -753,12 +753,6 @@
     true,
     "https://collectorsedge.co.uk/products/pokemon-tcg-pitch-black-booster-box"
    ],
-   "54210291990867": [
-    "Pokemon TCG: 30th Celebration - Tech Sticker Collection - Lucario",
-    26.5,
-    false,
-    "https://collectorsedge.co.uk/products/pokemon-tcg-30th-celebration-tech-sticker-lucario"
-   ],
    "54210292023635": [
     "Pokemon TCG: 30th Celebration - 2-Pack Blister",
     17.95,
@@ -4779,19 +4773,19 @@
    ],
    "58518366879927": [
     "Mega Evolution: Chaos Rising Pokemon Center Elite Trainer Box",
-    119.95,
+    118.95,
     false,
     "https://poke-collect.com/products/mega-evolution-chaos-rising-pokemon-center-elite-trainer-box"
    ],
    "58518366978231": [
     "Mega Evolution: Delta Reign Pokemon Center Elite Trainer Box (Exclusive)",
-    150.95,
+    152.95,
     false,
     "https://poke-collect.com/products/mega-evolution-delta-reign-pokemon-center-elite-trainer-box-exclusive"
    ],
    "58518367305911": [
     "Celebrations Elite Trainer Box",
-    307.95,
+    302.95,
     true,
     "https://poke-collect.com/products/celebrations-elite-trainer-box"
    ],
@@ -4809,7 +4803,7 @@
    ],
    "58518368190647": [
     "Mega Evolution: Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive)",
-    324.95,
+    333.95,
     false,
     "https://poke-collect.com/products/mega-evolution-ascended-heroes-pokemon-center-elite-trainer-box-exclusive"
    ],
@@ -4827,7 +4821,7 @@
    ],
    "58518370255031": [
     "Scarlet & Violet: Stellar Crown Elite Trainer Box",
-    148.95,
+    147.95,
     true,
     "https://poke-collect.com/products/scarlet-violet-stellar-crown-elite-trainer-box"
    ],
@@ -4839,7 +4833,7 @@
    ],
    "58518372516023": [
     "Sword & Shield: Astral Radiance Elite Trainer Box",
-    138.95,
+    169.95,
     false,
     "https://poke-collect.com/products/sword-shield-astral-radiance-elite-trainer-box"
    ],
@@ -4851,25 +4845,25 @@
    ],
    "58518373105847": [
     "Scarlet & Violet: Black Bolt Elite Trainer Box",
-    170.95,
+    167.95,
     true,
     "https://poke-collect.com/products/scarlet-violet-black-bolt-elite-trainer-box"
    ],
    "58518373335223": [
     "Scarlet & Violet: White Flare Pokemon Center Elite Trainer Box (Exclusive)",
-    262.95,
+    263.95,
     false,
     "https://poke-collect.com/products/scarlet-violet-white-flare-pokemon-center-elite-trainer-box-exclusive"
    ],
    "58518373564599": [
     "Scarlet & Violet: White Flare Elite Trainer Box",
-    153.95,
+    154.95,
     true,
     "https://poke-collect.com/products/scarlet-violet-white-flare-elite-trainer-box"
    ],
    "58518373761207": [
     "Scarlet & Violet: Destined Rivals Pokemon Center Elite Trainer Box (Exclusive)",
-    373.95,
+    372.95,
     false,
     "https://poke-collect.com/products/scarlet-violet-destined-rivals-pokemon-center-elite-trainer-box-exclusive"
    ],
@@ -4887,13 +4881,13 @@
    ],
    "58518375628983": [
     "Scarlet & Violet: Surging Sparks Elite Trainer Box",
-    136.95,
+    137.95,
     false,
     "https://poke-collect.com/products/scarlet-violet-surging-sparks-elite-trainer-box"
    ],
    "58518376087735": [
     "Scarlet & Violet: Paldean Fates Elite Trainer Box",
-    436.95,
+    437.95,
     true,
     "https://poke-collect.com/products/scarlet-violet-paldean-fates-elite-trainer-box"
    ],
@@ -4929,13 +4923,13 @@
    ],
    "58596719722679": [
     "Champion's Path Elite Trainer Box",
-    205.95,
+    202.95,
     true,
     "https://poke-collect.com/products/champions-path-elite-trainer-box"
    ],
    "58695630422199": [
     "Hidden Fates Elite Trainer Box",
-    667.95,
+    670.95,
     true,
     "https://poke-collect.com/products/hidden-fates-elite-trainer-box"
    ],
@@ -4947,7 +4941,7 @@
    ],
    "58695633797303": [
     "Sword & Shield: Silver Tempest Elite Trainer Box",
-    171.95,
+    169.95,
     false,
     "https://poke-collect.com/products/sword-shield-silver-tempest-elite-trainer-box"
    ]
@@ -6825,35 +6819,35 @@
  "_ping_fixed": "2026-11-03T18:16:58+00:00",
  "_reminded": [],
  "_uptime": {
-  "120HP": 0.9799,
+  "120HP": 0.9803,
   "Berry Brand Supply TCG": 0.9976,
   "Card Cavern": 0.9976,
   "CardDeckr": 0.9976,
-  "Chaos Cards": 0.1788,
-  "Collectors Edge": 0.9779,
-  "Dice Cup Cafe": 0.9779,
-  "Double Sleeved": 0.9866,
+  "Chaos Cards": 0.1752,
+  "Collectors Edge": 0.9783,
+  "Dice Cup Cafe": 0.9783,
+  "Double Sleeved": 0.9869,
   "Evolvault": 0.9976,
-  "Firestorm Games": 0.9957,
-  "Hobby Addicts": 0.9863,
+  "Firestorm Games": 0.9958,
+  "Hobby Addicts": 0.9866,
   "Hokey Poke Games": 0.9976,
-  "Hoodlums UK": 0.9779,
-  "Iconic TCG": 0.9779,
+  "Hoodlums UK": 0.9783,
+  "Iconic TCG": 0.9783,
   "JET Cards": 0.9976,
   "Japan2UK": 0.9976,
   "Magic Madhouse": 0.9976,
-  "Monster Card Corner": 0.9779,
+  "Monster Card Corner": 0.9783,
   "Mystic Games": 1.0,
   "Packrat": 0.9976,
-  "Pixel Hub": 0.9799,
+  "Pixel Hub": 0.9803,
   "Poke Collect": 0.9976,
   "TCG Paradise": 0.9976,
   "TCGora": 0.0024,
-  "The Card Vault": 0.9779,
+  "The Card Vault": 0.9783,
   "The Dice Dungeon": 0.9976,
-  "The TCG Shop": 0.9779,
-  "Titan Cards": 0.9779,
-  "Total Cards": 0.98,
-  "Zatu Games": 0.9779
+  "The TCG Shop": 0.9783,
+  "Titan Cards": 0.9783,
+  "Total Cards": 0.9804,
+  "Zatu Games": 0.9783
  }
 }

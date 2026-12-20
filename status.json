@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:50:54+00:00",
+ "updated": "2026-12-20T07:56:59+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -125,7 +125,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.1788
+   "uptime": 0.1752
   },
   {
    "name": "Double Sleeved",
@@ -134,7 +134,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9866
+   "uptime": 0.9869
   },
   {
    "name": "Magic Madhouse",
@@ -567,7 +567,7 @@
      "cart": "https://www.totalcards.net/cart/68366738391421:1"
     }
    ],
-   "uptime": 0.98
+   "uptime": 0.9804
   },
   {
    "name": "Firestorm Games",
@@ -585,7 +585,7 @@
      "url": "https://www.firestormgames.co.uk/card-games/pokemon-tcg-cards"
     }
    ],
-   "uptime": 0.9957
+   "uptime": 0.9958
   },
   {
    "name": "Zatu Games",
@@ -964,7 +964,7 @@
      "cart": "https://zatu.com/cart/56945083056506:1"
     }
    ],
-   "uptime": 0.9779
+   "uptime": 0.9783
   },
   {
    "name": "Hokey Poke Games",
@@ -1081,15 +1081,6 @@
      "over_rrp": false,
      "rrp": null,
      "cart": "https://collectorsedge.co.uk/cart/54210292023635:1"
-    },
-    {
-     "title": "Pokemon TCG: 30th Celebration - Tech Sticker Collection - Lucario",
-     "price": 26.5,
-     "available": false,
-     "url": "https://collectorsedge.co.uk/products/pokemon-tcg-30th-celebration-tech-sticker-lucario",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://collectorsedge.co.uk/cart/54210291990867:1"
     },
     {
      "title": "Pokemon TCG: Ascended Heroes - SEALED Mini Tin Case - 10 Tins",
@@ -1290,7 +1281,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9779
+   "uptime": 0.9783
   },
   {
    "name": "The Dice Dungeon",
@@ -2122,7 +2113,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9779
+   "uptime": 0.9783
   },
   {
    "name": "TCG Paradise",
@@ -3790,7 +3781,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9799
+   "uptime": 0.9803
   },
   {
    "name": "Poke Collect",
@@ -3801,7 +3792,7 @@
    "items": [
     {
      "title": "Celebrations Elite Trainer Box",
-     "price": 307.95,
+     "price": 302.95,
      "available": true,
      "url": "https://poke-collect.com/products/celebrations-elite-trainer-box",
      "over_rrp": true,
@@ -3810,7 +3801,7 @@
     },
     {
      "title": "Champion's Path Elite Trainer Box",
-     "price": 205.95,
+     "price": 202.95,
      "available": true,
      "url": "https://poke-collect.com/products/champions-path-elite-trainer-box",
      "over_rrp": true,
@@ -3819,7 +3810,7 @@
     },
     {
      "title": "Hidden Fates Elite Trainer Box",
-     "price": 667.95,
+     "price": 670.95,
      "available": true,
      "url": "https://poke-collect.com/products/hidden-fates-elite-trainer-box",
      "over_rrp": true,
@@ -3828,7 +3819,7 @@
     },
     {
      "title": "Mega Evolution: Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 324.95,
+     "price": 333.95,
      "available": false,
      "url": "https://poke-collect.com/products/mega-evolution-ascended-heroes-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -3837,7 +3828,7 @@
     },
     {
      "title": "Mega Evolution: Chaos Rising Pokemon Center Elite Trainer Box",
-     "price": 119.95,
+     "price": 118.95,
      "available": false,
      "url": "https://poke-collect.com/products/mega-evolution-chaos-rising-pokemon-center-elite-trainer-box",
      "over_rrp": true,
@@ -3846,7 +3837,7 @@
     },
     {
      "title": "Mega Evolution: Delta Reign Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 150.95,
+     "price": 152.95,
      "available": false,
      "url": "https://poke-collect.com/products/mega-evolution-delta-reign-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -3963,7 +3954,7 @@
     },
     {
      "title": "Scarlet & Violet: Black Bolt Elite Trainer Box",
-     "price": 170.95,
+     "price": 167.95,
      "available": true,
      "url": "https://poke-collect.com/products/scarlet-violet-black-bolt-elite-trainer-box",
      "over_rrp": true,
@@ -3981,7 +3972,7 @@
     },
     {
      "title": "Scarlet & Violet: Destined Rivals Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 373.95,
+     "price": 372.95,
      "available": false,
      "url": "https://poke-collect.com/products/scarlet-violet-destined-rivals-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -3999,7 +3990,7 @@
     },
     {
      "title": "Scarlet & Violet: Paldean Fates Elite Trainer Box",
-     "price": 436.95,
+     "price": 437.95,
      "available": true,
      "url": "https://poke-collect.com/products/scarlet-violet-paldean-fates-elite-trainer-box",
      "over_rrp": true,
@@ -4026,7 +4017,7 @@
     },
     {
      "title": "Scarlet & Violet: Stellar Crown Elite Trainer Box",
-     "price": 148.95,
+     "price": 147.95,
      "available": true,
      "url": "https://poke-collect.com/products/scarlet-violet-stellar-crown-elite-trainer-box",
      "over_rrp": true,
@@ -4035,7 +4026,7 @@
     },
     {
      "title": "Scarlet & Violet: Surging Sparks Elite Trainer Box",
-     "price": 136.95,
+     "price": 137.95,
      "available": false,
      "url": "https://poke-collect.com/products/scarlet-violet-surging-sparks-elite-trainer-box",
      "over_rrp": true,
@@ -4062,7 +4053,7 @@
     },
     {
      "title": "Scarlet & Violet: White Flare Elite Trainer Box",
-     "price": 153.95,
+     "price": 154.95,
      "available": true,
      "url": "https://poke-collect.com/products/scarlet-violet-white-flare-elite-trainer-box",
      "over_rrp": true,
@@ -4071,7 +4062,7 @@
     },
     {
      "title": "Scarlet & Violet: White Flare Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 262.95,
+     "price": 263.95,
      "available": false,
      "url": "https://poke-collect.com/products/scarlet-violet-white-flare-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -4080,7 +4071,7 @@
     },
     {
      "title": "Sword & Shield: Astral Radiance Elite Trainer Box",
-     "price": 138.95,
+     "price": 169.95,
      "available": false,
      "url": "https://poke-collect.com/products/sword-shield-astral-radiance-elite-trainer-box",
      "over_rrp": true,
@@ -4116,7 +4107,7 @@
     },
     {
      "title": "Sword & Shield: Silver Tempest Elite Trainer Box",
-     "price": 171.95,
+     "price": 169.95,
      "available": false,
      "url": "https://poke-collect.com/products/sword-shield-silver-tempest-elite-trainer-box",
      "over_rrp": true,
@@ -4292,7 +4283,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9779
+   "uptime": 0.9783
   },
   {
    "name": "The Card Vault",
@@ -4608,7 +4599,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.9779
+   "uptime": 0.9783
   },
   {
    "name": "Iconic TCG",
@@ -5734,7 +5725,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9779
+   "uptime": 0.9783
   },
   {
    "name": "Evolvault",
@@ -7257,7 +7248,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9863
+   "uptime": 0.9866
   },
   {
    "name": "Hoodlums UK",
@@ -7672,7 +7663,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9779
+   "uptime": 0.9783
   },
   {
    "name": "The TCG Shop",
@@ -7754,7 +7745,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/60224672661888:1"
     }
    ],
-   "uptime": 0.9779
+   "uptime": 0.9783
   },
   {
    "name": "120HP",
@@ -8466,7 +8457,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9799
+   "uptime": 0.9803
   },
   {
    "name": "JET Cards",
@@ -9837,7 +9828,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9779
+   "uptime": 0.9783
   },
   {
    "name": "Mystic Games",
