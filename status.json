@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:24:13+00:00",
+ "updated": "2026-12-21T16:29:13+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.201
+   "uptime": 0.197
   },
   {
    "name": "Double Sleeved",
@@ -126,7 +126,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9966
+   "uptime": 0.9967
   },
   {
    "name": "Magic Madhouse",
@@ -532,7 +532,7 @@
      "cart": "https://www.totalcards.net/cart/68366738391421:1"
     }
    ],
-   "uptime": 0.9946
+   "uptime": 0.9947
   },
   {
    "name": "Firestorm Games",
@@ -920,7 +920,7 @@
      "cart": "https://zatu.com/cart/56945083056506:1"
     }
    ],
-   "uptime": 0.9941
+   "uptime": 0.9942
   },
   {
    "name": "Hokey Poke Games",
@@ -1246,7 +1246,7 @@
      "cart": "https://collectorsedge.co.uk/cart/55813699207507:1"
     }
    ],
-   "uptime": 0.9941
+   "uptime": 0.9942
   },
   {
    "name": "The Dice Dungeon",
@@ -2078,7 +2078,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9941
+   "uptime": 0.9942
   },
   {
    "name": "TCG Paradise",
@@ -3647,7 +3647,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9946
+   "uptime": 0.9947
   },
   {
    "name": "Poke Collect",
@@ -4149,7 +4149,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9941
+   "uptime": 0.9942
   },
   {
    "name": "The Card Vault",
@@ -4456,7 +4456,7 @@
      "cart": "https://thecardvault.co.uk/cart/44811602493678:1"
     }
    ],
-   "uptime": 0.9941
+   "uptime": 0.9942
   },
   {
    "name": "Iconic TCG",
@@ -5582,7 +5582,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9941
+   "uptime": 0.9942
   },
   {
    "name": "Evolvault",
@@ -7105,7 +7105,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9965
+   "uptime": 0.9966
   },
   {
    "name": "Hoodlums UK",
@@ -7520,7 +7520,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9941
+   "uptime": 0.9942
   },
   {
    "name": "The TCG Shop",
@@ -7602,7 +7602,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/60224672661888:1"
     }
    ],
-   "uptime": 0.9941
+   "uptime": 0.9942
   },
   {
    "name": "120HP",
@@ -8314,7 +8314,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9946
+   "uptime": 0.9947
   },
   {
    "name": "JET Cards",
@@ -8445,7 +8445,7 @@
     {
      "title": "Pokemon TCG - 30th Celebration - 2-Pack Blister",
      "price": 33.0,
-     "available": false,
+     "available": true,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-30th-celebration-2-pack-blister",
      "over_rrp": false,
      "rrp": null,
@@ -8471,8 +8471,8 @@
     },
     {
      "title": "Pokemon TCG - 30th Celebration - Figure Collection - Mew (Pre-Order)",
-     "price": 52.0,
-     "available": false,
+     "price": 66.0,
+     "available": true,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-30th-celebration-figure-collection-mew",
      "over_rrp": true,
      "rrp": 29.99,
@@ -8480,8 +8480,8 @@
     },
     {
      "title": "Pokemon TCG - 30th Celebration - Figure Collection - Mewtwo (Pre-Order)",
-     "price": 52.0,
-     "available": false,
+     "price": 66.0,
+     "available": true,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-30th-celebration-figure-collection-mewtwo",
      "over_rrp": true,
      "rrp": 29.99,
@@ -8544,7 +8544,7 @@
     {
      "title": "Pokemon TCG - 30th Celebration - Mini Tin - Pikachu (Day)",
      "price": 27.0,
-     "available": true,
+     "available": false,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-30th-celebration-mini-tin-pikachu-day",
      "over_rrp": false,
      "rrp": null,
@@ -9685,7 +9685,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9941
+   "uptime": 0.9942
   },
   {
    "name": "Mystic Games",
@@ -10275,6 +10275,24 @@
  ],
  "alerts": [
   {
+   "time": "2026-12-21T16:29:13+00:00",
+   "site": "Monster Card Corner",
+   "text": "BACK IN STOCK: Pokemon TCG - 30th Celebration - 2-Pack Blister \u00a333.00",
+   "url": "https://monstercardcorner.co.uk/cart/57962854515032:1"
+  },
+  {
+   "time": "2026-12-21T16:29:13+00:00",
+   "site": "Monster Card Corner",
+   "text": "BACK IN STOCK: Pokemon TCG - 30th Celebration - Figure Collection - Mewtwo (Pre-Order) \u00a366.00 (over RRP)",
+   "url": "https://monstercardcorner.co.uk/cart/57962863559000:1"
+  },
+  {
+   "time": "2026-12-21T16:29:13+00:00",
+   "site": "Monster Card Corner",
+   "text": "BACK IN STOCK: Pokemon TCG - 30th Celebration - Figure Collection - Mew (Pre-Order) \u00a366.00 (over RRP)",
+   "url": "https://monstercardcorner.co.uk/cart/57962863329624:1"
+  },
+  {
    "time": "2026-12-21T15:49:15+00:00",
    "site": "Card Cavern",
    "text": "New on page: Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
@@ -10855,24 +10873,6 @@
    "site": "Collectors Edge",
    "text": "NEW: Pokemon TCG: Prismatic Evolutions - Super Premium Collection \u00a3189.95",
    "url": "https://collectorsedge.co.uk/cart/50478791295315:1"
-  },
-  {
-   "time": "2026-12-12T02:43:04+00:00",
-   "site": "TCG Paradise",
-   "text": "BACK IN STOCK: Pokemon TCG: Chaos Rising Booster Bundle \u00a339.99 (over RRP)",
-   "url": "https://tcgparadise.co.uk/cart/58205747118425:1"
-  },
-  {
-   "time": "2026-12-11T09:28:33+00:00",
-   "site": "Poke Collect",
-   "text": "NEW: Pokemon - Romantic Collection 2 - Blind Box \u00a315.95",
-   "url": "https://poke-collect.com/cart/58518482419895:1"
-  },
-  {
-   "time": "2026-12-11T09:28:33+00:00",
-   "site": "Poke Collect",
-   "text": "NEW: Pokemon - Kaichu Collection - Blind Box \u00a315.95",
-   "url": "https://poke-collect.com/cart/58518485598391:1"
   }
  ],
  "wishlist": [
