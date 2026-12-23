@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:38:02+00:00",
+ "updated": "2026-12-23T21:43:02+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.0872
+   "uptime": 0.0855
   },
   {
    "name": "Double Sleeved",
@@ -523,7 +523,7 @@
      "url": "https://www.firestormgames.co.uk/card-games/pokemon-tcg-cards"
     }
    ],
-   "uptime": 0.9804
+   "uptime": 0.9808
   },
   {
    "name": "Zatu Games",
