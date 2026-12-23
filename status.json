@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:49:51+00:00",
+ "updated": "2026-12-23T16:54:52+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.1026
+   "uptime": 0.1005
   },
   {
    "name": "Double Sleeved",
@@ -529,7 +529,7 @@
    "name": "Firestorm Games",
    "url": "https://www.firestormgames.co.uk/card-games/pokemon-tcg-cards",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 500: Internal Server Error",
    "mode": "page",
    "items": [
     {
@@ -541,7 +541,7 @@
      "url": "https://www.firestormgames.co.uk/card-games/pokemon-tcg-cards"
     }
    ],
-   "uptime": 0.9976
+   "uptime": 0.9776
   },
   {
    "name": "Zatu Games",
