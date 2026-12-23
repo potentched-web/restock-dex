@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:06:33+00:00",
+ "updated": "2026-12-23T03:11:32+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.1507
+   "uptime": 0.1477
   },
   {
    "name": "Double Sleeved",
@@ -11229,7 +11229,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-01T23:29:54+00:00",
    "expected": "2027-01-29",
-   "date_checked": "2026-12-16T03:08:39+00:00"
+   "date_checked": "2026-12-23T03:11:32+00:00"
   },
   {
    "shop": "JET Cards",
@@ -11240,7 +11240,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-01T23:29:54+00:00",
    "expected": "2027-01-29",
-   "date_checked": "2026-12-16T03:08:39+00:00"
+   "date_checked": "2026-12-23T03:11:32+00:00"
   },
   {
    "shop": "JET Cards",
@@ -11251,7 +11251,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-01T23:29:54+00:00",
    "expected": "2027-01-29",
-   "date_checked": "2026-12-16T03:08:39+00:00"
+   "date_checked": "2026-12-23T03:11:32+00:00"
   },
   {
    "shop": "JET Cards",
@@ -11262,7 +11262,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-01T23:29:54+00:00",
    "expected": "2027-01-29",
-   "date_checked": "2026-12-16T03:08:39+00:00"
+   "date_checked": "2026-12-23T03:11:32+00:00"
   },
   {
    "shop": "JET Cards",
@@ -11273,7 +11273,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-01T23:29:54+00:00",
    "expected": "2027-01-29",
-   "date_checked": "2026-12-16T03:08:39+00:00"
+   "date_checked": "2026-12-23T03:11:32+00:00"
   },
   {
    "shop": "Dice Cup Cafe",
@@ -11284,7 +11284,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-01T23:29:54+00:00",
    "expected": null,
-   "date_checked": "2026-12-16T03:08:39+00:00"
+   "date_checked": "2026-12-23T03:11:32+00:00"
   },
   {
    "shop": "JET Cards",
@@ -11295,7 +11295,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-11-24T17:57:28+00:00",
    "expected": "2027-01-29",
-   "date_checked": "2026-12-16T03:08:39+00:00"
+   "date_checked": "2026-12-23T03:11:32+00:00"
   }
  ],
  "amazon_auto": []
