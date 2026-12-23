@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:28:04+00:00",
+ "updated": "2026-12-23T21:33:02+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.0908
+   "uptime": 0.089
   },
   {
    "name": "Double Sleeved",
@@ -523,7 +523,7 @@
      "url": "https://www.firestormgames.co.uk/card-games/pokemon-tcg-cards"
     }
    ],
-   "uptime": 0.9796
+   "uptime": 0.98
   },
   {
    "name": "Zatu Games",
@@ -5909,7 +5909,7 @@
     },
     {
      "title": "Pokemon: 30th Ultra-Premium Collection",
-     "price": 289.99,
+     "price": 279.99,
      "available": false,
      "url": "https://www.hobby-addicts.com/products/pokemon-30th-ultra-premium-collection",
      "over_rrp": true,
