@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:29:53+00:00",
+ "updated": "2026-12-23T16:34:51+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.1112
+   "uptime": 0.109
   },
   {
    "name": "Double Sleeved",
@@ -648,6 +648,15 @@
      "over_rrp": false,
      "rrp": null,
      "cart": "https://zatu.com/cart/57444070588794:1"
+    },
+    {
+     "title": "Pokemon TCG: First Partner Illustration Collection - Series 2",
+     "price": 21.44,
+     "available": true,
+     "url": "https://zatu.com/products/pokemon-tcg-first-partner-illustration-collection-series-2",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://zatu.com/cart/56783217361274:1"
     },
     {
      "title": "Pokemon TCG: Lumiose City - Mini Tin - Embroar",
@@ -10356,6 +10365,12 @@
  ],
  "alerts": [
   {
+   "time": "2026-12-23T16:34:51+00:00",
+   "site": "Zatu Games",
+   "text": "NEW: Pokemon TCG: First Partner Illustration Collection - Series 2 \u00a321.44",
+   "url": "https://zatu.com/cart/56783217361274:1"
+  },
+  {
    "time": "2026-12-23T16:29:53+00:00",
    "site": "Zatu Games",
    "text": "NEW: Pokemon TCG: Mega Forces Tin - Mega Zeraora \u00a342.87",
@@ -10948,12 +10963,6 @@
    "site": "Monster Card Corner",
    "text": "BACK IN STOCK: Pokemon TCG - Chaos Rising - Booster Bundle (6 Packs) \u00a353.00 (over RRP)",
    "url": "https://monstercardcorner.co.uk/cart/56899648946520:1"
-  },
-  {
-   "time": "2026-12-14T10:08:39+00:00",
-   "site": "Card Cavern",
-   "text": "New on page: Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
-   "url": "https://cardcavern.co.uk/"
   }
  ],
  "wishlist": [
