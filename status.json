@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:41:28+00:00",
+ "updated": "2026-12-23T09:46:28+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.1182
+   "uptime": 0.1158
   },
   {
    "name": "Double Sleeved",
@@ -4256,6 +4256,15 @@
      "over_rrp": true,
      "rrp": 24.99,
      "cart": "https://thecardvault.co.uk/cart/49738114171118:1"
+    },
+    {
+     "title": "Pokemon TCG - Mega Evolution - Delta Reign - Elite Trainer Box",
+     "price": 49.95,
+     "available": false,
+     "url": "https://thecardvault.co.uk/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box",
+     "over_rrp": false,
+     "rrp": 49.99,
+     "cart": "https://thecardvault.co.uk/cart/49738114138350:1"
     },
     {
      "title": "Pokemon TCG - Mega Evolution - First Partner Illustration Collection - Series 1",
