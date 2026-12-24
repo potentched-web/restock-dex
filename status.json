@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:05:38+00:00",
+ "updated": "2026-12-24T02:10:38+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.0671
+   "uptime": 0.0658
   },
   {
    "name": "Double Sleeved",
@@ -523,7 +523,7 @@
      "url": "https://www.firestormgames.co.uk/card-games/pokemon-tcg-cards"
     }
    ],
-   "uptime": 0.9849
+   "uptime": 0.9852
   },
   {
    "name": "Zatu Games",
@@ -534,7 +534,7 @@
    "items": [
     {
      "title": "Pokemon TCG: 30th Celebration - Mini Tin - Espeon",
-     "price": 23.61,
+     "price": 23.64,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-30th-celebration-mini-tin-espeon",
      "over_rrp": false,
@@ -543,7 +543,7 @@
     },
     {
      "title": "Pokemon TCG: 30th Celebration - Mini Tin - Greninja",
-     "price": 23.61,
+     "price": 23.64,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-30th-celebration-mini-tin-greninja",
      "over_rrp": false,
@@ -552,7 +552,7 @@
     },
     {
      "title": "Pokemon TCG: 30th Celebration - Mini Tin - Lapras",
-     "price": 23.61,
+     "price": 23.64,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-30th-celebration-mini-tin-lapras",
      "over_rrp": false,
@@ -561,7 +561,7 @@
     },
     {
      "title": "Pokemon TCG: 30th Celebration - Mini Tin - Mew",
-     "price": 23.61,
+     "price": 23.64,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-30th-celebration-mini-tin-mew",
      "over_rrp": false,
@@ -570,7 +570,7 @@
     },
     {
      "title": "Pokemon TCG: 30th Celebration - Mini Tin - Mewtwo",
-     "price": 23.61,
+     "price": 23.64,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-30th-celebration-mini-tin-mewtwo",
      "over_rrp": false,
@@ -579,7 +579,7 @@
     },
     {
      "title": "Pokemon TCG: 30th Celebration - Mini Tin - Moltres",
-     "price": 23.61,
+     "price": 23.64,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-30th-celebration-mini-tin-moltres",
      "over_rrp": false,
@@ -588,7 +588,7 @@
     },
     {
      "title": "Pokemon TCG: 30th Celebration - Mini Tin - Pikachu",
-     "price": 23.61,
+     "price": 23.64,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-30th-celebration-mini-tin-pikachu",
      "over_rrp": false,
@@ -597,7 +597,7 @@
     },
     {
      "title": "Pokemon TCG: 30th Celebration - Mini Tin - Umbreon",
-     "price": 23.61,
+     "price": 23.64,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-30th-celebration-mini-tin-umbreon",
      "over_rrp": false,
@@ -606,7 +606,7 @@
     },
     {
      "title": "Pokemon TCG: 30th Celebration - Mini Tin - Vivillon",
-     "price": 23.61,
+     "price": 23.64,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-30th-celebration-mini-tin-vivillon",
      "over_rrp": false,
@@ -615,7 +615,7 @@
     },
     {
      "title": "Pokemon TCG: 30th Celebration - Mini Tin - Zapdos",
-     "price": 23.61,
+     "price": 23.64,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-30th-celebration-mini-tin-zapdos",
      "over_rrp": false,
@@ -624,7 +624,7 @@
     },
     {
      "title": "Pokemon TCG: Deck Crafter's Collection",
-     "price": 21.46,
+     "price": 21.49,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-deck-crafter-s-collection",
      "over_rrp": false,
@@ -633,7 +633,7 @@
     },
     {
      "title": "Pokemon TCG: First Partner Illustration Collection - Series 2",
-     "price": 21.46,
+     "price": 21.49,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-first-partner-illustration-collection-series-2",
      "over_rrp": false,
@@ -642,7 +642,7 @@
     },
     {
      "title": "Pokemon TCG: Lumiose City - Mini Tin - Embroar",
-     "price": 15.02,
+     "price": 15.04,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-lumiose-city-mini-tin-embroar",
      "over_rrp": false,
@@ -651,7 +651,7 @@
     },
     {
      "title": "Pokemon TCG: Lumiose City - Mini Tin - Feraligatr",
-     "price": 15.02,
+     "price": 15.04,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-lumiose-city-mini-tin-feraligatr",
      "over_rrp": false,
@@ -660,7 +660,7 @@
     },
     {
      "title": "Pokemon TCG: Lumiose City - Mini Tin - Gallade",
-     "price": 15.02,
+     "price": 15.04,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-lumiose-city-mini-tin-gallade",
      "over_rrp": false,
@@ -669,7 +669,7 @@
     },
     {
      "title": "Pokemon TCG: Lumiose City - Mini Tin - Meganium",
-     "price": 15.02,
+     "price": 15.04,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-lumiose-city-mini-tin-meganium",
      "over_rrp": false,
@@ -678,7 +678,7 @@
     },
     {
      "title": "Pokemon TCG: Lumiose City - Mini Tin - Salamance",
-     "price": 15.02,
+     "price": 15.04,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-lumiose-city-mini-tin-salamance",
      "over_rrp": false,
@@ -687,7 +687,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Charizard Ultra-Premium Collection",
-     "price": 236.14,
+     "price": 236.47,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-mega-charizard-ultra-premium-collection",
      "over_rrp": true,
@@ -696,7 +696,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution - Booster Box",
-     "price": 270.48,
+     "price": 270.86,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-scarlet-violet-mega-evolution-booster-box",
      "over_rrp": true,
@@ -705,7 +705,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution Ascended Heroes - 2 Pack Blister - Erika",
-     "price": 26.82,
+     "price": 26.86,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-mega-evolution-ascended-heroes-2-pack-blister-erika",
      "over_rrp": false,
@@ -714,7 +714,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution Ascended Heroes - First Partners Deluxe Pin Collection",
-     "price": 64.39,
+     "price": 64.48,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-mega-evolution-ascended-heroes-first-partners-deluxe-pin-collection",
      "over_rrp": false,
@@ -723,7 +723,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution Chaos Rising - Booster Box",
-     "price": 214.67,
+     "price": 214.97,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-mega-evolution-chaos-rising-booster-box",
      "over_rrp": true,
@@ -732,7 +732,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution Chaos Rising - Elite Trainer Box",
-     "price": 107.33,
+     "price": 107.48,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-mega-evolution-chaos-rising-elite-trainer-box",
      "over_rrp": true,
@@ -741,7 +741,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution Delta Reign - Booster Box",
-     "price": 214.67,
+     "price": 214.97,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-box",
      "over_rrp": true,
@@ -750,7 +750,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution Perfect Order - Booster Box",
-     "price": 214.67,
+     "price": 214.97,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-mega-evolution-perfect-order-booster-box",
      "over_rrp": true,
@@ -759,7 +759,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Evolution Perfect Order - Elite Trainer Box",
-     "price": 85.87,
+     "price": 85.99,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-mega-evolution-perfect-order-elite-trainer-box",
      "over_rrp": true,
@@ -768,7 +768,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Forces Tin - Mega Darkrai",
-     "price": 42.93,
+     "price": 42.99,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-mega-forces-tin-mega-darkrai",
      "over_rrp": false,
@@ -777,7 +777,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Forces Tin - Mega Dragonite",
-     "price": 42.93,
+     "price": 42.99,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-mega-forces-tin-mega-dragonite",
      "over_rrp": false,
@@ -786,7 +786,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Forces Tin - Mega Zeraora",
-     "price": 42.93,
+     "price": 42.99,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-mega-forces-tin-mega-zeraora",
      "over_rrp": false,
@@ -795,7 +795,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Moonlit Tin - Mega Clefable",
-     "price": 42.93,
+     "price": 42.99,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-mega-moonlit-tin-mega-clefable",
      "over_rrp": false,
@@ -804,7 +804,7 @@
     },
     {
      "title": "Pokemon TCG: Mega Moonlit Tin - Mega Gengar",
-     "price": 53.67,
+     "price": 53.74,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-mega-moonlit-tin-mega-gengar",
      "over_rrp": false,
@@ -813,7 +813,7 @@
     },
     {
      "title": "Pokemon TCG: Scarlet & Violet - Destined Rivals - Booster Box",
-     "price": 397.15,
+     "price": 397.7,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-scarlet-violet-destined-rivals-booster-box",
      "over_rrp": true,
@@ -822,7 +822,7 @@
     },
     {
      "title": "Pokemon TCG: Scarlet & Violet - Destined Rivals - Elite Trainer Box",
-     "price": 110.54,
+     "price": 110.7,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-scarlet-violet-destined-rivals-elite-trainer-box",
      "over_rrp": true,
@@ -831,7 +831,7 @@
     },
     {
      "title": "Pokemon TCG: Scarlet & Violet - Prismatic Evolutions - Elite Trainer Box",
-     "price": 203.94,
+     "price": 204.22,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-scarlet-violet-prismatic-evolution-elite-trainer-box",
      "over_rrp": true,
@@ -840,7 +840,7 @@
     },
     {
      "title": "Pokemon TCG: Scarlet & Violet - Prismatic Evolutions - Super-Premium Collection",
-     "price": 268.34,
+     "price": 268.71,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-scarlet-violet-prismatic-evolutions-super-premium-collection",
      "over_rrp": false,
@@ -849,7 +849,7 @@
     },
     {
      "title": "Pokemon TCG: Scarlet & Violet - Surging Sparks - Booster Box",
-     "price": 270.48,
+     "price": 270.86,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-scarlet-violet-surging-sparks-booster-box",
      "over_rrp": true,
@@ -858,7 +858,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Ditto Premium Collection - 30th Celebration",
-     "price": 75.13,
+     "price": 75.23,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-ditto-premium-collection-30th-celebration",
      "over_rrp": true,
@@ -867,7 +867,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Figure Collection Mew 30th Celebration",
-     "price": 75.13,
+     "price": 75.23,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-figure-collection-mew-30th-celebration",
      "over_rrp": true,
@@ -876,7 +876,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Figure Collection Mewtwo 30th Celebration",
-     "price": 75.13,
+     "price": 75.23,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-figure-collection-mewtwo-30th-celebration",
      "over_rrp": true,
@@ -885,7 +885,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Mega Evolution Pitch Black - Booster Box",
-     "price": 214.67,
+     "price": 214.97,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-mega-evolution-pitch-black-booster-box",
      "over_rrp": true,
@@ -894,7 +894,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Mega Greninja ex Premium Collection",
-     "price": 64.39,
+     "price": 64.48,
      "available": true,
      "url": "https://zatu.com/products/pokemon-tcg-mega-greninja-ex-premium-collection",
      "over_rrp": false,
@@ -5539,7 +5539,7 @@
     },
     {
      "title": "Pok\u00e9mon 30th Celebration Elite Trainer Box \u2014 Pok\u00e9mon Center Exclusive",
-     "price": 319.0,
+     "price": 320.0,
      "available": false,
      "url": "https://evolvault.com/products/pokemon-30th-celebration-pokemon-center-etb",
      "over_rrp": true,
