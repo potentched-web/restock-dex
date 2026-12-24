@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:29:08+00:00",
+ "updated": "2026-12-24T15:34:08+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.0457
+   "uptime": 0.0448
   },
   {
    "name": "Double Sleeved",
@@ -144,7 +144,7 @@
      "url": "https://magicmadhouse.co.uk/pokemon/pokemon-sealed-product?sort=newest"
     }
    ],
-   "uptime": 0.9834
+   "uptime": 0.9837
   },
   {
    "name": "Total Cards",
@@ -523,7 +523,7 @@
      "url": "https://www.firestormgames.co.uk/card-games/pokemon-tcg-cards"
     }
    ],
-   "uptime": 0.9896
+   "uptime": 0.9898
   },
   {
    "name": "Zatu Games",
