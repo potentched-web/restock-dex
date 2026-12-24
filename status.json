@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:09:10+00:00",
+ "updated": "2026-12-24T15:14:08+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.0496
+   "uptime": 0.0486
   },
   {
    "name": "Double Sleeved",
@@ -144,7 +144,7 @@
      "url": "https://magicmadhouse.co.uk/pokemon/pokemon-sealed-product?sort=newest"
     }
    ],
-   "uptime": 0.982
+   "uptime": 0.9824
   },
   {
    "name": "Total Cards",
@@ -523,7 +523,7 @@
      "url": "https://www.firestormgames.co.uk/card-games/pokemon-tcg-cards"
     }
    ],
-   "uptime": 0.9888
+   "uptime": 0.989
   },
   {
    "name": "Zatu Games",
@@ -5170,7 +5170,7 @@
     {
      "title": "Pok\u00e9mon TCG: Pitch Black - SEALED Booster Bundle Case (25 Bundles)",
      "price": 950.0,
-     "available": true,
+     "available": false,
      "url": "https://iconic-tcg.com/products/pokemon-tcg-pitch-black-sealed-booster-bundle-case-25-bundles",
      "over_rrp": true,
      "rrp": 24.99,
