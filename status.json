@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:15:29+00:00",
+ "updated": "2026-12-25T20:02:51+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.0185
+   "uptime": 0.0181
   },
   {
    "name": "Double Sleeved",
@@ -144,7 +144,7 @@
      "url": "https://magicmadhouse.co.uk/pokemon/pokemon-sealed-product?sort=newest"
     }
    ],
-   "uptime": 0.9932
+   "uptime": 0.9933
   },
   {
    "name": "Total Cards",
@@ -523,7 +523,7 @@
      "url": "https://www.firestormgames.co.uk/card-games/pokemon-tcg-cards"
     }
    ],
-   "uptime": 0.9956
+   "uptime": 0.9957
   },
   {
    "name": "Zatu Games",
@@ -3821,7 +3821,7 @@
     {
      "title": "Scarlet & Violet: Stellar Crown Elite Trainer Box",
      "price": 153.95,
-     "available": true,
+     "available": false,
      "url": "https://poke-collect.com/products/scarlet-violet-stellar-crown-elite-trainer-box",
      "over_rrp": true,
      "rrp": 49.99,
