@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:56:41+00:00",
+ "updated": "2026-12-26T04:01:40+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.0109
+   "uptime": 0.0107
   },
   {
    "name": "Double Sleeved",
@@ -144,7 +144,7 @@
      "url": "https://magicmadhouse.co.uk/pokemon/pokemon-sealed-product?sort=newest"
     }
    ],
-   "uptime": 0.9959
+   "uptime": 0.996
   },
   {
    "name": "Total Cards",
