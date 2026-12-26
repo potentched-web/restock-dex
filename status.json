@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:11:41+00:00",
+ "updated": "2026-12-26T10:27:27+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.0103
+   "uptime": 0.0101
   },
   {
    "name": "Double Sleeved",
@@ -144,7 +144,7 @@
      "url": "https://magicmadhouse.co.uk/pokemon/pokemon-sealed-product?sort=newest"
     }
    ],
-   "uptime": 0.9962
+   "uptime": 0.9963
   },
   {
    "name": "Total Cards",
@@ -2278,7 +2278,7 @@
     },
     {
      "title": "Pokemon TCG: Pitch Black Booster Bundle",
-     "price": 44.99,
+     "price": 39.99,
      "available": true,
      "url": "https://tcgparadise.co.uk/products/pokemon-tcg-pitch-black-booster-bundle",
      "over_rrp": true,
@@ -3586,7 +3586,7 @@
    "items": [
     {
      "title": "Celebrations Elite Trainer Box",
-     "price": 304.95,
+     "price": 307.95,
      "available": false,
      "url": "https://poke-collect.com/products/celebrations-elite-trainer-box",
      "over_rrp": true,
@@ -3613,7 +3613,7 @@
     },
     {
      "title": "Mega Evolution: Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 354.95,
+     "price": 361.95,
      "available": false,
      "url": "https://poke-collect.com/products/mega-evolution-ascended-heroes-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -3622,7 +3622,7 @@
     },
     {
      "title": "Mega Evolution: Chaos Rising Pokemon Center Elite Trainer Box",
-     "price": 118.95,
+     "price": 119.95,
      "available": false,
      "url": "https://poke-collect.com/products/mega-evolution-chaos-rising-pokemon-center-elite-trainer-box",
      "over_rrp": true,
@@ -3631,7 +3631,7 @@
     },
     {
      "title": "Mega Evolution: Delta Reign Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 157.95,
+     "price": 159.95,
      "available": false,
      "url": "https://poke-collect.com/products/mega-evolution-delta-reign-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -3748,7 +3748,7 @@
     },
     {
      "title": "Scarlet & Violet: Black Bolt Elite Trainer Box",
-     "price": 169.95,
+     "price": 167.95,
      "available": true,
      "url": "https://poke-collect.com/products/scarlet-violet-black-bolt-elite-trainer-box",
      "over_rrp": true,
@@ -3766,7 +3766,7 @@
     },
     {
      "title": "Scarlet & Violet: Destined Rivals Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 387.95,
+     "price": 389.95,
      "available": false,
      "url": "https://poke-collect.com/products/scarlet-violet-destined-rivals-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -3775,7 +3775,7 @@
     },
     {
      "title": "Scarlet & Violet: Journey Together Elite Trainer Box",
-     "price": 144.95,
+     "price": 143.95,
      "available": true,
      "url": "https://poke-collect.com/products/scarlet-violet-journey-together-elite-trainer-box",
      "over_rrp": true,
@@ -3838,7 +3838,7 @@
     },
     {
      "title": "Scarlet & Violet: Twilight Masquerade Elite Trainer Box",
-     "price": 112.95,
+     "price": 114.95,
      "available": true,
      "url": "https://poke-collect.com/products/scarlet-violet-twilight-masquerade-elite-trainer-box",
      "over_rrp": true,
@@ -3847,7 +3847,7 @@
     },
     {
      "title": "Scarlet & Violet: White Flare Elite Trainer Box",
-     "price": 156.95,
+     "price": 158.95,
      "available": true,
      "url": "https://poke-collect.com/products/scarlet-violet-white-flare-elite-trainer-box",
      "over_rrp": true,
@@ -3883,7 +3883,7 @@
     },
     {
      "title": "Sword & Shield: Brilliant Stars Elite Trainer Box",
-     "price": 184.95,
+     "price": 185.95,
      "available": false,
      "url": "https://poke-collect.com/products/sword-shield-brilliant-stars-elite-trainer-box",
      "over_rrp": true,
@@ -3892,7 +3892,7 @@
     },
     {
      "title": "Sword & Shield: Fusion Strike Elite Trainer Box",
-     "price": 300.95,
+     "price": 304.95,
      "available": false,
      "url": "https://poke-collect.com/products/sword-shield-fusion-strike-elite-trainer-box",
      "over_rrp": true,
