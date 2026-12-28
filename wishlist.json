@@ -1,5 +1,14 @@
 [
   {
+    "name": "Valentine Valentine's Box",
+    "match": [
+      "valentine",
+      "valentine"
+    ],
+    "max": null,
+    "rrp_status": "unknown"
+  },
+  {
     "name": "Delta Reign Elite Trainer Box",
     "match": [
       "delta reign",
