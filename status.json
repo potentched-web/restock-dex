@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:17:24+00:00",
+ "updated": "2026-12-29T17:22:25+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -113,7 +113,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.2267
+   "uptime": 0.2222
   },
   {
    "name": "Double Sleeved",
@@ -122,7 +122,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.986
+   "uptime": 0.9863
   },
   {
    "name": "Magic Madhouse",
@@ -492,7 +492,7 @@
      "cart": "https://www.totalcards.net/cart/68366738391421:1"
     }
    ],
-   "uptime": 0.986
+   "uptime": 0.9863
   },
   {
    "name": "Firestorm Games",
@@ -880,7 +880,7 @@
      "cart": "https://zatu.com/cart/56945083056506:1"
     }
    ],
-   "uptime": 0.986
+   "uptime": 0.9863
   },
   {
    "name": "Hokey Poke Games",
@@ -980,7 +980,7 @@
      "cart": "https://hokeypokegames.co.uk/cart/54634059956571:1"
     }
    ],
-   "uptime": 0.9878
+   "uptime": 0.988
   },
   {
    "name": "Collectors Edge",
@@ -1152,7 +1152,7 @@
      "cart": "https://collectorsedge.co.uk/cart/52485934055763:1"
     }
    ],
-   "uptime": 0.986
+   "uptime": 0.9863
   },
   {
    "name": "The Dice Dungeon",
@@ -1675,7 +1675,7 @@
      "cart": "https://thedicedungeon.co.uk/cart/56594268324219:1"
     }
    ],
-   "uptime": 0.986
+   "uptime": 0.9863
   },
   {
    "name": "Packrat",
@@ -1948,7 +1948,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9894
+   "uptime": 0.9896
   },
   {
    "name": "TCG Paradise",
@@ -2273,7 +2273,7 @@
      "cart": "https://tcgparadise.co.uk/cart/56721202151769:1"
     }
    ],
-   "uptime": 0.986
+   "uptime": 0.9863
   },
   {
    "name": "TCGora",
@@ -3490,7 +3490,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9878
+   "uptime": 0.988
   },
   {
    "name": "Poke Collect",
@@ -3824,7 +3824,7 @@
      "cart": "https://poke-collect.com/cart/58695633797303:1"
     }
    ],
-   "uptime": 0.9878
+   "uptime": 0.988
   },
   {
    "name": "Card Cavern",
@@ -3992,7 +3992,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.986
+   "uptime": 0.9863
   },
   {
    "name": "The Card Vault",
@@ -4308,7 +4308,7 @@
      "cart": "https://thecardvault.co.uk/cart/47536877502702:1"
     }
    ],
-   "uptime": 0.988
+   "uptime": 0.9882
   },
   {
    "name": "Iconic TCG",
@@ -5434,7 +5434,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9878
+   "uptime": 0.988
   },
   {
    "name": "Evolvault",
@@ -5759,7 +5759,7 @@
      "cart": "https://evolvault.com/cart/52921980420426:1"
     }
    ],
-   "uptime": 0.986
+   "uptime": 0.9863
   },
   {
    "name": "Hobby Addicts",
@@ -6957,7 +6957,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.986
+   "uptime": 0.9863
   },
   {
    "name": "Hoodlums UK",
@@ -7372,7 +7372,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9878
+   "uptime": 0.988
   },
   {
    "name": "The TCG Shop",
@@ -7454,7 +7454,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/60224672661888:1"
     }
    ],
-   "uptime": 0.986
+   "uptime": 0.9863
   },
   {
    "name": "120HP",
@@ -8166,7 +8166,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.986
+   "uptime": 0.9863
   },
   {
    "name": "JET Cards",
@@ -8239,7 +8239,7 @@
      "cart": "https://jetcards.uk/cart/68398387626365:1"
     }
    ],
-   "uptime": 0.9878
+   "uptime": 0.988
   },
   {
    "name": "Berry Brand Supply TCG",
@@ -8312,7 +8312,7 @@
      "cart": "https://www.bbstcg.co.uk/cart/57169842471290:1"
     }
    ],
-   "uptime": 0.986
+   "uptime": 0.9863
   },
   {
    "name": "Monster Card Corner",
@@ -9609,7 +9609,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.986
+   "uptime": 0.9863
   },
   {
    "name": "Mystic Games",
@@ -10005,7 +10005,7 @@
      "cart": "https://www.japan2uk.com/cart/68595307217287:1"
     }
    ],
-   "uptime": 0.986
+   "uptime": 0.9863
   },
   {
    "name": "Asmodee UK",
