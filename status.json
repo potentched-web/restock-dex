@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:05:44+00:00",
+ "updated": "2026-12-29T23:10:44+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -109,7 +109,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.3477
+   "uptime": 0.3607
   },
   {
    "name": "Double Sleeved",
@@ -118,7 +118,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9888
+   "uptime": 0.989
   },
   {
    "name": "Magic Madhouse",
@@ -488,7 +488,7 @@
      "cart": "https://www.totalcards.net/cart/68366738391421:1"
     }
    ],
-   "uptime": 0.9888
+   "uptime": 0.989
   },
   {
    "name": "Firestorm Games",
@@ -876,7 +876,7 @@
      "cart": "https://zatu.com/cart/56945083056506:1"
     }
    ],
-   "uptime": 0.9888
+   "uptime": 0.989
   },
   {
    "name": "Hokey Poke Games",
@@ -976,7 +976,7 @@
      "cart": "https://hokeypokegames.co.uk/cart/54634059956571:1"
     }
    ],
-   "uptime": 0.99
+   "uptime": 0.9902
   },
   {
    "name": "Collectors Edge",
@@ -1148,7 +1148,7 @@
      "cart": "https://collectorsedge.co.uk/cart/52485934055763:1"
     }
    ],
-   "uptime": 0.9888
+   "uptime": 0.989
   },
   {
    "name": "The Dice Dungeon",
@@ -1671,7 +1671,7 @@
      "cart": "https://thedicedungeon.co.uk/cart/56594268324219:1"
     }
    ],
-   "uptime": 0.9888
+   "uptime": 0.989
   },
   {
    "name": "Packrat",
@@ -1944,7 +1944,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9916
+   "uptime": 0.9918
   },
   {
    "name": "TCG Paradise",
@@ -2269,7 +2269,7 @@
      "cart": "https://tcgparadise.co.uk/cart/56721202151769:1"
     }
    ],
-   "uptime": 0.9888
+   "uptime": 0.989
   },
   {
    "name": "TCGora",
@@ -2722,7 +2722,7 @@
     },
     {
      "title": "Pokemon - Scarlet & Violet - Black Bolt - Elite Trainer Box",
-     "price": 224.0,
+     "price": 225.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-scarlet-violet-black-bolt-elite-trainer-box",
      "over_rrp": true,
@@ -2794,7 +2794,7 @@
     },
     {
      "title": "Pokemon Center Hiroshima - Special Collection Box",
-     "price": 224.0,
+     "price": 225.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-special-box-set-hiroshima",
      "over_rrp": false,
@@ -2884,7 +2884,7 @@
     },
     {
      "title": "Pokemon TCG: Scarlet & Violet 9 \u2013 Journey Together - Elite Trainer Box (CASE OF 10)",
-     "price": 896.0,
+     "price": 897.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-scarlet-violet-9-journey-together-etb-case",
      "over_rrp": true,
@@ -2902,7 +2902,7 @@
     },
     {
      "title": "Pok\u00e9mon - Prismatic Evolutions Booster Bundle Master Case (60 bundles)",
-     "price": 8960.0,
+     "price": 8962.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-prismatic-evolutions-booster-bundle-master-case-60-bundles",
      "over_rrp": true,
@@ -3181,7 +3181,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Mega Lucario ex Figure Collection -  Sealed Case of 6",
-     "price": 448.0,
+     "price": 449.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-mega-lucario-ex-figure-collection-sealed-case-of-6",
      "over_rrp": true,
@@ -3235,7 +3235,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Scarlet & Violet 10.5 - Black Bolt - Booster Bundle CDU (10)",
-     "price": 672.0,
+     "price": 673.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-scarlet-violet-10-5-black-bolt-boosterbundle-cdu",
      "over_rrp": true,
@@ -3253,7 +3253,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Scarlet & Violet 10.5 - White Flare - Booster Bundle CDU (10)",
-     "price": 672.0,
+     "price": 673.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-scarlet-violet-10-5-white-flare-booster-bundle-cdu-10",
      "over_rrp": true,
@@ -3271,7 +3271,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Scarlet & Violet 3.5: 151 \u2013 Full Booster Bundle Display",
-     "price": 2987.0,
+     "price": 2988.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-scarlet-violet-3-5-151-full-booster-bundle-display",
      "over_rrp": true,
@@ -3361,7 +3361,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG: Scarlet & Violet-Paldea Evolved Booster Display Box (36 Packs)",
-     "price": 560.0,
+     "price": 561.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/pokemon-tcg-scarlet-violet-paldea-evolved-booster-display-box-36-packs",
      "over_rrp": true,
@@ -3460,7 +3460,7 @@
     },
     {
      "title": "Scarlet & Violet\u2014White Flare Pok\u00e9mon Center Elite Trainer Box",
-     "price": 224.0,
+     "price": 225.0,
      "available": false,
      "url": "https://pixel-hub.co.uk/products/scarlet-violet-white-flare-pokemon-center-elite-trainer-box",
      "over_rrp": true,
@@ -3486,7 +3486,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.99
+   "uptime": 0.9902
   },
   {
    "name": "Poke Collect",
@@ -3820,7 +3820,7 @@
      "cart": "https://poke-collect.com/cart/58695633797303:1"
     }
    ],
-   "uptime": 0.99
+   "uptime": 0.9902
   },
   {
    "name": "Card Cavern",
@@ -3983,7 +3983,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9888
+   "uptime": 0.989
   },
   {
    "name": "The Card Vault",
@@ -4299,7 +4299,7 @@
      "cart": "https://thecardvault.co.uk/cart/47536877502702:1"
     }
    ],
-   "uptime": 0.9902
+   "uptime": 0.9904
   },
   {
    "name": "Iconic TCG",
@@ -5425,7 +5425,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.99
+   "uptime": 0.9902
   },
   {
    "name": "Evolvault",
@@ -5750,7 +5750,7 @@
      "cart": "https://evolvault.com/cart/52921980420426:1"
     }
    ],
-   "uptime": 0.9888
+   "uptime": 0.989
   },
   {
    "name": "Hobby Addicts",
@@ -6948,7 +6948,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9888
+   "uptime": 0.989
   },
   {
    "name": "Hoodlums UK",
@@ -7363,7 +7363,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.99
+   "uptime": 0.9902
   },
   {
    "name": "The TCG Shop",
@@ -7445,7 +7445,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/60224672661888:1"
     }
    ],
-   "uptime": 0.9888
+   "uptime": 0.989
   },
   {
    "name": "120HP",
@@ -8157,7 +8157,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9888
+   "uptime": 0.989
   },
   {
    "name": "JET Cards",
@@ -8230,7 +8230,7 @@
      "cart": "https://jetcards.uk/cart/68398387626365:1"
     }
    ],
-   "uptime": 0.99
+   "uptime": 0.9902
   },
   {
    "name": "Berry Brand Supply TCG",
@@ -8303,7 +8303,7 @@
      "cart": "https://www.bbstcg.co.uk/cart/57169842471290:1"
     }
    ],
-   "uptime": 0.9888
+   "uptime": 0.989
   },
   {
    "name": "Monster Card Corner",
@@ -9600,7 +9600,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9888
+   "uptime": 0.989
   },
   {
    "name": "Mystic Games",
@@ -9996,7 +9996,7 @@
      "cart": "https://www.japan2uk.com/cart/68595307217287:1"
     }
    ],
-   "uptime": 0.9888
+   "uptime": 0.989
   },
   {
    "name": "Asmodee UK",
