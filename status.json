@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T10:44:01+00:00",
+ "updated": "2026-12-30T17:29:31+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
    "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon",
    "skip": null,
-   "error": "HTTP Error 403: Forbidden",
+   "error": null,
    "mode": "page",
    "items": [
     {
@@ -54,6 +54,10 @@
     },
     {
      "title": "Pokemon Mega Evolution Chaos Rising Premium Checklane Blister Set of Two",
+     "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
+    },
+    {
+     "title": "Pokemon Mega Evolution Delta Reign Booster Box (36 Packs)",
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     },
     {
@@ -109,7 +113,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.2409
+   "uptime": 0.2561
   },
   {
    "name": "Double Sleeved",
@@ -118,7 +122,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9928
+   "uptime": 0.9929
   },
   {
    "name": "Magic Madhouse",
@@ -346,7 +350,7 @@
     {
      "title": "Pokemon - Pok\u00e9Kyun Collection - Flab\u00e9b\u00e9 - 021/032 (First Edition)",
      "price": 5.79,
-     "available": true,
+     "available": false,
      "url": "https://www.totalcards.net/products/pokemon-pokekyun-collection-flabebe-021-032",
      "over_rrp": false,
      "rrp": null,
@@ -443,15 +447,6 @@
      "cart": "https://www.totalcards.net/cart/68333817397629:1"
     },
     {
-     "title": "Pokemon - Theme Deck & Blisters Exclusives - Oddish - 001/094",
-     "price": 1.63,
-     "available": true,
-     "url": "https://www.totalcards.net/products/pokemon-theme-deck-blisters-exclusives-oddish-001-094",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://www.totalcards.net/cart/59207390790013:1"
-    },
-    {
      "title": "Pokemon - Theme Deck & Blisters Exclusives - Ralts - 058/132",
      "price": 1.63,
      "available": false,
@@ -488,7 +483,7 @@
      "cart": "https://www.totalcards.net/cart/68366738391421:1"
     }
    ],
-   "uptime": 0.9928
+   "uptime": 0.9929
   },
   {
    "name": "Firestorm Games",
@@ -885,7 +880,7 @@
      "cart": "https://zatu.com/cart/56945083056506:1"
     }
    ],
-   "uptime": 0.9928
+   "uptime": 0.9929
   },
   {
    "name": "Hokey Poke Games",
@@ -985,7 +980,7 @@
      "cart": "https://hokeypokegames.co.uk/cart/54634059956571:1"
     }
    ],
-   "uptime": 0.9934
+   "uptime": 0.9935
   },
   {
    "name": "Collectors Edge",
@@ -1148,7 +1143,7 @@
      "cart": "https://collectorsedge.co.uk/cart/52485934055763:1"
     }
    ],
-   "uptime": 0.9928
+   "uptime": 0.9929
   },
   {
    "name": "The Dice Dungeon",
@@ -1671,7 +1666,7 @@
      "cart": "https://thedicedungeon.co.uk/cart/56594268324219:1"
     }
    ],
-   "uptime": 0.9928
+   "uptime": 0.9929
   },
   {
    "name": "Packrat",
@@ -1944,7 +1939,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9942
+   "uptime": 0.9943
   },
   {
    "name": "TCG Paradise",
@@ -2269,7 +2264,7 @@
      "cart": "https://tcgparadise.co.uk/cart/56721202151769:1"
     }
    ],
-   "uptime": 0.9928
+   "uptime": 0.9929
   },
   {
    "name": "TCGora",
@@ -3486,7 +3481,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9934
+   "uptime": 0.9935
   },
   {
    "name": "Poke Collect",
@@ -3820,7 +3815,7 @@
      "cart": "https://poke-collect.com/cart/58695633797303:1"
     }
    ],
-   "uptime": 0.9934
+   "uptime": 0.9935
   },
   {
    "name": "Card Cavern",
@@ -3828,12 +3823,7 @@
    "skip": null,
    "error": null,
    "mode": "page",
-   "items": [
-    {
-     "title": "Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
-     "url": "https://cardcavern.co.uk/"
-    }
-   ],
+   "items": [],
    "uptime": 0.9976
   },
   {
@@ -3988,7 +3978,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9928
+   "uptime": 0.9929
   },
   {
    "name": "The Card Vault",
@@ -4178,15 +4168,6 @@
      "cart": "https://thecardvault.co.uk/cart/49366191374574:1"
     },
     {
-     "title": "Pokemon TCG - Mega Evolution - Lumiose City Mini Tin",
-     "price": 12.95,
-     "available": true,
-     "url": "https://thecardvault.co.uk/products/pokemon-tcg-mega-evolution-lumiose-city-mini-tin",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://thecardvault.co.uk/cart/48116787937518:1"
-    },
-    {
      "title": "Pokemon TCG - Mega Evolution - Phantasmal Flames - Booster Box (36x Packs)",
      "price": 154.25,
      "available": false,
@@ -4198,7 +4179,7 @@
     {
      "title": "Pokemon TCG - Mega Forces Tin (Assorted)",
      "price": 21.95,
-     "available": false,
+     "available": true,
      "url": "https://thecardvault.co.uk/products/pokemon-tcg-mega-forces-tin-assorted",
      "over_rrp": false,
      "rrp": null,
@@ -4304,7 +4285,7 @@
      "cart": "https://thecardvault.co.uk/cart/47536877502702:1"
     }
    ],
-   "uptime": 0.9935
+   "uptime": 0.9936
   },
   {
    "name": "Iconic TCG",
@@ -5430,7 +5411,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9934
+   "uptime": 0.9935
   },
   {
    "name": "Evolvault",
@@ -5755,7 +5736,7 @@
      "cart": "https://evolvault.com/cart/52921980420426:1"
     }
    ],
-   "uptime": 0.9928
+   "uptime": 0.9929
   },
   {
    "name": "Hobby Addicts",
@@ -6953,7 +6934,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9928
+   "uptime": 0.9929
   },
   {
    "name": "Hoodlums UK",
@@ -7368,7 +7349,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9934
+   "uptime": 0.9935
   },
   {
    "name": "The TCG Shop",
@@ -7450,7 +7431,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/60224672661888:1"
     }
    ],
-   "uptime": 0.9928
+   "uptime": 0.9929
   },
   {
    "name": "120HP",
@@ -8162,7 +8143,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9928
+   "uptime": 0.9929
   },
   {
    "name": "JET Cards",
@@ -8235,7 +8216,7 @@
      "cart": "https://jetcards.uk/cart/68398387626365:1"
     }
    ],
-   "uptime": 0.9934
+   "uptime": 0.9935
   },
   {
    "name": "Berry Brand Supply TCG",
@@ -8308,7 +8289,7 @@
      "cart": "https://www.bbstcg.co.uk/cart/57169842471290:1"
     }
    ],
-   "uptime": 0.9928
+   "uptime": 0.9929
   },
   {
    "name": "Monster Card Corner",
@@ -9605,7 +9586,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9928
+   "uptime": 0.9929
   },
   {
    "name": "Mystic Games",
@@ -10001,7 +9982,7 @@
      "cart": "https://www.japan2uk.com/cart/68595307217287:1"
     }
    ],
-   "uptime": 0.9928
+   "uptime": 0.9929
   },
   {
    "name": "Asmodee UK",
@@ -10257,6 +10238,18 @@
   }
  ],
  "alerts": [
+  {
+   "time": "2026-12-30T17:29:31+00:00",
+   "site": "Chaos Cards",
+   "text": "New on page: Pokemon Mega Evolution Delta Reign Booster Box (36 Packs)",
+   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
+  },
+  {
+   "time": "2026-12-30T17:29:31+00:00",
+   "site": "The Card Vault",
+   "text": "BACK IN STOCK: Pokemon TCG - Mega Forces Tin (Assorted) \u00a321.95",
+   "url": "https://thecardvault.co.uk/cart/49738114105582:1"
+  },
   {
    "time": "2026-12-30T09:59:04+00:00",
    "site": "Zatu Games",
@@ -10844,18 +10837,6 @@
    "site": "Zatu Games",
    "text": "NEW: Pok\u00e9mon TCG: Mega Greninja ex Premium Collection \u00a359.99",
    "url": "https://zatu.com/cart/56945083056506:1"
-  },
-  {
-   "time": "2026-12-17T15:21:27+00:00",
-   "site": "The Card Vault",
-   "text": "BACK IN STOCK: Pokemon TCG - Mega Evolution - First Partner Illustration Collection - Series 3 \u00a324.95",
-   "url": "https://thecardvault.co.uk/cart/49366191374574:1"
-  },
-  {
-   "time": "2026-12-17T15:21:27+00:00",
-   "site": "The Card Vault",
-   "text": "BACK IN STOCK: Pokemon TCG - Mega Evolution - First Partner Illustration Collection - Series 2 \u00a324.95",
-   "url": "https://thecardvault.co.uk/cart/48169855844590:1"
   }
  ],
  "wishlist": [
