@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:59:31+00:00",
+ "updated": "2026-12-30T18:04:32+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -113,7 +113,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.341
+   "uptime": 0.3542
   },
   {
    "name": "Double Sleeved",
@@ -122,7 +122,7 @@
    "error": null,
    "mode": "shopify",
    "items": [],
-   "uptime": 0.9935
+   "uptime": 0.9936
   },
   {
    "name": "Magic Madhouse",
@@ -483,7 +483,7 @@
      "cart": "https://www.totalcards.net/cart/68366738391421:1"
     }
    ],
-   "uptime": 0.9935
+   "uptime": 0.9936
   },
   {
    "name": "Firestorm Games",
@@ -880,7 +880,7 @@
      "cart": "https://zatu.com/cart/56945083056506:1"
     }
    ],
-   "uptime": 0.9935
+   "uptime": 0.9936
   },
   {
    "name": "Hokey Poke Games",
@@ -980,7 +980,7 @@
      "cart": "https://hokeypokegames.co.uk/cart/54634059956571:1"
     }
    ],
-   "uptime": 0.9941
+   "uptime": 0.9942
   },
   {
    "name": "Collectors Edge",
@@ -1143,7 +1143,7 @@
      "cart": "https://collectorsedge.co.uk/cart/52485934055763:1"
     }
    ],
-   "uptime": 0.9935
+   "uptime": 0.9936
   },
   {
    "name": "The Dice Dungeon",
@@ -1666,7 +1666,7 @@
      "cart": "https://thedicedungeon.co.uk/cart/56594268324219:1"
     }
    ],
-   "uptime": 0.9935
+   "uptime": 0.9936
   },
   {
    "name": "Packrat",
@@ -1939,7 +1939,7 @@
      "cart": "https://titancards.co.uk/cart/47740741189962:1"
     }
    ],
-   "uptime": 0.9949
+   "uptime": 0.995
   },
   {
    "name": "TCG Paradise",
@@ -2264,7 +2264,7 @@
      "cart": "https://tcgparadise.co.uk/cart/56721202151769:1"
     }
    ],
-   "uptime": 0.9935
+   "uptime": 0.9936
   },
   {
    "name": "TCGora",
@@ -3481,7 +3481,7 @@
      "cart": "https://pixel-hub.co.uk/cart/50345983607126:1"
     }
    ],
-   "uptime": 0.9941
+   "uptime": 0.9942
   },
   {
    "name": "Poke Collect",
@@ -3815,7 +3815,7 @@
      "cart": "https://poke-collect.com/cart/58695633797303:1"
     }
    ],
-   "uptime": 0.9941
+   "uptime": 0.9942
   },
   {
    "name": "Card Cavern",
@@ -3978,7 +3978,7 @@
      "cart": "https://dicecupcafe.co.uk/cart/44953872367830:1"
     }
    ],
-   "uptime": 0.9935
+   "uptime": 0.9936
   },
   {
    "name": "The Card Vault",
@@ -4161,7 +4161,7 @@
     {
      "title": "Pokemon TCG - Mega Evolution - First Partner Illustration Collection - Series 3",
      "price": 24.95,
-     "available": true,
+     "available": false,
      "url": "https://thecardvault.co.uk/products/pokemon-tcg-mega-evolution-first-partner-illustration-collection-series-3",
      "over_rrp": false,
      "rrp": null,
@@ -4285,7 +4285,7 @@
      "cart": "https://thecardvault.co.uk/cart/47536877502702:1"
     }
    ],
-   "uptime": 0.9942
+   "uptime": 0.9943
   },
   {
    "name": "Iconic TCG",
@@ -5411,7 +5411,7 @@
      "cart": "https://iconic-tcg.com/cart/58394758185292:1"
     }
    ],
-   "uptime": 0.9941
+   "uptime": 0.9942
   },
   {
    "name": "Evolvault",
@@ -5736,7 +5736,7 @@
      "cart": "https://evolvault.com/cart/52921980420426:1"
     }
    ],
-   "uptime": 0.9935
+   "uptime": 0.9936
   },
   {
    "name": "Hobby Addicts",
@@ -6934,7 +6934,7 @@
      "cart": "https://www.hobby-addicts.com/cart/51780470964531:1"
     }
    ],
-   "uptime": 0.9935
+   "uptime": 0.9936
   },
   {
    "name": "Hoodlums UK",
@@ -7349,7 +7349,7 @@
      "cart": "https://hoodlumsuk.com/cart/57569510621449:1"
     }
    ],
-   "uptime": 0.9941
+   "uptime": 0.9942
   },
   {
    "name": "The TCG Shop",
@@ -7431,7 +7431,7 @@
      "cart": "https://www.thetcgshop.co.uk/cart/60224672661888:1"
     }
    ],
-   "uptime": 0.9935
+   "uptime": 0.9936
   },
   {
    "name": "120HP",
@@ -8143,7 +8143,7 @@
      "cart": "https://www.120hp.co.uk/cart/55154231673207:1"
     }
    ],
-   "uptime": 0.9935
+   "uptime": 0.9936
   },
   {
    "name": "JET Cards",
@@ -8216,7 +8216,7 @@
      "cart": "https://jetcards.uk/cart/68398387626365:1"
     }
    ],
-   "uptime": 0.9941
+   "uptime": 0.9942
   },
   {
    "name": "Berry Brand Supply TCG",
@@ -8289,7 +8289,7 @@
      "cart": "https://www.bbstcg.co.uk/cart/57169842471290:1"
     }
    ],
-   "uptime": 0.9935
+   "uptime": 0.9936
   },
   {
    "name": "Monster Card Corner",
@@ -8759,7 +8759,7 @@
     },
     {
      "title": "Pokemon TCG - Mega Evolution - Delta Reign - Booster Box (Pre-Order)",
-     "price": 225.0,
+     "price": 226.0,
      "available": false,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-delta-reign-booster-box",
      "over_rrp": true,
@@ -9011,7 +9011,7 @@
     },
     {
      "title": "Pok\u00e9mon TCG - Mega Charizard X EX Ultra Premium Collection",
-     "price": 225.0,
+     "price": 226.0,
      "available": false,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-mega-charizard-x-ex-ultra-premium-collection",
      "over_rrp": true,
@@ -9586,7 +9586,7 @@
      "cart": "https://monstercardcorner.co.uk/cart/54833569595736:1"
     }
    ],
-   "uptime": 0.9935
+   "uptime": 0.9936
   },
   {
    "name": "Mystic Games",
@@ -9982,7 +9982,7 @@
      "cart": "https://www.japan2uk.com/cart/68595307217287:1"
     }
    ],
-   "uptime": 0.9935
+   "uptime": 0.9936
   },
   {
    "name": "Asmodee UK",
