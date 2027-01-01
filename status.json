@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:36:25+00:00",
+ "updated": "2027-01-01T12:41:25+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.3854
+   "uptime": 0.3777
   },
   {
    "name": "Double Sleeved",
