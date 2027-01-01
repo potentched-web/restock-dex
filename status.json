@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T00:23:12+00:00",
+ "updated": "2027-01-01T04:00:09+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
    "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon",
    "skip": null,
-   "error": "HTTP Error 403: Forbidden",
+   "error": null,
    "mode": "page",
    "items": [
     {
@@ -65,10 +65,6 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     },
     {
-     "title": "Pokemon Mega Evolution Delta Reign Booster Bundle",
-     "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
-    },
-    {
      "title": "Pokemon Mega Evolution Flowing Fists 3 Pack Blister Wimpod",
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     },
@@ -121,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.2876
+   "uptime": 0.3018
   },
   {
    "name": "Double Sleeved",
@@ -672,15 +668,6 @@
      "cart": "https://zatu.com/cart/56783221752186:1"
     },
     {
-     "title": "Pokemon TCG: Mega Charizard Ultra-Premium Collection",
-     "price": 234.68,
-     "available": true,
-     "url": "https://zatu.com/products/pokemon-tcg-mega-charizard-ultra-premium-collection",
-     "over_rrp": true,
-     "rrp": 169.99,
-     "cart": "https://zatu.com/cart/56047090368890:1"
-    },
-    {
      "title": "Pokemon TCG: Mega Evolution - Booster Box",
      "price": 268.81,
      "available": true,
@@ -1115,13 +1102,31 @@
      "cart": "https://collectorsedge.co.uk/cart/55804840149331:1"
     },
     {
-     "title": "Pokemon | Sequential Set | Moltres, Articuno, Zapdos (30th Poster Collection) | Ace 9",
-     "price": 48.0,
+     "title": "Pokemon | 30th Celebration (Classic Collection) | Metagross | English 11/113 Ace 10",
+     "price": 26.0,
      "available": true,
-     "url": "https://collectorsedge.co.uk/products/pokemon-moltres-articuno-zapdos-30th-poster-collection-ace-9-sequential-set-1512764",
+     "url": "https://collectorsedge.co.uk/products/pokemon-30th-celebration-metagross-11-113-ace-10-1512740",
      "over_rrp": false,
      "rrp": null,
-     "cart": "https://collectorsedge.co.uk/cart/69312657064275:1"
+     "cart": "https://collectorsedge.co.uk/cart/69312679641427:1"
+    },
+    {
+     "title": "Pokemon | 30th Celebration (Classic Collection) | Shining Celebi | English 106/105 Ace 10",
+     "price": 44.0,
+     "available": true,
+     "url": "https://collectorsedge.co.uk/products/pokemon-30th-celebration-shining-celebi-106-105-ace-10-1605081",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://collectorsedge.co.uk/cart/69312710246739:1"
+    },
+    {
+     "title": "Pokemon | 30th Celebration (Classic Collection) | Sneasel | English 25/111 Ace 10",
+     "price": 28.0,
+     "available": true,
+     "url": "https://collectorsedge.co.uk/products/pokemon-30th-celebration-sneasel-25-111-ace-10-1608835",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://collectorsedge.co.uk/cart/69312758546771:1"
     },
     {
      "title": "Pok\u00e9mon Center: Destined Rivals - Elite Trainer Box",
@@ -3804,12 +3809,7 @@
    "skip": null,
    "error": null,
    "mode": "page",
-   "items": [
-    {
-     "title": "Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
-     "url": "https://cardcavern.co.uk/"
-    }
-   ],
+   "items": [],
    "uptime": 0.9976
   },
   {
@@ -8620,7 +8620,7 @@
     {
      "title": "Pokemon TCG - Ascended Heroes - Tin - Mega Feraligatr ex",
      "price": 76.0,
-     "available": true,
+     "available": false,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-ascended-heroes-tin-mega-feraligatr-ex",
      "over_rrp": false,
      "rrp": null,
@@ -10225,6 +10225,24 @@
  ],
  "alerts": [
   {
+   "time": "2027-01-01T04:00:09+00:00",
+   "site": "Collectors Edge",
+   "text": "NEW: Pokemon | 30th Celebration (Classic Collection) | Shining Celebi | English 106/105 Ace 10 \u00a344.00",
+   "url": "https://collectorsedge.co.uk/cart/69312710246739:1"
+  },
+  {
+   "time": "2027-01-01T04:00:09+00:00",
+   "site": "Collectors Edge",
+   "text": "NEW: Pokemon | 30th Celebration (Classic Collection) | Sneasel | English 25/111 Ace 10 \u00a328.00",
+   "url": "https://collectorsedge.co.uk/cart/69312758546771:1"
+  },
+  {
+   "time": "2027-01-01T04:00:09+00:00",
+   "site": "Collectors Edge",
+   "text": "NEW: Pokemon | 30th Celebration (Classic Collection) | Metagross | English 11/113 Ace 10 \u00a326.00",
+   "url": "https://collectorsedge.co.uk/cart/69312679641427:1"
+  },
+  {
    "time": "2026-12-31T23:38:14+00:00",
    "site": "Card Cavern",
    "text": "New on page: Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
@@ -10805,24 +10823,6 @@
    "site": "Chaos Cards",
    "text": "New on page: Pokemon Mega Evolution Delta Reign Premium Checklane Blister Delphox",
    "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
-  },
-  {
-   "time": "2026-12-17T19:49:01+00:00",
-   "site": "Chaos Cards",
-   "text": "New on page: Pokemon Mega Evolution Pitch Black Premium Checklane Blister Luxray",
-   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
-  },
-  {
-   "time": "2026-12-17T19:49:01+00:00",
-   "site": "Poke Collect",
-   "text": "NEW: Sword & Shield: Silver Tempest Elite Trainer Box \u00a3171.95 (over RRP)",
-   "url": "https://poke-collect.com/cart/58695633797303:1"
-  },
-  {
-   "time": "2026-12-17T19:49:01+00:00",
-   "site": "Poke Collect",
-   "text": "NEW: Sword & Shield: Brilliant Stars Elite Trainer Box \u00a3182.95 (over RRP)",
-   "url": "https://poke-collect.com/cart/58695632650423:1"
   }
  ],
  "wishlist": [
