@@ -639,7 +639,9 @@
   "mode": "shopify"
  },
  "Card Cavern": {
-  "lines": [],
+  "lines": [
+   "Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)"
+  ],
   "mode": "page"
  },
  "CardDeckr": {
@@ -4835,19 +4837,19 @@
    ],
    "58518366879927": [
     "Mega Evolution: Chaos Rising Pokemon Center Elite Trainer Box",
-    121.95,
+    122.95,
     false,
     "https://poke-collect.com/products/mega-evolution-chaos-rising-pokemon-center-elite-trainer-box"
    ],
    "58518366978231": [
     "Mega Evolution: Delta Reign Pokemon Center Elite Trainer Box (Exclusive)",
-    165.95,
+    166.95,
     false,
     "https://poke-collect.com/products/mega-evolution-delta-reign-pokemon-center-elite-trainer-box-exclusive"
    ],
    "58518367305911": [
     "Celebrations Elite Trainer Box",
-    320.95,
+    322.95,
     false,
     "https://poke-collect.com/products/celebrations-elite-trainer-box"
    ],
@@ -4865,13 +4867,13 @@
    ],
    "58518368190647": [
     "Mega Evolution: Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive)",
-    369.95,
+    365.95,
     false,
     "https://poke-collect.com/products/mega-evolution-ascended-heroes-pokemon-center-elite-trainer-box-exclusive"
    ],
    "58518368452791": [
     "Scarlet & Violet: Temporal Forces Elite Trainer Box [Walking Wake]",
-    148.95,
+    149.95,
     false,
     "https://poke-collect.com/products/scarlet-violet-temporal-forces-elite-trainer-box-walking-wake"
    ],
@@ -4889,7 +4891,7 @@
    ],
    "58518370451639": [
     "Pokemon GO Elite Trainer Box",
-    194.95,
+    197.95,
     false,
     "https://poke-collect.com/products/pokemon-go-elite-trainer-box"
    ],
@@ -4907,7 +4909,7 @@
    ],
    "58518373105847": [
     "Scarlet & Violet: Black Bolt Elite Trainer Box",
-    179.95,
+    178.95,
     false,
     "https://poke-collect.com/products/scarlet-violet-black-bolt-elite-trainer-box"
    ],
@@ -4931,7 +4933,7 @@
    ],
    "58518373925047": [
     "Scarlet & Violet: Destined Rivals Booster Box",
-    388.95,
+    387.95,
     false,
     "https://poke-collect.com/products/scarlet-violet-destined-rivals-booster-box"
    ],
@@ -6705,7 +6707,7 @@
   "Berry Brand Supply TCG": 0.9976,
   "Card Cavern": 0.9976,
   "CardDeckr": 0.9976,
-  "Chaos Cards": 0.4179,
+  "Chaos Cards": 0.4095,
   "Collectors Edge": 0.9976,
   "Dice Cup Cafe": 0.9976,
   "Double Sleeved": 0.9976,

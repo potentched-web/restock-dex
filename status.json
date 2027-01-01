@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T04:45:08+00:00",
+ "updated": "2027-01-01T12:21:27+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
    "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon",
    "skip": null,
-   "error": null,
+   "error": "HTTP Error 403: Forbidden",
    "mode": "page",
    "items": [
     {
@@ -117,7 +117,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.4179
+   "uptime": 0.4095
   },
   {
    "name": "Double Sleeved",
@@ -3478,7 +3478,7 @@
    "items": [
     {
      "title": "Celebrations Elite Trainer Box",
-     "price": 320.95,
+     "price": 322.95,
      "available": false,
      "url": "https://poke-collect.com/products/celebrations-elite-trainer-box",
      "over_rrp": true,
@@ -3505,7 +3505,7 @@
     },
     {
      "title": "Mega Evolution: Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 369.95,
+     "price": 365.95,
      "available": false,
      "url": "https://poke-collect.com/products/mega-evolution-ascended-heroes-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -3514,7 +3514,7 @@
     },
     {
      "title": "Mega Evolution: Chaos Rising Pokemon Center Elite Trainer Box",
-     "price": 121.95,
+     "price": 122.95,
      "available": false,
      "url": "https://poke-collect.com/products/mega-evolution-chaos-rising-pokemon-center-elite-trainer-box",
      "over_rrp": true,
@@ -3523,7 +3523,7 @@
     },
     {
      "title": "Mega Evolution: Delta Reign Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 165.95,
+     "price": 166.95,
      "available": false,
      "url": "https://poke-collect.com/products/mega-evolution-delta-reign-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -3622,7 +3622,7 @@
     },
     {
      "title": "Pokemon GO Elite Trainer Box",
-     "price": 194.95,
+     "price": 197.95,
      "available": false,
      "url": "https://poke-collect.com/products/pokemon-go-elite-trainer-box",
      "over_rrp": true,
@@ -3640,7 +3640,7 @@
     },
     {
      "title": "Scarlet & Violet: Black Bolt Elite Trainer Box",
-     "price": 179.95,
+     "price": 178.95,
      "available": false,
      "url": "https://poke-collect.com/products/scarlet-violet-black-bolt-elite-trainer-box",
      "over_rrp": true,
@@ -3649,7 +3649,7 @@
     },
     {
      "title": "Scarlet & Violet: Destined Rivals Booster Box",
-     "price": 388.95,
+     "price": 387.95,
      "available": false,
      "url": "https://poke-collect.com/products/scarlet-violet-destined-rivals-booster-box",
      "over_rrp": true,
@@ -3721,7 +3721,7 @@
     },
     {
      "title": "Scarlet & Violet: Temporal Forces Elite Trainer Box [Walking Wake]",
-     "price": 148.95,
+     "price": 149.95,
      "available": false,
      "url": "https://poke-collect.com/products/scarlet-violet-temporal-forces-elite-trainer-box-walking-wake",
      "over_rrp": true,
@@ -3809,7 +3809,12 @@
    "skip": null,
    "error": null,
    "mode": "page",
-   "items": [],
+   "items": [
+    {
+     "title": "Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
+     "url": "https://cardcavern.co.uk/"
+    }
+   ],
    "uptime": 0.9976
   },
   {
@@ -10225,6 +10230,12 @@
  ],
  "alerts": [
   {
+   "time": "2027-01-01T12:21:27+00:00",
+   "site": "Card Cavern",
+   "text": "New on page: Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
+   "url": "https://cardcavern.co.uk/"
+  },
+  {
    "time": "2027-01-01T04:00:09+00:00",
    "site": "Collectors Edge",
    "text": "NEW: Pokemon | 30th Celebration (Classic Collection) | Shining Celebi | English 106/105 Ace 10 \u00a344.00",
@@ -10816,12 +10827,6 @@
    "time": "2026-12-17T19:49:01+00:00",
    "site": "Chaos Cards",
    "text": "New on page: Pokemon Mega Evolution Delta Reign Premium Checklane Blister Ampharos",
-   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
-  },
-  {
-   "time": "2026-12-17T19:49:01+00:00",
-   "site": "Chaos Cards",
-   "text": "New on page: Pokemon Mega Evolution Delta Reign Premium Checklane Blister Delphox",
    "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
   }
  ],
