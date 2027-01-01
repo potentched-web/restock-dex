@@ -639,9 +639,7 @@
   "mode": "shopify"
  },
  "Card Cavern": {
-  "lines": [
-   "Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)"
-  ],
+  "lines": [],
   "mode": "page"
  },
  "CardDeckr": {
@@ -656,7 +654,6 @@
    "Pokemon 30th Celebration Ultra Premium Collection - Day",
    "Pokemon 30th Celebration Ultra Premium Collection - Night",
    "Pokemon Day 2027 Collection",
-   "Pokemon Deck Crafter's Collection",
    "Pokemon First Partner Illustration Collection Series 1",
    "Pokemon Heroic Charge Eevee EX Tin",
    "Pokemon Heroic Charge Pikachu EX Tin",
@@ -1973,7 +1970,7 @@
    "55025139614043": [
     "Pokemon TCG: Lumiose City Mini Tin",
     14.99,
-    false,
+    true,
     "https://hokeypokegames.co.uk/products/pokemon-tcg-lumiose-city-mini-tin"
    ],
    "55668464845147": [
@@ -1987,6 +1984,12 @@
     67.99,
     true,
     "https://hokeypokegames.co.uk/products/pokemon-tcg-csv10-5-black-bolt-jumbo-booster-box"
+   ],
+   "55897962217819": [
+    "Pokemon TCG: Paldea Collection Quaxley",
+    62.99,
+    true,
+    "https://hokeypokegames.co.uk/products/pokemon-tcg-paldea-collection-quaxley"
    ]
   },
   "mode": "shopify"
@@ -3073,7 +3076,7 @@
    "64025020957049": [
     "Pokemon 25th Celebrations English Elite Trainer Box",
     279.99,
-    true,
+    false,
     "https://www.japan2uk.com/products/pokemon-celebrations-english-elite-trainer-box"
    ],
    "68595304563079": [
@@ -3769,7 +3772,7 @@
    "56572424225112": [
     "Pokemon TCG - Perfect Order - Build & Battle Box",
     50.0,
-    true,
+    false,
     "https://monstercardcorner.co.uk/products/pokemon-tcg-perfect-order-build-battle-box"
    ],
    "56661849669976": [
@@ -4826,7 +4829,7 @@
    "58185238577335": [
     "Pok\u00e9mon Day 2027 Collection (Pre-Order)",
     29.95,
-    true,
+    false,
     "https://poke-collect.com/products/pokemon-day-2027-collection"
    ],
    "58517089550519": [
@@ -6707,7 +6710,7 @@
   "Berry Brand Supply TCG": 0.9976,
   "Card Cavern": 0.9976,
   "CardDeckr": 0.9976,
-  "Chaos Cards": 0.3413,
+  "Chaos Cards": 0.3545,
   "Collectors Edge": 0.9976,
   "Dice Cup Cafe": 0.9976,
   "Double Sleeved": 0.9976,

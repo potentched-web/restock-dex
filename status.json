@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T13:06:26+00:00",
+ "updated": "2027-01-01T20:07:29+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
    "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon",
    "skip": null,
-   "error": "HTTP Error 403: Forbidden",
+   "error": null,
    "mode": "page",
    "items": [
     {
@@ -18,10 +18,6 @@
     },
     {
      "title": "Pokemon Day 2027 Collection",
-     "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
-    },
-    {
-     "title": "Pokemon Deck Crafter's Collection",
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     },
     {
@@ -117,7 +113,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.3413
+   "uptime": 0.3545
   },
   {
    "name": "Double Sleeved",
@@ -905,7 +901,7 @@
     {
      "title": "Pokemon TCG: Lumiose City Mini Tin",
      "price": 14.99,
-     "available": false,
+     "available": true,
      "url": "https://hokeypokegames.co.uk/products/pokemon-tcg-lumiose-city-mini-tin",
      "over_rrp": false,
      "rrp": null,
@@ -937,6 +933,15 @@
      "over_rrp": false,
      "rrp": null,
      "cart": "https://hokeypokegames.co.uk/cart/55024452895067:1"
+    },
+    {
+     "title": "Pokemon TCG: Paldea Collection Quaxley",
+     "price": 62.99,
+     "available": true,
+     "url": "https://hokeypokegames.co.uk/products/pokemon-tcg-paldea-collection-quaxley",
+     "over_rrp": false,
+     "rrp": null,
+     "cart": "https://hokeypokegames.co.uk/cart/55897962217819:1"
     },
     {
      "title": "Pokemon TCG: Prismatic Evolutions Mini Tin",
@@ -3632,7 +3637,7 @@
     {
      "title": "Pok\u00e9mon Day 2027 Collection (Pre-Order)",
      "price": 29.95,
-     "available": true,
+     "available": false,
      "url": "https://poke-collect.com/products/pokemon-day-2027-collection",
      "over_rrp": false,
      "rrp": null,
@@ -3809,12 +3814,7 @@
    "skip": null,
    "error": null,
    "mode": "page",
-   "items": [
-    {
-     "title": "Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
-     "url": "https://cardcavern.co.uk/"
-    }
-   ],
+   "items": [],
    "uptime": 0.9976
   },
   {
@@ -8913,7 +8913,7 @@
     {
      "title": "Pokemon TCG - Perfect Order - Build & Battle Box",
      "price": 50.0,
-     "available": true,
+     "available": false,
      "url": "https://monstercardcorner.co.uk/products/pokemon-tcg-perfect-order-build-battle-box",
      "over_rrp": true,
      "rrp": 19.99,
@@ -9633,7 +9633,7 @@
     {
      "title": "Pokemon 25th Celebrations English Elite Trainer Box",
      "price": 279.99,
-     "available": true,
+     "available": false,
      "url": "https://www.japan2uk.com/products/pokemon-celebrations-english-elite-trainer-box",
      "over_rrp": true,
      "rrp": 49.99,
@@ -10230,6 +10230,18 @@
  ],
  "alerts": [
   {
+   "time": "2027-01-01T20:07:29+00:00",
+   "site": "Hokey Poke Games",
+   "text": "NEW: Pokemon TCG: Paldea Collection Quaxley \u00a362.99",
+   "url": "https://hokeypokegames.co.uk/cart/55897962217819:1"
+  },
+  {
+   "time": "2027-01-01T20:07:29+00:00",
+   "site": "Hokey Poke Games",
+   "text": "BACK IN STOCK: Pokemon TCG: Lumiose City Mini Tin \u00a314.99",
+   "url": "https://hokeypokegames.co.uk/cart/55025139614043:1"
+  },
+  {
    "time": "2027-01-01T12:21:27+00:00",
    "site": "Card Cavern",
    "text": "New on page: Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
@@ -10816,18 +10828,6 @@
    "site": "Iconic TCG",
    "text": "BACK IN STOCK: Pok\u00e9mon TCG: 30th Celebration - Ditto Premium Collection \u00a380.00 (over RRP)",
    "url": "https://iconic-tcg.com/cart/58325734621516:1"
-  },
-  {
-   "time": "2026-12-17T19:49:01+00:00",
-   "site": "Chaos Cards",
-   "text": "New on page: Pokemon Mega Evolution Chaos Rising Premium Checklane Blister Set of Two",
-   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
-  },
-  {
-   "time": "2026-12-17T19:49:01+00:00",
-   "site": "Chaos Cards",
-   "text": "New on page: Pokemon Mega Evolution Delta Reign Premium Checklane Blister Ampharos",
-   "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
   }
  ],
  "wishlist": [
@@ -11106,7 +11106,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-18T15:00:29+00:00",
    "expected": null,
-   "date_checked": "2026-12-25T15:00:29+00:00"
+   "date_checked": "2027-01-01T20:07:29+00:00"
   },
   {
    "shop": "Total Cards",
@@ -11117,7 +11117,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-18T15:00:29+00:00",
    "expected": null,
-   "date_checked": "2026-12-25T15:00:29+00:00"
+   "date_checked": "2027-01-01T20:07:29+00:00"
   },
   {
    "shop": "Total Cards",
@@ -11128,7 +11128,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-18T15:00:29+00:00",
    "expected": null,
-   "date_checked": "2026-12-25T15:00:29+00:00"
+   "date_checked": "2027-01-01T20:07:29+00:00"
   },
   {
    "shop": "Total Cards",
@@ -11139,7 +11139,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-18T15:00:29+00:00",
    "expected": null,
-   "date_checked": "2026-12-25T15:00:29+00:00"
+   "date_checked": "2027-01-01T20:07:29+00:00"
   },
   {
    "shop": "Iconic TCG",
@@ -11150,7 +11150,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-03T19:45:39+00:00",
    "expected": "2027-02-06",
-   "date_checked": "2026-12-25T15:00:29+00:00"
+   "date_checked": "2027-01-01T20:07:29+00:00"
   },
   {
    "shop": "Iconic TCG",
@@ -11161,7 +11161,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-03T19:45:39+00:00",
    "expected": "2027-02-06",
-   "date_checked": "2026-12-25T15:00:29+00:00"
+   "date_checked": "2027-01-01T20:07:29+00:00"
   },
   {
    "shop": "Total Cards",
@@ -11172,7 +11172,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-03T19:45:39+00:00",
    "expected": null,
-   "date_checked": "2026-12-25T15:00:29+00:00"
+   "date_checked": "2027-01-01T20:07:29+00:00"
   },
   {
    "shop": "Total Cards",
@@ -11183,7 +11183,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-03T19:45:39+00:00",
    "expected": null,
-   "date_checked": "2026-12-25T15:00:29+00:00"
+   "date_checked": "2027-01-01T20:07:29+00:00"
   },
   {
    "shop": "Total Cards",
@@ -11194,7 +11194,7 @@
    "note": "Spotted in the shop's listings. Open it to check how to enter and when it closes.",
    "found": "2026-12-03T19:45:39+00:00",
    "expected": null,
-   "date_checked": "2026-12-25T15:00:29+00:00"
+   "date_checked": "2027-01-01T20:07:29+00:00"
   }
  ],
  "amazon_auto": [
