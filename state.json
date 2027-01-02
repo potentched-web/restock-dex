@@ -639,9 +639,7 @@
   "mode": "shopify"
  },
  "Card Cavern": {
-  "lines": [
-   "Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)"
-  ],
+  "lines": [],
   "mode": "page"
  },
  "CardDeckr": {
@@ -780,23 +778,11 @@
     true,
     "https://collectorsedge.co.uk/products/pokemon-tcg-mega-moonlit-tin-mega-clefable-ex"
    ],
-   "69312679641427": [
-    "Pokemon | 30th Celebration (Classic Collection) | Metagross | English 11/113 Ace 10",
-    26.0,
-    true,
-    "https://collectorsedge.co.uk/products/pokemon-30th-celebration-metagross-11-113-ace-10-1512740"
-   ],
    "69312710246739": [
     "Pokemon | 30th Celebration (Classic Collection) | Shining Celebi | English 106/105 Ace 10",
     44.0,
     true,
     "https://collectorsedge.co.uk/products/pokemon-30th-celebration-shining-celebi-106-105-ace-10-1605081"
-   ],
-   "69312758546771": [
-    "Pokemon | 30th Celebration (Classic Collection) | Sneasel | English 25/111 Ace 10",
-    28.0,
-    true,
-    "https://collectorsedge.co.uk/products/pokemon-30th-celebration-sneasel-25-111-ace-10-1608835"
    ]
   },
   "mode": "shopify"
@@ -5130,7 +5116,7 @@
    "58393017876825": [
     "Pokemon TCG: Destined Rivals Elite Trainer Box",
     99.99,
-    true,
+    false,
     "https://tcgparadise.co.uk/products/pokemon-tcg-destined-rivals-elite-trainer-box"
    ],
    "58554156384601": [
@@ -6712,7 +6698,7 @@
   "Berry Brand Supply TCG": 0.9976,
   "Card Cavern": 0.9976,
   "CardDeckr": 0.9976,
-  "Chaos Cards": 0.3773,
+  "Chaos Cards": 0.3898,
   "Collectors Edge": 0.9976,
   "Dice Cup Cafe": 0.9976,
   "Double Sleeved": 0.9976,

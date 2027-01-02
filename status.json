@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-02T01:55:46+00:00",
+ "updated": "2027-01-02T07:42:13+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
    "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon",
    "skip": null,
-   "error": "HTTP Error 403: Forbidden",
+   "error": null,
    "mode": "page",
    "items": [
     {
@@ -113,7 +113,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.3773
+   "uptime": 0.3898
   },
   {
    "name": "Double Sleeved",
@@ -1107,15 +1107,6 @@
      "cart": "https://collectorsedge.co.uk/cart/55804840149331:1"
     },
     {
-     "title": "Pokemon | 30th Celebration (Classic Collection) | Metagross | English 11/113 Ace 10",
-     "price": 26.0,
-     "available": true,
-     "url": "https://collectorsedge.co.uk/products/pokemon-30th-celebration-metagross-11-113-ace-10-1512740",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://collectorsedge.co.uk/cart/69312679641427:1"
-    },
-    {
      "title": "Pokemon | 30th Celebration (Classic Collection) | Shining Celebi | English 106/105 Ace 10",
      "price": 44.0,
      "available": true,
@@ -1123,15 +1114,6 @@
      "over_rrp": false,
      "rrp": null,
      "cart": "https://collectorsedge.co.uk/cart/69312710246739:1"
-    },
-    {
-     "title": "Pokemon | 30th Celebration (Classic Collection) | Sneasel | English 25/111 Ace 10",
-     "price": 28.0,
-     "available": true,
-     "url": "https://collectorsedge.co.uk/products/pokemon-30th-celebration-sneasel-25-111-ace-10-1608835",
-     "over_rrp": false,
-     "rrp": null,
-     "cart": "https://collectorsedge.co.uk/cart/69312758546771:1"
     },
     {
      "title": "Pok\u00e9mon Center: Destined Rivals - Elite Trainer Box",
@@ -2104,7 +2086,7 @@
     {
      "title": "Pokemon TCG: Destined Rivals Elite Trainer Box",
      "price": 99.99,
-     "available": true,
+     "available": false,
      "url": "https://tcgparadise.co.uk/products/pokemon-tcg-destined-rivals-elite-trainer-box",
      "over_rrp": true,
      "rrp": 49.99,
@@ -3814,12 +3796,7 @@
    "skip": null,
    "error": null,
    "mode": "page",
-   "items": [
-    {
-     "title": "Pokemon TCG: Sword and Shield Astral Radiance Booster Box (36 Packs)",
-     "url": "https://cardcavern.co.uk/"
-    }
-   ],
+   "items": [],
    "uptime": 0.9976
   },
   {
