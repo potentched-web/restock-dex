@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:57:12+00:00",
+ "updated": "2027-01-02T08:02:12+00:00",
  "sites": [
   {
    "name": "Chaos Cards",
@@ -113,7 +113,7 @@
      "url": "https://www.chaoscards.co.uk/shop/card-games/pokemon"
     }
    ],
-   "uptime": 0.4257
+   "uptime": 0.4372
   },
   {
    "name": "Double Sleeved",
@@ -3492,7 +3492,7 @@
     },
     {
      "title": "Mega Evolution: Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive)",
-     "price": 365.95,
+     "price": 360.95,
      "available": false,
      "url": "https://poke-collect.com/products/mega-evolution-ascended-heroes-pokemon-center-elite-trainer-box-exclusive",
      "over_rrp": true,
@@ -3636,7 +3636,7 @@
     },
     {
      "title": "Scarlet & Violet: Destined Rivals Booster Box",
-     "price": 387.95,
+     "price": 386.95,
      "available": false,
      "url": "https://poke-collect.com/products/scarlet-violet-destined-rivals-booster-box",
      "over_rrp": true,
